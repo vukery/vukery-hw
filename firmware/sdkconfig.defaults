@@ -1,0 +1,10 @@
+# vukery-hw node: ESP32-S3 DevKitC-1 N16R8
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+# 1 ms FreeRTOS tick: the control loop runs every tick
+CONFIG_FREERTOS_HZ=1000
+# The USB Serial/JTAG port carries the protocol, so nothing else may print on it. UART0's pins
+# (GPIO 43/44) are P5 outputs, so keep the bootloader and app quiet there too.
+CONFIG_ESP_CONSOLE_NONE=y
+CONFIG_BOOTLOADER_LOG_LEVEL_NONE=y
+CONFIG_LOG_DEFAULT_LEVEL_NONE=y

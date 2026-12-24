@@ -37,7 +37,7 @@ listed are done and their results published here.**
 - *What it does not do:* nothing in hardware limits how long one coil stays on. The watchdog
   catches firmware that stops, not firmware that keeps running with a coil held on. The maximum
   pulse time per coil, and releasing every coil when the host goes quiet, are firmware jobs. Until
-  that firmware is written and tested, the fuses are the last line of defence.
+  that firmware is tested on hardware, the fuses are the last line of defence.
 - *To prove:* EN drop time when the watchdog stops or the loop opens; coil outputs at 0 V with the
   door open; a forced stuck-on coil caught by firmware before it overheats, with the fuse as backup.
 
@@ -54,8 +54,12 @@ listed are done and their results published here.**
   coil loads.
 
 **Firmware**
-- The ESP32-S3 node firmware has not yet driven a physical pinball mechanism. Bench tests come
-  first: one board and one coil, then a full test rig, before any machine.
+- *Written:* the node firmware's v0 ([firmware/](firmware/README.md)) enforces a maximum pulse
+  time and hold limit per coil, keeps every output off until it is configured, releases every coil
+  when the host goes quiet for 250 ms, and toggles the watchdog only while that holds. Each of
+  these has a test that runs on a computer.
+- *To prove:* the firmware has not run on a board or driven a physical pinball mechanism yet.
+  Bench tests come first: one board and one coil, then a full test rig, before any machine.
 
 **Serviceability**
 - *Designed:* every node reads its node number from a 4-way DIP switch, and boards connect by
@@ -69,7 +73,8 @@ listed are done and their results published here.**
 boards/<board>/   KiCad project, gen.py (its generator) and README.md (its spec)
 production/       released fab files, one folder per board and revision
 bom/              machine BOMs (COMBAT first)
-tools/            kigen.py (shared generator helpers), build.sh, release.sh, combat_bom.py
+firmware/         node firmware (ESP-IDF, C) and its protocol
+tools/            kigen.py (shared generator helpers), build.sh, release.sh, combat_bom.py, flash.py
 ```
 
 ## Build
