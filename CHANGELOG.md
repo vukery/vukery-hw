@@ -14,3 +14,8 @@ One entry per board revision. A revision is fixed once released to `production/`
   4 switch jacks read at 12 V by chained CD4021Bs (+ node-number DIP); 5 universal jacks with
   330 Ω series and a PTC-limited EN switch each; CD4538 watchdog and enable loop; MCP2562 CAN;
   12 V in on XT30, R-78E 5 V; no power on the chain.
+- **core-power-board rev A:** 100 × 100 mm; COIL IN and LOGIC IN with 5×20 fuse, 1.5KE68A TVS
+  and NTC each; coil bank 2 × 10,000 µF 80 V; IRFB4110 high-side coin-door interlock (PC817 +
+  isolated TME 1212S gate supply, JP1 bypass) and COIL ON contact; 2 fused XT60 coil outputs;
+  48 V out / 12 V in for a module; 3 XT30 node feeds and a 12 V terminal on PTCs; mini-blade
+  XT60 to the rails board; 3-way ground block. Power hand-routed, the rest autorouted.
