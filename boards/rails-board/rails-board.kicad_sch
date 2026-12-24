@@ -4680,7 +4680,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1C681"
+		(property "MPN" "UHE1C681MPD"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4691,7 +4691,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6474,7 +6474,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 212.09 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6485,7 +6485,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, rated >= 8 A"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A"
 			(at 212.09 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6574,7 +6574,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 55.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6585,7 +6585,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, rated >= 8 A"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A"
 			(at 55.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8196,7 +8196,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1C681"
+		(property "MPN" "UHE1C681MPD"
 			(at 107.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8207,7 +8207,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 107.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9877,7 +9877,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1C681"
+		(property "MPN" "UHE1C681MPD"
 			(at 264.16 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +9888,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 264.16 114.3 0)
 			(hide yes)
 			(show_name no)

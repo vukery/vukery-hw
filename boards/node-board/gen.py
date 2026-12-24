@@ -35,7 +35,7 @@ SOCK = (('Connector_PinSocket_2.54mm', 'PinSocket_1x22_P2.54mm_Vertical'), '1x22
         'Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall')
 XT = (('Connector_AMASS', 'AMASS_XT30UPB-M_1x02_P5.0mm_Vertical'), 'XT30 male (12 V IN)', 'XT30UPB-M', 'Amass vertical PCB')
 SR = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4021BE', 'CD4021BE', 'TI 8-stage shift register, runs at 12 V')
-MONO = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4538BE', 'CD4538BE', 'TI dual retriggerable monostable (watchdog)')
+MONO = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4538BE', 'CD14538BE', 'TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)')
 CAN = (('Package_DIP', 'DIP-8_W7.62mm'), 'MCP2562-E/P', 'MCP2562-E/P', 'Microchip CAN transceiver, 3.3 V logic side')
 REG = (('Converter_DCDC', 'Converter_DCDC_RECOM_R-78E-0.5_THT'), 'R-78E5.0-1.0', 'R-78E5.0-1.0',
        'RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)')

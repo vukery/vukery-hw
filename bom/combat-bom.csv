@@ -11,7 +11,7 @@ UHE1E471MPD,470uF 25V,CP_Radial_D10.0mm_P5.00mm,1,2,core-power-board C4,"any 470
 EEU-FR1E471,470uF 25V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C11,C21,C31","Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A"
 EEU-FR1V471,470uF 35V low ESR,CP_Radial_D12.5mm_P5.00mm,1,2,rails-board C42,"Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm"
 EEU-FR1A681,680uF 10V,CP_Radial_D8.0mm_P3.50mm,2,3,rgb-board C1,"Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch"
-EEU-FR1C681,680uF 16V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C12,C22,C32","Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+UHE1C681MPD,680uF 16V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C12,C22,C32","Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 1.5KE68A,1.5KE68A,D_DO-201AD_P12.70mm_Horizontal,2,3,"core-power-board D1,D2","58 V stand-off TVS, 1500 W, unidirectional"
 1N4744A,1N4744A,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,1,2,core-power-board D5,"15 V zener, gate-source clamp, upright"
 1N5819,1N5819,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,3,4,node-board D1,"reverse-polarity block, upright"
@@ -33,12 +33,12 @@ MF-R075,PTC 750 mA,C_Disc_D7.5mm_W2.5mm_P5.00mm,3,4,node-board F1,"Bourns radial
 531002B02500G,TO-220 heatsink 13.4 C/W,Heatsink_AAVID_Extruded_531002B02500G_34.9x12.7mm_H25.4mm,1,2,rails-board HS4,"Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3 screw; no insulator needed (the tab is GND)"
 "MKDS 1,5/11-5,08",11-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal",7,8,switch-board J2,"Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11)"
 PPTC221LFBN-RC,1x22 female header,PinSocket_1x22_P2.54mm_Vertical,6,7,"node-board J1,J3","Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall"
-"MKDS 1,5/ 2-5,08",2-way 5.08 mm terminal,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",5,6,"core-power-board J11-J13; rails-board J2,J5","Phoenix or any 5.08 mm; rails-board: Phoenix or any 5.08 mm, rated >= 8 A"
+1715721,2-way 5.08 mm terminal,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",5,6,"core-power-board J11-J13; rails-board J2,J5","Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm; rails-board: Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A"
 "MKDS 3/ 2-5,08","2-way 5.08 mm terminal, 24 A",TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,2,3,"core-power-board J1,J2","Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent"
 "MKDS 3/ 3-5,08","3-way 5.08 mm terminal, 24 A",TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal,1,2,core-power-board J3,Phoenix MKDS 3; the machine ground point
 "MKDS 1,5/ 4-5,08",4-way 5.08 mm terminal,"TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",1,2,core-power-board J4,"Phoenix or any 5.08 mm, rated >= 13 A"
 "MKDS 1,5/ 6-5,08","6-way 5.08 mm screw terminal (opto 12 V in/out, emitters)","TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,2,switch-board J3,"Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos"
-"MKDS 1,5/ 8-5,08",8-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",5,6,driver-board J4,"Phoenix or any 5.08 mm, 8 positions; rated >= 10 A"
+1715789,8-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",5,6,driver-board J4,"Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A"
 JST-SM 3P pigtail,JST-SM 3-pin pigtail,SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm,8,9,rgb-board J8-J11,the mating half of the strip plug; solder to pads
 54602-908LF,RJ45 8P8C,RJ45_Amphenol_54602-x08_Horizontal,47,52,"switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25","Amphenol or equivalent, unshielded"
 XT30UPB-F,XT30 female (5 V OUT),AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,6,7,rgb-board J3; core-power-board J8-J10; rails-board J3,"Amass, vertical PCB; core-power-board: Amass vertical PCB; rails-board: Amass vertical PCB; matches the RGB board XT30 IN"
@@ -86,12 +86,12 @@ SL15 2R512,NTC 2.5R 12A,RV_Disc_D15.5mm_W5mm_P7.5mm,1,2,core-power-board TH1,Ame
 5010,test point,TestPoint_Keystone_5010-5014_Multipurpose,6,7,"rails-board TP1,TP3-TP7",Keystone 5010 red (5011 black for GND)
 5011,test point GND,TestPoint_Keystone_5010-5014_Multipurpose,1,2,rails-board TP2,Keystone 5011 black
 CD4021BE,CD4021BE,DIP-16_W7.62mm,12,14,node-board U1-U4,"TI 8-stage shift register, runs at 12 V"
-CD4538BE,CD4538BE,DIP-16_W7.62mm,3,4,node-board U5,TI dual retriggerable monostable (watchdog)
+CD14538BE,CD4538BE,DIP-16_W7.62mm,3,4,node-board U5,TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)
 LM2576HVT-ADJ/NOPB,LM2576HVT-ADJ,TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical,1,2,rails-board U4,"TI LM2576HV, 60 V in, 3 A buck, 52 kHz; keep the 48 V supply <= 52 V"
 LM2596T-ADJ/NOPB,LM2596T-ADJ,TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical,3,4,rails-board U1-U3,"TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form"
 MCP2562-E/P,MCP2562-E/P,DIP-8_W7.62mm,3,4,node-board U6,"Microchip CAN transceiver, 3.3 V logic side"
 MIC4427YN,MIC4427YN,DIP-8_W7.62mm,10,11,"driver-board U1,U2",Microchip dual non-inverting gate driver; TC4427ACPA fits too
-PC817C,PC817C,DIP-4_W7.62mm,2,3,"core-power-board U1,U2","Sharp/Everlight optocoupler, CTR 200-400 %"
+LTV-817-C,PC817C,DIP-4_W7.62mm,2,3,"core-power-board U1,U2","Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too"
 R-78E5.0-1.0,R-78E5.0-1.0,Converter_DCDC_RECOM_R-78E-0.5_THT,3,4,node-board U7,"RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)"
-SN74HCT241N,SN74HCT241N,DIP-20_W7.62mm,2,3,rgb-board U1,TI; HCT so 3.3 V inputs read high at 5 V; socket optional
+CD74HCT241E,SN74HCT241N,DIP-20_W7.62mm,2,3,rgb-board U1,TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional
 PREC040SAAN-RC,Servo header 1x3,PinHeader_1x03_P2.54mm_Vertical,8,1,rgb-board J4-J7,cut from a 40-pin 2.54 mm strip (Buy = 40-pin strips)

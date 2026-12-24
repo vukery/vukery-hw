@@ -40,7 +40,7 @@ LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm (HV)', 'WP710A10ID', 'Kingbrigh
 C10 = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '10uF 25V', 'EEU-FR1E100', 'any 10 uF 25 V electrolytic, 2 mm pitch')
 C100 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '100nF', 'K104K15X7RF5TL2', 'any 100 nF 50 V ceramic, 2.5 mm pitch')
 TB = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal'), '8-way 5.08 mm screw terminal',
-      'MKDS 1,5/ 8-5,08', 'Phoenix or any 5.08 mm, 8 positions; rated >= 10 A')
+      '1715789', 'Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A')
 
 RJ_NETS = {'1': 'SIG1', '2': 'GND', '3': 'SIG2', '4': 'SIG3', '5': 'GND', '6': 'GND', '7': 'SIG4', '8': 'EN'}
 TB_NETS = {'1': 'VF', '2': 'OUT1', '3': 'VF', '4': 'OUT2', '5': 'VF', '6': 'OUT3', '7': 'VF', '8': 'OUT4'}

@@ -8998,7 +8998,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4538BE"
+		(property "MPN" "CD14538BE"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9009,7 +9009,7 @@
 				)
 			)
 		)
-		(property "Note" "TI dual retriggerable monostable (watchdog)"
+		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)

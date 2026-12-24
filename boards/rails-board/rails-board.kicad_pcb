@@ -3170,7 +3170,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3181,7 +3181,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, rated >= 8 A"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4424,7 +4424,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1C681"
+		(property "MPN" "UHE1C681MPD"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4435,7 +4435,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9121,7 +9121,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1C681"
+		(property "MPN" "UHE1C681MPD"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9132,7 +9132,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -25430,7 +25430,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -25441,7 +25441,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, rated >= 8 A"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -29054,7 +29054,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1C681"
+		(property "MPN" "UHE1C681MPD"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -29065,7 +29065,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)

@@ -583,7 +583,7 @@
 				)
 			)
 		)
-		(property "MPN" "SN74HCT241N"
+		(property "MPN" "CD74HCT241E"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -594,7 +594,7 @@
 				)
 			)
 		)
-		(property "Note" "TI; HCT so 3.3 V inputs read high at 5 V; socket optional"
+		(property "Note" "TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)

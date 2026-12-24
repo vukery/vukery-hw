@@ -4799,7 +4799,7 @@
 				)
 			)
 		)
-		(property "MPN" "PC817C"
+		(property "MPN" "LTV-817-C"
 			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4810,7 +4810,7 @@
 				)
 			)
 		)
-		(property "Note" "Sharp/Everlight optocoupler, CTR 200-400 %"
+		(property "Note" "Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too"
 			(at 149.86 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5055,7 +5055,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 180.34 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5066,7 +5066,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm"
 			(at 180.34 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5980,7 +5980,7 @@
 				)
 			)
 		)
-		(property "MPN" "PC817C"
+		(property "MPN" "LTV-817-C"
 			(at 119.38 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5991,7 +5991,7 @@
 				)
 			)
 		)
-		(property "Note" "Sharp/Everlight optocoupler, CTR 200-400 %"
+		(property "Note" "Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too"
 			(at 119.38 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7067,7 +7067,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 149.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7078,7 +7078,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm"
 			(at 149.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7567,7 +7567,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 209.55 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7578,7 +7578,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm"
 			(at 209.55 180.34 0)
 			(hide yes)
 			(show_name no)

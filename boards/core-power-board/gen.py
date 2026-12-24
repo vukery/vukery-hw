@@ -30,7 +30,7 @@ TB_BIG = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5
 TB_GND = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal'), '3-way 5.08 mm terminal, 24 A',
           'MKDS 3/ 3-5,08', 'Phoenix MKDS 3; the machine ground point')
 TB2 = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal'), '2-way 5.08 mm terminal',
-       'MKDS 1,5/ 2-5,08', 'Phoenix or any 5.08 mm')
+       '1715721', 'Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm')
 TB4 = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal'), '4-way 5.08 mm terminal',
        'MKDS 1,5/ 4-5,08', 'Phoenix or any 5.08 mm, rated >= 13 A')
 XT60F = (('Connector_AMASS', 'AMASS_XT60-F_1x02_P7.20mm_Vertical'), 'XT60 female (OUT)', 'XT60PW-F',
@@ -56,7 +56,7 @@ ZEN = (('Diode_THT', 'D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp'), '1N4744A', '1N47
 Q = (('Package_TO_SOT_THT', 'TO-220-3_Vertical'), 'IRFB4110', 'IRFB4110PBF', 'Infineon 100 V 3.7 mOhm N-MOSFET, high side')
 ISO = (('Converter_DCDC', 'Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT'), 'TME 1212S', 'TME 1212S',
        'Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout')
-OPTO = (('Package_DIP', 'DIP-4_W7.62mm'), 'PC817C', 'PC817C', 'Sharp/Everlight optocoupler, CTR 200-400 %')
+OPTO = (('Package_DIP', 'DIP-4_W7.62mm'), 'PC817C', 'LTV-817-C', 'Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too')
 R2W = (('Resistor_THT', 'R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical'), None, None, '2 W metal oxide, upright')
 R4K7 = (R2W[0], '4.7k 2W', 'MO-2W-4K7', 'bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min')
 R10K2 = (R2W[0], '10k 2W', 'MO-2W-10K', '2 W metal oxide, upright')

@@ -10955,7 +10955,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4538BE"
+		(property "MPN" "CD14538BE"
 			(at 59.69 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10966,7 +10966,7 @@
 				)
 			)
 		)
-		(property "Note" "TI dual retriggerable monostable (watchdog)"
+		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
 			(at 59.69 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10999,31 +10999,31 @@
 			(uuid "e0f3eab4-1989-462a-9e49-83d9c5ddabd8")
 		)
 		(pin "9"
-			(uuid "610c7590-3949-4c52-bba3-3869de0cd2e7")
+			(uuid "854275b4-5581-4d58-9ecf-3d13dd5d1b58")
 		)
 		(pin "10"
-			(uuid "128399e3-1f8c-4d58-b172-a0df4325d54b")
+			(uuid "e1674f5e-0a38-4fa1-b30e-ec71fb2a1b86")
 		)
 		(pin "11"
-			(uuid "6e691908-6d95-45c8-9305-087154d16379")
+			(uuid "dd77edc2-f583-41b4-9380-f63f47571548")
 		)
 		(pin "12"
-			(uuid "a9cc374c-7f1f-4dfd-b4e5-d95e38edfac0")
+			(uuid "a94718f1-2669-493a-b1e9-42c329b3348e")
 		)
 		(pin "13"
-			(uuid "e7dd98f9-5d1b-456b-8f04-6e94994fb6f5")
+			(uuid "167b296e-3942-4a7c-a963-c6d7911a61b4")
 		)
 		(pin "14"
-			(uuid "bf1cc976-14c7-4e9f-9f00-58d8e98d92fd")
+			(uuid "655744a9-178d-4312-91ad-fde7d2c4239d")
 		)
 		(pin "15"
-			(uuid "8829752e-89bb-42c8-8403-bc8c72cd4232")
+			(uuid "6082b419-6c76-4d1f-92c9-af7814433396")
 		)
 		(pin "8"
-			(uuid "2d57a0b1-b3ec-4545-9aaa-51af5a92c869")
+			(uuid "4f1a1ed7-4d7b-4f17-ad0a-8a766d6a9364")
 		)
 		(pin "16"
-			(uuid "33a341af-896f-41c8-848a-ed62dfd63795")
+			(uuid "22189337-2f45-48ee-b052-b98ce67be550")
 		)
 		(instances
 			(project "node-board"
@@ -11843,7 +11843,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4538BE"
+		(property "MPN" "CD14538BE"
 			(at 139.7 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -11854,7 +11854,7 @@
 				)
 			)
 		)
-		(property "Note" "TI dual retriggerable monostable (watchdog)"
+		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
 			(at 139.7 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -11872,46 +11872,46 @@
 			(uuid "fe4251b3-8f93-4063-95a6-63d259021b41")
 		)
 		(pin "1"
-			(uuid "6958ca2f-4c05-4011-a6cf-3dcd64e9008c")
+			(uuid "a7927125-cdfd-4560-b35b-22d54ecfc758")
 		)
 		(pin "2"
-			(uuid "6f11305e-2fe7-4c5a-8b62-e2e961d5d6a4")
+			(uuid "1321c369-84a5-4917-a108-f3a80e24cacd")
 		)
 		(pin "3"
-			(uuid "e5ee1b0c-a45a-4df7-a947-782ec9b534da")
+			(uuid "736943e2-53ef-47d5-a805-61c119288b2b")
 		)
 		(pin "4"
-			(uuid "e878113d-c13f-42fa-b7c4-6db01b17976b")
+			(uuid "3a9a1c02-a9c1-4546-b913-26040383147b")
 		)
 		(pin "5"
-			(uuid "3debe95c-d230-4555-83e4-4d7250fa5bc5")
+			(uuid "7177ed78-2de1-4ce9-bcfb-1a646848041b")
 		)
 		(pin "6"
-			(uuid "6dfc93fa-b501-43f4-8d2b-caec1d475e1d")
+			(uuid "2901cecd-1e57-4c5e-a4c4-63861a3d4e67")
 		)
 		(pin "7"
-			(uuid "ace810b8-a8da-4ee6-9d37-9933e1492e9c")
+			(uuid "07114acf-5fc6-4216-8b68-9399d6ff9e16")
 		)
 		(pin "9"
-			(uuid "637b21dd-fef3-48f7-8d00-fd4f3134d0ae")
+			(uuid "08cc9863-3e75-451e-957e-7e2cb2f8f2bc")
 		)
 		(pin "10"
-			(uuid "91614a0c-f3b3-45fd-ac72-7ee2702ce710")
+			(uuid "83c43c59-0654-48cf-9a38-ea7cccc6cb2e")
 		)
 		(pin "11"
-			(uuid "a5c1e28d-dd59-4db8-954b-2ce485b6ef31")
+			(uuid "ab48a9eb-0e7f-4ecd-8d23-05589042156a")
 		)
 		(pin "12"
-			(uuid "6a81ffab-7ad1-4b0f-a587-cdf1b223f340")
+			(uuid "02cae55a-5a55-4a49-aebd-542782df2ace")
 		)
 		(pin "13"
-			(uuid "5aae7b17-54c3-433e-acf5-a767b427fdf5")
+			(uuid "4e1a39c5-f57e-468a-bb4d-3a37f9eee329")
 		)
 		(pin "14"
-			(uuid "9e00eee2-9568-4980-8f59-8c83b58a89a4")
+			(uuid "107a3700-1002-4d53-bf71-c7705ca16577")
 		)
 		(pin "15"
-			(uuid "6cff9c14-8862-42fa-8318-d0030360569e")
+			(uuid "d3a89ad0-aa56-42b5-a471-27ace44f9999")
 		)
 		(instances
 			(project "node-board"
@@ -15238,7 +15238,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4538BE"
+		(property "MPN" "CD14538BE"
 			(at 100.33 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -15249,7 +15249,7 @@
 				)
 			)
 		)
-		(property "Note" "TI dual retriggerable monostable (watchdog)"
+		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
 			(at 100.33 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -15282,31 +15282,31 @@
 			(uuid "1006af24-0f05-4c77-b00b-8babcde9bbe2")
 		)
 		(pin "1"
-			(uuid "b259a126-e606-4cfa-ba35-f31748638c56")
+			(uuid "1893b9ef-1557-4700-94ec-0f4533e95b8b")
 		)
 		(pin "2"
-			(uuid "c24dde5f-97ce-4b44-af56-7c2e92ead25b")
+			(uuid "c2046309-12fd-42aa-8e37-a92c6781e894")
 		)
 		(pin "3"
-			(uuid "6dadccb1-797d-4042-acfe-e9debc93bf14")
+			(uuid "21a543db-80f1-404b-a478-553a5ffc6cbc")
 		)
 		(pin "4"
-			(uuid "7f118711-c8d4-43aa-80c6-082264215ae8")
+			(uuid "1e253434-4923-4ed1-964e-83cc355b88a8")
 		)
 		(pin "5"
-			(uuid "ce4fcec0-ac0f-42da-a6a0-37a822d8f2c0")
+			(uuid "0a20e1ea-0db3-4d31-bc2e-46d63f563bd4")
 		)
 		(pin "6"
-			(uuid "fdf27c4a-b87e-4caa-b120-19fe4debc736")
+			(uuid "fa7034b3-fad9-461a-b063-6678977895d6")
 		)
 		(pin "7"
-			(uuid "4301351e-be5a-48df-aba9-b4bc09aa827d")
+			(uuid "b7611056-e766-4223-97f6-cc34e5d3e191")
 		)
 		(pin "8"
-			(uuid "1169b902-2429-4496-bede-ed32c2e56096")
+			(uuid "68600ad9-18d3-43bd-8f5d-a9e28270b01e")
 		)
 		(pin "16"
-			(uuid "59d8724f-6528-4424-a0ee-6d8217fdf63c")
+			(uuid "2353144b-a813-48fb-ae63-ee05e92aede3")
 		)
 		(instances
 			(project "node-board"

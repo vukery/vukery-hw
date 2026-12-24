@@ -7048,7 +7048,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 8-5,08"
+		(property "MPN" "1715789"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7059,7 +7059,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, 8 positions; rated >= 10 A"
+		(property "Note" "Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)

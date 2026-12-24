@@ -1181,7 +1181,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1192,7 +1192,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6181,7 +6181,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6192,7 +6192,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17621,7 +17621,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
+		(property "MPN" "1715721"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17632,7 +17632,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm"
+		(property "Note" "Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19935,7 +19935,7 @@
 				)
 			)
 		)
-		(property "MPN" "PC817C"
+		(property "MPN" "LTV-817-C"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19946,7 +19946,7 @@
 				)
 			)
 		)
-		(property "Note" "Sharp/Everlight optocoupler, CTR 200-400 %"
+		(property "Note" "Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -27293,7 +27293,7 @@
 				)
 			)
 		)
-		(property "MPN" "PC817C"
+		(property "MPN" "LTV-817-C"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -27304,7 +27304,7 @@
 				)
 			)
 		)
-		(property "Note" "Sharp/Everlight optocoupler, CTR 200-400 %"
+		(property "Note" "Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)

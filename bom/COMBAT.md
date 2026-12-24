@@ -30,7 +30,7 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 4 | 3 | 470uF 25V low ESR | EEU-FR1E471 | rails-board C11,C21,C31 | Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A |
 | 2 | 1 | 470uF 35V low ESR | EEU-FR1V471 | rails-board C42 | Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm |
 | 3 | 2 | 680uF 10V | EEU-FR1A681 | rgb-board C1 | Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch |
-| 4 | 3 | 680uF 16V low ESR | EEU-FR1C681 | rails-board C12,C22,C32 | Panasonic FR or any low-ESR 680 uF 16 V, 10 mm |
+| 4 | 3 | 680uF 16V low ESR | UHE1C681MPD | rails-board C12,C22,C32 | Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch |
 | 3 | 2 | 1.5KE68A | 1.5KE68A | core-power-board D1,D2 | 58 V stand-off TVS, 1500 W, unidirectional |
 | 2 | 1 | 1N4744A | 1N4744A | core-power-board D5 | 15 V zener, gate-source clamp, upright |
 | 4 | 3 | 1N5819 | 1N5819 | node-board D1 | reverse-polarity block, upright |
@@ -52,12 +52,12 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 2 | 1 | TO-220 heatsink 13.4 C/W | 531002B02500G | rails-board HS4 | Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3 screw; no insulator needed (the tab is GND) |
 | 8 | 7 | 11-way 5.08 mm screw terminal | MKDS 1,5/11-5,08 | switch-board J2 | Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11) |
 | 7 | 6 | 1x22 female header | PPTC221LFBN-RC | node-board J1,J3 | Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall |
-| 6 | 5 | 2-way 5.08 mm terminal | MKDS 1,5/ 2-5,08 | core-power-board J11-J13; rails-board J2,J5 | Phoenix or any 5.08 mm; rails-board: Phoenix or any 5.08 mm, rated >= 8 A |
+| 6 | 5 | 2-way 5.08 mm terminal | 1715721 | core-power-board J11-J13; rails-board J2,J5 | Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm; rails-board: Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A |
 | 3 | 2 | 2-way 5.08 mm terminal, 24 A | MKDS 3/ 2-5,08 | core-power-board J1,J2 | Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent |
 | 2 | 1 | 3-way 5.08 mm terminal, 24 A | MKDS 3/ 3-5,08 | core-power-board J3 | Phoenix MKDS 3; the machine ground point |
 | 2 | 1 | 4-way 5.08 mm terminal | MKDS 1,5/ 4-5,08 | core-power-board J4 | Phoenix or any 5.08 mm, rated >= 13 A |
 | 2 | 1 | 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) | MKDS 1,5/ 6-5,08 | switch-board J3 | Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos |
-| 6 | 5 | 8-way 5.08 mm screw terminal | MKDS 1,5/ 8-5,08 | driver-board J4 | Phoenix or any 5.08 mm, 8 positions; rated >= 10 A |
+| 6 | 5 | 8-way 5.08 mm screw terminal | 1715789 | driver-board J4 | Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A |
 | 9 | 8 | JST-SM 3-pin pigtail | JST-SM 3P pigtail | rgb-board J8-J11 | the mating half of the strip plug; solder to pads |
 | 52 | 47 | RJ45 8P8C | 54602-908LF | switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25 | Amphenol or equivalent, unshielded |
 | 7 | 6 | XT30 female (5 V OUT) | XT30UPB-F | rgb-board J3; core-power-board J8-J10; rails-board J3 | Amass, vertical PCB; core-power-board: Amass vertical PCB; rails-board: Amass vertical PCB; matches the RGB board XT30 IN |
@@ -105,14 +105,14 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 7 | 6 | test point | 5010 | rails-board TP1,TP3-TP7 | Keystone 5010 red (5011 black for GND) |
 | 2 | 1 | test point GND | 5011 | rails-board TP2 | Keystone 5011 black |
 | 14 | 12 | CD4021BE | CD4021BE | node-board U1-U4 | TI 8-stage shift register, runs at 12 V |
-| 4 | 3 | CD4538BE | CD4538BE | node-board U5 | TI dual retriggerable monostable (watchdog) |
+| 4 | 3 | CD4538BE | CD14538BE | node-board U5 | TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog) |
 | 2 | 1 | LM2576HVT-ADJ | LM2576HVT-ADJ/NOPB | rails-board U4 | TI LM2576HV, 60 V in, 3 A buck, 52 kHz; keep the 48 V supply <= 52 V |
 | 4 | 3 | LM2596T-ADJ | LM2596T-ADJ/NOPB | rails-board U1-U3 | TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form |
 | 4 | 3 | MCP2562-E/P | MCP2562-E/P | node-board U6 | Microchip CAN transceiver, 3.3 V logic side |
 | 11 | 10 | MIC4427YN | MIC4427YN | driver-board U1,U2 | Microchip dual non-inverting gate driver; TC4427ACPA fits too |
-| 3 | 2 | PC817C | PC817C | core-power-board U1,U2 | Sharp/Everlight optocoupler, CTR 200-400 % |
+| 3 | 2 | PC817C | LTV-817-C | core-power-board U1,U2 | Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too |
 | 4 | 3 | R-78E5.0-1.0 | R-78E5.0-1.0 | node-board U7 | RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint) |
-| 3 | 2 | SN74HCT241N | SN74HCT241N | rgb-board U1 | TI; HCT so 3.3 V inputs read high at 5 V; socket optional |
+| 3 | 2 | SN74HCT241N | CD74HCT241E | rgb-board U1 | TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional |
 | 1 | 8 | Servo header 1x3 | PREC040SAAN-RC | rgb-board J4-J7 | cut from a 40-pin 2.54 mm strip (Buy = 40-pin strips) |
 
 ## Fuses (5×20 mm glass, slow-blow, D-017)

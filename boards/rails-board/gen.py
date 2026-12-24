@@ -32,7 +32,7 @@ XT60F = (('Connector_AMASS', 'AMASS_XT60-F_1x02_P7.20mm_Vertical'), 'XT60 female
 XT30F = (('Connector_AMASS', 'AMASS_XT30UPB-F_1x02_P5.0mm_Vertical'), 'XT30 female (5 V LEDs)', 'XT30UPB-F',
          'Amass vertical PCB; matches the RGB board XT30 IN')
 TB2 = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal'), '2-way 5.08 mm terminal',
-       'MKDS 1,5/ 2-5,08', 'Phoenix or any 5.08 mm, rated >= 8 A')
+       '1715721', 'Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A')
 FUSE48 = (('Fuse', 'Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal'), '5x20 fuse clips, 3.15 A T',
           '01110501Z', 'Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay')
 FUSE12 = (FUSE48[0], '5x20 fuse clips, <= 5 A', '01110501Z',
@@ -52,8 +52,8 @@ L220 = (('Inductor_THT', 'L_Toroid_Horizontal_D28.0mm_P25.10mm_Bourns_2200'), '2
         'Bourns 2200 series toroid, 220 uH, 4.4 A, 63 mOhm; verify lead pitch; nylon M3 screw + washer through the centre')
 CIN = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '470uF 25V low ESR', 'EEU-FR1E471',
        'Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A')
-COUT = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '680uF 16V low ESR', 'EEU-FR1C681',
-        'Panasonic FR or any low-ESR 680 uF 16 V, 10 mm')
+COUT = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '680uF 16V low ESR', 'UHE1C681MPD',
+        'Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch')
 CIN24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '220uF 63V low ESR', 'EEU-FS1J221',
          'Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A')
 COUT24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '470uF 35V low ESR', 'EEU-FR1V471',
