@@ -16,3 +16,4 @@ fp-info-cache
 # build outputs: fab/ is the same as review/<board>-gerbers.zip; logs are rewritten each build
 hw/*/fab/
 hw/*/review/*.log
+hw/*/route/

@@ -6,7 +6,7 @@ Run with KiCad's bundled Python (it has pcbnew):
 Shared by every board, so they all get the same outline, holes, rules and silkscreen style
 (D-068: node 75 × 75 mm, component boards 75 × 50 mm (D-075), one M3 hole pattern).
 """
-import json, os, re, uuid
+import json, os, re, subprocess, uuid
 
 KICAD = '/Applications/KiCad/KiCad.app/Contents'
 SYMLIB = KICAD + '/SharedSupport/symbols/'
@@ -18,6 +18,8 @@ HOLE_FP = ('MountingHole', 'MountingHole_3.2mm_M3')   # NPTH, courtyard r = 3.5 
 ORIGIN = (100.0, 100.0)   # board top-left in KiCad coordinates (mm); y grows toward the front edge
 
 # JLCPCB 2-layer standard capabilities, with margin
+FREEROUTING = os.path.expanduser('~/Applications/freerouting/freerouting-2.6.0.jar')
+
 RULES = dict(clearance=0.2, track=0.3, via_d=0.6, via_drill=0.3, edge=0.4, min_track=0.15)
 
 
@@ -275,3 +277,24 @@ def board_helpers(pcbnew):
 
     return dict(V=V, new_board=new_board, nets=nets, place=place, holes=holes, pad_xy=pad_xy,
                 track=track, via=via, text=text, rect=rect, pour=pour)
+
+
+# ---------------------------------------------------------------- autorouting
+def autoroute(pcbnew, board, folder, name, passes=40):
+    """Route every unrouted connection with Freerouting (headless), keeping existing tracks.
+    Hand-routed tracks should be locked first: they export as protected wiring.
+    Writes <folder>/route/<name>.dsn and .ses (kept for inspection)."""
+    rd = os.path.join(folder, 'route')
+    os.makedirs(rd, exist_ok=True)
+    dsn, ses = os.path.join(rd, name + '.dsn'), os.path.join(rd, name + '.ses')
+    if os.path.exists(ses):
+        os.remove(ses)
+    if not pcbnew.ExportSpecctraDSN(board, dsn):
+        raise RuntimeError('DSN export failed')
+    r = subprocess.run(['java', '-jar', FREEROUTING, '-de', dsn, '-do', ses, '-mp', str(passes),
+                        '--gui.enabled=false'], capture_output=True, text=True, timeout=900)
+    open(os.path.join(rd, 'freerouting.log'), 'w').write(r.stdout + r.stderr)
+    if not os.path.exists(ses):
+        raise RuntimeError('Freerouting wrote no session; see route/freerouting.log')
+    if not pcbnew.ImportSpecctraSES(board, ses):
+        raise RuntimeError('SES import failed')

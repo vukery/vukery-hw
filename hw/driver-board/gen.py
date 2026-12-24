@@ -90,7 +90,8 @@ kigen.lib_tables(HERE, ['Connector', 'Connector_Generic', 'Mechanical', 'Device'
 h = kigen.board_helpers(pcbnew)
 b = h['new_board'](W, D, SCH)
 names = ['GND', 'VIN', 'VF', 'EN', 'HV_A'] + ['%s%d' % (p, k) for p in ('SIG', 'DRV', 'G', 'OUT', 'LED') for k in range(1, 5)]
-nets = h['nets'](b, ['/' + n for n in names])
+NC = {(u, p): 'unconnected-(%s-NC-Pad%s)' % (u, p) for u in ('U1', 'U2') for p in ('1', '8')}
+nets = h['nets'](b, ['/' + n for n in names] + list(NC.values()))
 N = lambda n: nets['/' + n]
 h['holes'](b, W, D, hp, SCH)
 fps = {}
@@ -111,8 +112,8 @@ put('J1', RJ, 23.0, 14.2, 180, RJ_NETS)
 put('J2', XIN, 31.6, 5.0, 0, {'1': 'GND', '2': 'VIN'})
 put('J3', XOUT, 55.49, 5.0, 180, {'1': 'GND', '2': 'VIN'})   # + pads side by side
 put('F1', FUSE, 61.5, 31.0, 90, {'1': 'VF', '2': 'VIN'})     # VIN clip at the top, VF at the bottom
-put('U1', DRV, 28.0, 11.46, 0, U_NETS[1], hide_ref=False)
-put('U2', DRV, 39.0, 11.46, 0, U_NETS[2], hide_ref=False)
+put('U1', DRV, 28.0, 11.46, 0, U_NETS[1])
+put('U2', DRV, 39.0, 11.46, 0, U_NETS[2])
 put('C1', C10, 51.0, 16.0, 0, {'1': 'EN', '2': 'GND'})
 put('C2', C100, 57.0, 12.6, -90, {'1': 'EN', '2': 'GND'})
 put('C3', C100, 57.0, 17.4, -90, {'1': 'EN', '2': 'GND'})
@@ -125,14 +126,18 @@ for k, xc in enumerate(CHX, 1):
     put('D%d' % k, DF, xd, 26.0, -90, {'1': 'VF', '2': 'OUT%d' % k})
     ly = 21.0 + 5.0 * (k - 1)
     put('D%d' % (k + 4), LEDA, 2.0, ly, 0, {'1': 'GND', '2': 'LED%d' % k})
-    put('R%d' % (k + 8), RLED, 7.6, ly, 0, {'1': 'LED%d' % k, '2': 'DRV%d' % k})
+    put('R%d' % (k + 8), RLED, 10.14, ly, 180, {'1': 'DRV%d' % k, '2': 'LED%d' % k})
 put('RN1', RNIN, 1.5, 40.2, 0, {'1': 'GND', '2': 'SIG1', '3': 'SIG2', '4': 'SIG3', '5': 'SIG4'})
 put('R13', RHV, 65.0, 35.8, 0, {'1': 'VF', '2': 'HV_A'})
 put('D9', LEDR, 60.0, 40.0, 0, {'1': 'GND', '2': 'HV_A'})
 TBX = 19.72
 put('J4', TB, TBX, D - 5.4, 0, TB_NETS)
-# high-current pads join the pours solid, not through thermal spokes
-for ref, pads in [('J2', '1'), ('J3', '1')] + [('Q%d' % k, '3') for k in range(1, 5)]:
+for (u, pn), net in NC.items():
+    for p in fps[u].Pads():
+        if p.GetNumber() == pn:
+            p.SetNet(nets[net])
+# high-current pads (and the RJ45 grounds, boxed in by signals) join the pours solid
+for ref, pads in [('J1', '256'), ('J2', '1'), ('J3', '1')] + [('Q%d' % k, '3') for k in range(1, 5)]:
     for p in fps[ref].Pads():
         if p.GetNumber() in pads:
             p.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
@@ -162,12 +167,13 @@ for k in range(4):
     TX('+', TBX + 10.16 * k, D - 12.0, 1.0, bold=True)
     TX('%d' % (k + 1), OUTX[k], D - 12.0, 1.0, bold=True)
 for k, xc in enumerate(CHX, 1):
-    TX('%d' % k, 4.4, 21.0 + 5.0 * (k - 1) - 2.9, 0.8, bold=True)
+    TX('%d' % k, 12.1, 21.0 + 5.0 * (k - 1), 0.8, bold=True)
 TX('HV', 64.0, 42.6, 0.8, bold=True)
 BS = pcbnew.B_SilkS
 TX('vukery-hw · DRIVER BOARD · rev %s · MIT' % REV, 37.5, 47.6, 1.0, layer=BS)
 TX('LOW SIDE: LOAD BETWEEN + AND n · 48 V MAX', 37.5, 40.6, 0.8, layer=BS)
 
+kigen.autoroute(pcbnew, b, HERE, NAME)
 h['pour'](b, N('GND'), W, D)
 pcbnew.SaveBoard(os.path.join(HERE, NAME + '.kicad_pcb'), b)
-print('placed', NAME)
+print('wrote', NAME)
