@@ -337,15 +337,19 @@ def board_helpers(pcbnew):
 
 
 # ---------------------------------------------------------------- autorouting
-def autoroute(pcbnew, board, folder, name, passes=40, timeout=3600):
+def autoroute(pcbnew, board, folder, name, passes=40, timeout=3600, dsn_fix=None):
     """Route every unrouted connection with Freerouting (headless), keeping existing tracks.
     Hand-routed tracks should be locked first: they export as protected wiring.
+    dsn_fix, if given, rewrites the DSN text before routing (e.g. to keep a net class on one layer).
     Writes <folder>/out/route/<name>.dsn and .ses (kept for inspection)."""
     rd = os.path.join(folder, 'out', 'route')
     os.makedirs(rd, exist_ok=True)
     dsn, ses = os.path.join(rd, name + '.dsn'), os.path.join(rd, name + '.ses')
     if not pcbnew.ExportSpecctraDSN(board, dsn):
         raise RuntimeError('DSN export failed')
+    if dsn_fix:
+        text = dsn_fix(open(dsn).read())
+        open(dsn, 'w').write(text)
     # an unchanged board (same DSN) reuses the last session: routing can take many minutes
     import hashlib
     digest = hashlib.sha256(open(dsn, 'rb').read()).hexdigest()

@@ -29,7 +29,8 @@ Build: `tools/build.sh core-power-board` (needs Freerouting).
   live. Wire J13 to a switch input (E to the switch ground, C to the input) so the game knows
   the coils have power.
 - **Coil outputs:** F2 and F3 (5×20 slow-blow) feed **OUT 1** and **OUT 2** (XT60 female) for the
-  driver boards.
+  driver boards. A red **OUT 1** / **OUT 2** light after each fuse (22 kΩ) is lit while that
+  output has 48 V: dark with the door closed means a blown fuse.
 - **LOGIC IN (J2):** F4, TVS, NTC TH2 (SL12, 15 Ω), a 1000 µF bank with bleeder and a red
   **LOGIC HV** light, then **48 OUT** on J4 to the 48 → 12 V module.
 - **12 V (J4 12 IN):** from the module, or the owner's own 12 V supply. P6KE16A TVS, 470 µF, green

@@ -106,6 +106,11 @@ PARTS = {
     'F3': (FUSE, 'Device', 'Fuse', {'1': 'COIL', '2': 'CO2'}),
     'J5': (XT60F, 'Connector_Generic', 'Conn_01x02', {'1': 'GND', '2': 'CO1'}),
     'J6': (XT60F, 'Connector_Generic', 'Conn_01x02', {'1': 'GND', '2': 'CO2'}),
+    # a light after each coil-output fuse: lit = 48 V on that output (door closed, fuse good)
+    'R10': (R22K, 'Device', 'R', {'1': 'CO1', '2': 'OL1'}),
+    'D10': (LEDR, 'Device', 'LED', {'1': 'GND', '2': 'OL1'}),
+    'R11': (R22K, 'Device', 'R', {'1': 'CO2', '2': 'OL2'}),
+    'D11': (LEDR, 'Device', 'LED', {'1': 'GND', '2': 'OL2'}),
     # logic input, bank, module
     'J2': (TB_BIG, 'Connector', 'Screw_Terminal_01x02', {'1': 'LIN', '2': 'GND'}),
     'F4': (FUSE, 'Device', 'Fuse', {'1': 'LIN', '2': 'LIN_F'}),
@@ -228,6 +233,9 @@ box('R9', 76.8, 57.2)
 box('JP1', 82.0, 56.9, 90)
 box('D9', 67.6, 62.0)
 box('RT4', 77.5, 62.5)
+# output lights (front middle, under C3)
+box('R10', 44.5, 76.8); box('D10', 50.0, 76.6)
+box('R11', 55.6, 76.8); box('D11', 61.1, 76.6)
 box('F5', 69.0, 80.0)
 box('J7', 69.0, 88.3)
 for k, x in enumerate([31.5, 44.5, 57.5]):
@@ -343,6 +351,7 @@ TX('NO DOOR SW', 85.0, 61.6, 0.8)
 TX('12 V AUX', 88.0, 66.6, 0.8, angle=90)
 TX('GROUND', 86.6, 80.5, 0.8, angle=90, bold=True)
 TX('12 V', 70.0, 68.2, 0.8, bold=True)
+TX('OUT 1', 49.0, 82.0, 0.8, bold=True); TX('OUT 2', 60.1, 82.0, 0.8, bold=True)
 TX('LOGIC HV', 32.9, 81.2, 0.8, bold=True)
 TX('48 OUT', 11.6, 87.4, 0.8); TX('GND', 16.7, 87.4, 0.8); TX('12 IN', 21.8, 87.4, 0.8); TX('GND', 26.8, 87.4, 0.8)
 TX('48-12 V MODULE', 19.2, 85.6, 0.8, bold=True)
@@ -350,11 +359,11 @@ for k in range(3):
     TX('NODE %d' % (k + 1), 37.1 + 13.0 * k, 87.5, 0.8)
 TX('12 V TO NODES', 50.0, 84.4, 0.8, bold=True)
 TX('RAILS 12 V · MINI BLADE', 77.3, 78.8, 0.8)
-TX('vukery-hw · CORE POWER BOARD · rev %s' % REV, 51.0, 77.6, 1.0, bold=True)
-TX('BANKS STAY CHARGED: WAIT FOR HV LIGHTS OFF', 51.0, 79.6, 0.8)
-TX('vukery-hw · CORE POWER BOARD · rev %s · MIT' % REV, 53.5, 77.4, 1.0, layer=BS)
-TX('COIL BANK 2 x 10,000 uF 80 V · LOGIC 1000 uF', 53.5, 79.2, 0.8, layer=BS)
-TX('COIL OUTPUTS LIVE ONLY WITH THE COIN DOOR CLOSED', 53.5, 81.0, 0.8, layer=BS)
+TX('CORE POWER BOARD · rev %s' % REV, 14.0, 78.4, 1.0, bold=True)
+TX('BANKS STAY CHARGED:', 14.0, 80.4, 0.8); TX('WAIT FOR HV LIGHTS OFF', 14.0, 82.0, 0.8)
+TX('vukery-hw · CORE POWER BOARD · rev %s · MIT' % REV, 37.0, 8.0, 1.0, layer=BS)
+TX('COIL BANK 2 x 10,000 uF 80 V · LOGIC 1000 uF', 37.0, 9.8, 0.8, layer=BS)
+TX('COIL OUTPUTS LIVE ONLY WITH THE COIN DOOR CLOSED', 37.0, 11.6, 0.8, layer=BS)
 
 h['edge_keepout'](b, W, D)
 if not os.environ.get('HAND_ONLY'):   # HAND_ONLY=1: check the hand routing before autorouting

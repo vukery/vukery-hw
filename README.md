@@ -13,7 +13,7 @@ chain to each other over CAN. Every component board is the same size, so one bra
 | [Driver board](boards/driver-board/) | 75 × 50 mm | 4 low-side channels for coils, flashers, motors or GI | rev A: checks clean, not ordered |
 | [Node board](boards/node-board/) | 100 × 100 mm | ESP32-S3, 4 switch jacks, 5 universal jacks, chain IN/OUT; 12 V in | rev A: in progress |
 | [Core power board](boards/core-power-board/) | 100 × 100 mm | 48 V coil and logic inputs, coil bank, coin-door interlock, 12 V shared out | rev A: checks clean, not ordered |
-| Rails board | ≤ 100 × 100 mm | 12 V in, buck modules on the board for 5 V, 6.3 V and servos | not drawn |
+| [Rails board](boards/rails-board/) | 100 × 100 mm | optional: 5 V LEDs, 6.3 V GI, 5 V servos from 12 V; 24 V from 48 V; fused 12 V out | rev A: checks clean, not ordered |
 
 All boards are through-hole for now, made to be hand-soldered. The component boards share
 one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its own (92 × 92 mm).

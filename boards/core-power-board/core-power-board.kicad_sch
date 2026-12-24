@@ -3453,17 +3453,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Coil: Q1 conducts only with the coin door closed (U1 lit). Door open = no 48 V on the coil outputs."
-		(exclude_from_sim no)
-		(at 30 265 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "44e3c764-1ead-4d82-9e90-9d980d6bf616")
-	)
 	(text "PS1 is isolated: its output rides on COIL (Q1 source), so the gate sits ~12 V above the source."
 		(exclude_from_sim no)
 		(at 30 270 0)
@@ -3473,7 +3462,18 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "48793ef6-81e0-41bd-ba6c-01432f250270")
+		(uuid "afbeef9f-a267-4158-a8bb-d87dbfb84fc4")
+	)
+	(text "Coil: Q1 conducts only with the coin door closed (U1 lit). Door open = no 48 V on the coil outputs."
+		(exclude_from_sim no)
+		(at 30 265 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf54a233-0b38-48c2-a322-b8cc5db0edb7")
 	)
 	(text "JP1 shorts the door input for machines without a door switch. The banks stay charged: see the HV lights."
 		(exclude_from_sim no)
@@ -3484,15 +3484,15 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "bfdae2bb-005d-429b-97a3-405743d1bb0a")
+		(uuid "cd9baff9-39ca-456d-a917-c577cf0b8298")
 	)
-	(label "GND"
-		(at 175.26 177.8 180)
+	(label "AUX"
+		(at 180.34 184.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "038a3791-8c7e-4786-bd2a-d47abae2ae51")
 	)
@@ -3506,8 +3506,8 @@
 		)
 		(uuid "051273de-5869-45a3-9756-9be9321f42ab")
 	)
-	(label "GND"
-		(at 115.57 149.86 180)
+	(label "+12V"
+		(at 114.3 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3536,28 +3536,18 @@
 		)
 		(uuid "0f2a8f7b-5169-4cf5-b0a8-d61d8441f6c4")
 	)
-	(label "+12V"
-		(at 30.48 146.05 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0fa9153d-1fee-4fe2-842a-08ed388d19a1")
-	)
-	(label "+12V"
-		(at 265.43 121.92 180)
+	(label "AUX"
+		(at 204.47 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "1195f386-c9f7-4817-9d36-b75b7cce1bb8")
+		(uuid "0fcfdf43-f3e3-4101-b590-b12306e0ff0b")
 	)
-	(label "HVL"
-		(at 209.55 123.19 90)
+	(label "GND"
+		(at 213.36 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3577,22 +3567,22 @@
 		(uuid "13bb542d-7e5d-4b79-9a62-418fea4195a8")
 	)
 	(label "GND"
-		(at 63.5 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "172d3005-4780-444e-9f01-30df85f350e5")
-	)
-	(label "GND"
-		(at 25.4 180.34 180)
+		(at 86.36 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "172d3005-4780-444e-9f01-30df85f350e5")
+	)
+	(label "+12V"
+		(at 30.48 176.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "18304fba-ab5a-4cc3-8083-f9346dba00f5")
 	)
@@ -3606,23 +3596,23 @@
 		)
 		(uuid "199d9110-8411-4cc6-9f50-e904e0b23eee")
 	)
-	(label "ISO"
-		(at 219.71 250.19 90)
+	(label "GND"
+		(at 25.4 209.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1a385e94-9579-4985-a10c-2263350adc64")
 	)
-	(label "GND"
-		(at 160.02 250.19 90)
+	(label "RAILS"
+		(at 265.43 182.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1cff8381-cc76-489b-b0f1-2021d85e594e")
 	)
@@ -3656,6 +3646,16 @@
 		)
 		(uuid "1fe56bf4-ca0c-4116-9c13-eac305172094")
 	)
+	(label "+12V"
+		(at 190.5 250.19 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "206afe3c-69d5-4d51-a7c8-b24248eebb47")
+	)
 	(label "GND"
 		(at 180.34 34.29 90)
 		(effects
@@ -3676,8 +3676,18 @@
 		)
 		(uuid "232e9ff9-2231-475b-8e62-ed0385ee5989")
 	)
-	(label "L48"
-		(at 119.38 123.19 90)
+	(label "GND"
+		(at 30.48 153.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26bd3012-4849-44d6-8f26-bfb4ecc344f3")
+	)
+	(label "OL2"
+		(at 123.19 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3696,13 +3706,13 @@
 		)
 		(uuid "29078540-c7c3-4cec-ae5d-64006a3bc7f9")
 	)
-	(label "GND"
-		(at 265.43 124.46 180)
+	(label "L48"
+		(at 30.48 146.05 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "2ca7870d-3dd5-42ad-99b1-ff7cdd5ef944")
 	)
@@ -3746,7 +3756,17 @@
 		)
 		(uuid "31a53acf-24b9-493e-bea7-524aeef6d425")
 	)
-	(label "L48"
+	(label "GND"
+		(at 114.3 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "34486477-5f73-4505-9e07-37c21ed243f5")
+	)
+	(label "LIN"
 		(at 180.34 115.57 90)
 		(effects
 			(font
@@ -3755,16 +3775,6 @@
 			(justify left bottom)
 		)
 		(uuid "35e65d3e-98f6-42bd-ad8f-474fe0735edc")
-	)
-	(label "GND"
-		(at 175.26 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "36ae3128-78c9-4ca2-95a9-8a5239208cf4")
 	)
 	(label "BANK"
 		(at 209.55 26.67 90)
@@ -3776,37 +3786,27 @@
 		)
 		(uuid "3aff7847-c031-42b8-9263-bf2f089daf84")
 	)
-	(label "L48"
-		(at 149.86 115.57 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3b45489a-5ce0-4640-955c-5c7261154cb6")
-	)
 	(label "LIN"
-		(at 25.4 119.38 180)
+		(at 144.78 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "3d7cdf7b-b79e-4d59-8af3-c23032f0a971")
+		(uuid "3b45489a-5ce0-4640-955c-5c7261154cb6")
 	)
-	(label "L12"
-		(at 90.17 153.67 90)
+	(label "CO1"
+		(at 30.48 115.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3dac3068-5aaf-4597-b3fe-c81b0676f432")
+		(uuid "3d7cdf7b-b79e-4d59-8af3-c23032f0a971")
 	)
-	(label "GND"
+	(label "N1"
 		(at 85.09 182.88 180)
 		(effects
 			(font
@@ -3815,6 +3815,16 @@
 			(justify right bottom)
 		)
 		(uuid "412d827d-7e5f-4dfe-a58e-4e15c1f8456d")
+	)
+	(label "GND"
+		(at 25.4 212.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "44e3c764-1ead-4d82-9e90-9d980d6bf616")
 	)
 	(label "DOOR"
 		(at 175.26 59.69 180)
@@ -3836,7 +3846,7 @@
 		)
 		(uuid "49b046bd-fa90-4b39-bfc8-54a6a31ba404")
 	)
-	(label "AUX"
+	(label "N3"
 		(at 59.69 184.15 90)
 		(effects
 			(font
@@ -3866,7 +3876,7 @@
 		)
 		(uuid "4e267d7a-3772-4760-9437-7507120998f7")
 	)
-	(label "RAILS"
+	(label "N3"
 		(at 144.78 182.88 180)
 		(effects
 			(font
@@ -3896,23 +3906,23 @@
 		)
 		(uuid "511ace35-7461-4eda-a2a1-a0d28d7cdbe2")
 	)
-	(label "LIN"
-		(at 59.69 115.57 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "51bf9ae2-8abd-4709-b55b-e851a8bbf17e")
-	)
-	(label "N2"
-		(at 265.43 152.4 180)
+	(label "GND"
+		(at 55.88 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "51bf9ae2-8abd-4709-b55b-e851a8bbf17e")
+	)
+	(label "N1"
+		(at 270.51 153.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "54f31083-66e8-40cb-a18b-3953ae85b420")
 	)
@@ -3956,8 +3966,8 @@
 		)
 		(uuid "5b0a78a6-2732-416e-afcd-e83562507cb5")
 	)
-	(label "GND"
-		(at 93.98 119.38 0)
+	(label "OL2"
+		(at 90.17 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3966,17 +3976,7 @@
 		)
 		(uuid "5eafee94-896e-4afb-b055-3306ed119134")
 	)
-	(label "GND"
-		(at 175.26 180.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "60570fc0-d835-49a4-add5-f19db7972591")
-	)
-	(label "N3"
+	(label "L12"
 		(at 209.55 153.67 90)
 		(effects
 			(font
@@ -3995,16 +3995,6 @@
 			(justify right bottom)
 		)
 		(uuid "66d5d8c7-d23d-4303-967b-e4c999ffe702")
-	)
-	(label "LIN"
-		(at 129.54 250.19 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "66e1d1aa-9004-40af-adaf-d345231496c2")
 	)
 	(label "+12V"
 		(at 119.38 55.88 90)
@@ -4026,43 +4016,53 @@
 		)
 		(uuid "676b57b7-13ba-46dc-8128-6258c84d4da3")
 	)
-	(label "+12V"
-		(at 190.5 250.19 90)
+	(label "GND"
+		(at 270.51 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "69511ee2-12e0-4f9d-afa6-a2548111eea4")
+		(uuid "6a9c72d4-fa71-4e72-a31d-f02706c50022")
 	)
-	(label "GND"
-		(at 25.4 121.92 180)
+	(label "OL1"
+		(at 30.48 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6ae9a45f-683e-48e0-bd02-1f2ab501b46e")
 	)
-	(label "LIN_F"
-		(at 119.38 115.57 90)
+	(label "GND"
+		(at 115.57 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b784cf7-ec0b-4749-a396-cb6ec911d8f3")
+	)
+	(label "L48"
+		(at 270.51 115.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6b784cf7-ec0b-4749-a396-cb6ec911d8f3")
+		(uuid "6cbd8f18-633c-4799-af75-b83de9354f36")
 	)
-	(label "N1"
-		(at 234.95 152.4 180)
+	(label "L12"
+		(at 243.84 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6d1e9bfb-d4e1-4c3d-9be4-187308bc3446")
 	)
@@ -4076,8 +4076,8 @@
 		)
 		(uuid "6db5a748-2d6a-4d78-b8af-b03e9f9e0782")
 	)
-	(label "HVL"
-		(at 243.84 119.38 0)
+	(label "L48"
+		(at 240.03 123.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4095,6 +4095,16 @@
 			(justify left bottom)
 		)
 		(uuid "6ed84e2e-cd05-4d08-8bae-d00f908f6c52")
+	)
+	(label "GND"
+		(at 204.47 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7380fa7c-c118-49e8-ada3-752465c39057")
 	)
 	(label "ISO"
 		(at 157.48 57.15 0)
@@ -4126,7 +4136,7 @@
 		)
 		(uuid "755dd1a1-7c35-4f91-8d5b-3283ebbfa91a")
 	)
-	(label "GND"
+	(label "LIN_F"
 		(at 180.34 123.19 90)
 		(effects
 			(font
@@ -4135,16 +4145,6 @@
 			(justify left bottom)
 		)
 		(uuid "75f90a7d-2cc6-4087-985a-a0a02a742139")
-	)
-	(label "GND"
-		(at 265.43 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "76f814c7-b20e-453f-8da2-deeee2a0dc96")
 	)
 	(label "CO2"
 		(at 209.55 93.98 90)
@@ -4167,12 +4167,22 @@
 		(uuid "83e3e52d-3714-4862-8de0-83763e5f1c31")
 	)
 	(label "GND"
-		(at 265.43 149.86 180)
+		(at 25.4 207.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "8528ab24-e836-47a5-9996-af03bb948178")
+	)
+	(label "+12V"
+		(at 270.51 146.05 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "875f1c48-3dec-4bb7-9cb9-57f92c1001eb")
 	)
@@ -4186,7 +4196,7 @@
 		)
 		(uuid "87ed3ee0-bedb-4a5e-a92e-083c3cf1a26f")
 	)
-	(label "AUX"
+	(label "GND"
 		(at 85.09 180.34 180)
 		(effects
 			(font
@@ -4226,6 +4236,16 @@
 		)
 		(uuid "8e2bd642-dd03-4edb-8bbf-8659568db8df")
 	)
+	(label "LIN"
+		(at 129.54 250.19 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9277e1e0-eca8-4c51-8307-ddf7fbf59465")
+	)
 	(label "GATE"
 		(at 266.7 59.69 180)
 		(effects
@@ -4246,8 +4266,8 @@
 		)
 		(uuid "9bd14a57-e20e-4798-b4e5-d7b47dadc883")
 	)
-	(label "LIN_F"
-		(at 59.69 123.19 90)
+	(label "OL1"
+		(at 63.5 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4256,18 +4276,18 @@
 		)
 		(uuid "9ed26e52-4506-4c9b-8212-614cbd8e2a4e")
 	)
-	(label "L12"
-		(at 123.19 149.86 0)
+	(label "GND"
+		(at 114.3 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9eda8cc7-e33c-4a5d-ae2b-9c8f2e68a086")
 	)
-	(label "N2"
-		(at 180.34 153.67 90)
+	(label "GND"
+		(at 184.15 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4286,25 +4306,15 @@
 		)
 		(uuid "a0d984ac-1e1c-46c1-8d2c-c8ca1c352c7e")
 	)
-	(label "+12V"
-		(at 119.38 176.53 90)
+	(label "GND"
+		(at 114.3 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a17cfc89-3eda-4900-85fa-ca2bdc972808")
-	)
-	(label "+12V"
-		(at 90.17 146.05 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a2dfa649-b30b-4f5a-a8ff-3bafd16a7b4b")
 	)
 	(label "BANK"
 		(at 149.86 26.67 90)
@@ -4316,7 +4326,7 @@
 		)
 		(uuid "a5c448dd-b884-49e4-af4b-b742b9f23b6c")
 	)
-	(label "N1"
+	(label "GND"
 		(at 149.86 153.67 90)
 		(effects
 			(font
@@ -4336,13 +4346,13 @@
 		)
 		(uuid "a7c6b901-3f20-4a4a-9608-ae9d91f87961")
 	)
-	(label "L48"
-		(at 209.55 115.57 90)
+	(label "LIN_F"
+		(at 205.74 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a9339477-a16a-406e-ba82-8146dd8e5e31")
 	)
@@ -4357,52 +4367,72 @@
 		(uuid "aaf13400-d28b-4761-9d85-a897dc455dc4")
 	)
 	(label "GND"
-		(at 149.86 123.19 90)
+		(at 160.02 250.19 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
+		)
+		(uuid "ac181271-022b-4b5b-aa50-230540d1bf25")
+	)
+	(label "+12V"
+		(at 180.34 176.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af61974e-2000-44d5-8b6a-f327558d2eee")
+	)
+	(label "GND"
+		(at 144.78 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "ba1fc077-34e2-4727-a146-fcfee225fce7")
 	)
-	(label "L48"
-		(at 265.43 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bd881436-5c5f-4d5e-8736-0529f2daeca6")
-	)
-	(label "+12V"
-		(at 55.88 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c6b53aac-9d10-4e02-a4df-a1b7eed33dbb")
-	)
 	(label "RAILS"
-		(at 119.38 184.15 90)
+		(at 240.03 184.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c8b2b63a-f35e-43aa-af15-784730c09834")
+		(uuid "bb16686d-264d-4566-8d40-47f4257a99db")
 	)
-	(label "LIN_F"
-		(at 86.36 119.38 180)
+	(label "ISO"
+		(at 219.71 250.19 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c131fbc0-ce72-4bbf-a3dd-261b057862ec")
+	)
+	(label "N2"
+		(at 114.3 182.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "c8b2b63a-f35e-43aa-af15-784730c09834")
+	)
+	(label "CO2"
+		(at 90.17 115.57 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "c8ba409c-66f1-446e-baf4-198b0472f6e7")
 	)
@@ -4425,6 +4455,16 @@
 			(justify left bottom)
 		)
 		(uuid "cc095d5f-7d02-4201-b588-563d77c98848")
+	)
+	(label "HVL"
+		(at 93.98 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccab7081-70f5-44cd-8f17-5e187934ef6b")
 	)
 	(label "COIL"
 		(at 274.32 59.69 0)
@@ -4466,8 +4506,8 @@
 		)
 		(uuid "d1d92dc9-5a11-42be-b9ba-eb1de276520c")
 	)
-	(label "GND"
-		(at 30.48 153.67 90)
+	(label "L48"
+		(at 59.69 146.05 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4486,8 +4526,8 @@
 		)
 		(uuid "d625af09-8b36-4778-8bcf-2389b336eb7a")
 	)
-	(label "CIN"
-		(at 100.33 250.19 90)
+	(label "+12V"
+		(at 240.03 176.53 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4526,6 +4566,16 @@
 		)
 		(uuid "daa8c7f4-7d2d-4c5a-a19f-a433790ed971")
 	)
+	(label "L48"
+		(at 114.3 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "db113578-0dc8-4987-89da-38d8fc28d242")
+	)
 	(label "GATE"
 		(at 157.48 62.23 0)
 		(effects
@@ -4535,6 +4585,16 @@
 			(justify left bottom)
 		)
 		(uuid "dbd37b76-d160-44ef-9811-dec9826e890a")
+	)
+	(label "GND"
+		(at 265.43 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dcbee4d7-1460-40cc-a818-f20e15a12bd0")
 	)
 	(label "CIN"
 		(at 25.4 30.48 180)
@@ -4557,7 +4617,7 @@
 		(uuid "e0842df2-c82c-4324-870b-60c1fdd72f08")
 	)
 	(label "GND"
-		(at 234.95 149.86 180)
+		(at 236.22 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4586,15 +4646,25 @@
 		)
 		(uuid "e921d564-5d56-4533-87e0-f1b7a1a171a7")
 	)
-	(label "GND"
-		(at 236.22 119.38 180)
+	(label "LIN_F"
+		(at 240.03 115.57 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "ec5309d5-ac1b-4bce-a9a5-34aa4d99f359")
+	)
+	(label "CIN"
+		(at 100.33 250.19 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f33fd594-74be-4884-be5e-d0116c12a72a")
 	)
 	(label "COIL"
 		(at 240.03 63.5 90)
@@ -4616,6 +4686,16 @@
 		)
 		(uuid "f4cfc166-17f6-45c6-a17b-ca27843572e5")
 	)
+	(label "HVL"
+		(at 59.69 153.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6834c7e-fab4-4faa-8b4f-5e72965ce5c9")
+	)
 	(label "GND"
 		(at 25.4 33.02 180)
 		(effects
@@ -4626,13 +4706,13 @@
 		)
 		(uuid "f774c3d1-eb98-4fd6-b713-f144bd63e019")
 	)
-	(label "N3"
-		(at 25.4 182.88 180)
+	(label "N2"
+		(at 30.48 184.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "fab06480-9d86-474a-9b6a-e94402921cfd")
 	)
@@ -4647,12 +4727,12 @@
 		(uuid "fd2df122-d044-4658-858f-35420fe5852c")
 	)
 	(label "+12V"
-		(at 180.34 146.05 90)
+		(at 176.53 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "fe26d379-9f50-463c-8456-9376947ab231")
 	)
@@ -4763,6 +4843,156 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 219.71 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08f5108f-7d86-457d-ae82-2b63a375900c")
+		(property "Reference" "#FLG05"
+			(at 219.71 234.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 219.71 266.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 219.71 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b9be2b3-d4c7-41a5-8c47-6a716f0ac163")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 190.5 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f59d1b9-56bd-4752-9534-95cb045fa5b2")
+		(property "Reference" "#FLG04"
+			(at 190.5 234.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 190.5 266.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "148c6ccd-f830-4817-b521-e55241e68b68")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 180.34 59.69 0)
 		(unit 1)
@@ -4863,79 +5093,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 44.45 229.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0fcfdf43-f3e3-4101-b590-b12306e0ff0b")
-		(property "Reference" "H2"
-			(at 44.45 213.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3"
-			(at 44.45 245.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 44.45 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 44.45 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Polyfuse")
+		(lib_id "Device:C_Polarized")
 		(at 149.86 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -4945,7 +5103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16e592a2-b929-4a83-a9b5-8853b7598bee")
-		(property "Reference" "RT1"
+		(property "Reference" "C4"
 			(at 149.86 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +5113,7 @@
 				)
 			)
 		)
-		(property "Value" "PTC 1.1 A"
+		(property "Value" "470uF 25V"
 			(at 149.86 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4965,7 +5123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 149.86 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4997,7 +5155,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-R110"
+		(property "MPN" "UHE1E471MPD"
 			(at 149.86 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5008,7 +5166,7 @@
 				)
 			)
 		)
-		(property "Note" "Bourns radial PTC, 1.1 A hold, 30 V"
+		(property "Note" "any 470 uF 25 V, 10 mm, 5 mm pitch"
 			(at 149.86 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5028,7 +5186,82 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "RT1")
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 100.33 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18489cf2-dc70-43bc-80a4-1fc5b125c648")
+		(property "Reference" "#FLG01"
+			(at 100.33 234.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 100.33 266.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f53eac5-6eb7-4c05-adc3-9b4174056983")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -5145,7 +5378,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ac1790d-1b32-49c0-9f45-6a2b77368b44")
-		(property "Reference" "RT4"
+		(property "Reference" "RT3"
 			(at 59.69 164.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,7 +5461,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "RT4")
+					(reference "RT3")
 					(unit 1)
 				)
 			)
@@ -5335,6 +5568,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 59.69 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1df7f482-ee80-4713-9668-ae6fc3b0bb67")
+		(property "Reference" "R4"
+			(at 59.69 133.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at 59.69 165.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-22K"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Yageo 1/4 W, upright: 0.1 W at 48 V"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fdbe285-3aba-402f-b219-0aefcd51b6b1")
+		)
+		(pin "2"
+			(uuid "0fa9153d-1fee-4fe2-842a-08ed388d19a1")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 30.48 30.48 0)
 		(unit 1)
@@ -5429,6 +5762,156 @@
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 129.54 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20bc8828-9e97-40c9-9b90-55dcf1a88514")
+		(property "Reference" "#FLG02"
+			(at 129.54 234.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 129.54 266.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b55df302-5d15-4652-8c1d-5ee52f77a482")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 160.02 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20f35286-2b53-4dc4-9036-0584850d53cb")
+		(property "Reference" "#FLG03"
+			(at 160.02 234.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 160.02 266.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 160.02 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4806966e-049a-46fb-ab80-437c5c2c6bef")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -5541,107 +6024,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 30.48 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26bd3012-4849-44d6-8f26-bfb4ecc344f3")
-		(property "Reference" "C4"
-			(at 30.48 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "470uF 25V"
-			(at 30.48 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 30.48 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 30.48 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "UHE1E471MPD"
-			(at 30.48 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "any 470 uF 25 V, 10 mm, 5 mm pitch"
-			(at 30.48 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1df7f482-ee80-4713-9668-ae6fc3b0bb67")
-		)
-		(pin "2"
-			(uuid "4fdbe285-3aba-402f-b219-0aefcd51b6b1")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
+		(lib_id "Device:R")
 		(at 90.17 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -5651,7 +6034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29364e26-001d-4685-86e1-6d5c5a09395a")
-		(property "Reference" "D2"
+		(property "Reference" "R11"
 			(at 90.17 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5661,7 +6044,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5KE68A"
+		(property "Value" "22k"
 			(at 90.17 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +6054,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-201AD_P12.70mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 90.17 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5703,7 +6086,7 @@
 				)
 			)
 		)
-		(property "MPN" "1.5KE68A"
+		(property "MPN" "MFR-25FBF52-22K"
 			(at 90.17 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5714,7 +6097,7 @@
 				)
 			)
 		)
-		(property "Note" "58 V stand-off TVS, 1500 W, unidirectional"
+		(property "Note" "Yageo 1/4 W, upright: 0.1 W at 48 V"
 			(at 90.17 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5734,7 +6117,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "D2")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5841,18 +6224,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 100.33 250.19 0)
+		(lib_id "Connector:Screw_Terminal_01x04")
+		(at 119.38 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_bom yes)
+		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3322d048-d838-4651-8455-ee85baff8387")
-		(property "Reference" "#FLG01"
-			(at 100.33 234.19 0)
+		(uuid "330b95cb-b1c7-4192-bde4-2ba8ae9fe528")
+		(property "Reference" "J4"
+			(at 119.38 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5861,8 +6244,8 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 100.33 266.19 0)
+		(property "Value" "4-way 5.08 mm terminal"
+			(at 119.38 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5871,8 +6254,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 100.33 250.19 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal"
+			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,7 +6266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 250.19 0)
+			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5894,7 +6277,29 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 250.19 0)
+			(at 119.38 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MKDS 1,5/ 4-5,08"
+			(at 119.38 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Phoenix or any 5.08 mm, rated >= 13 A"
+			(at 119.38 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5904,19 +6309,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "063555c6-4b46-4454-b4aa-a49b53e99ea9")
+			(uuid "a1477678-f4b4-4483-ad2a-15cb77800d5a")
+		)
+		(pin "2"
+			(uuid "a2dfa649-b30b-4f5a-a8ff-3bafd16a7b4b")
+		)
+		(pin "3"
+			(uuid "3dac3068-5aaf-4597-b3fe-c81b0676f432")
+		)
+		(pin "4"
+			(uuid "3c974a73-a2a5-4418-9dc6-5cd97868fedb")
 		)
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "#FLG01")
+					(reference "J4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse")
+		(lib_id "Device:R")
 		(at 209.55 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -5926,7 +6340,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ba63f3c-82d0-46d9-9585-58f3db92b6f8")
-		(property "Reference" "RT3"
+		(property "Reference" "R9"
 			(at 209.55 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5936,7 +6350,7 @@
 				)
 			)
 		)
-		(property "Value" "PTC 1.1 A"
+		(property "Value" "2.2k"
 			(at 209.55 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5946,7 +6360,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 209.55 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5978,7 +6392,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-R110"
+		(property "MPN" "MFR-25FBF52-2K2"
 			(at 209.55 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5989,7 +6403,7 @@
 				)
 			)
 		)
-		(property "Note" "Bourns radial PTC, 1.1 A hold, 30 V"
+		(property "Note" "Yageo 1/4 W, upright"
 			(at 209.55 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6009,107 +6423,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "RT3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 119.38 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3c974a73-a2a5-4418-9dc6-5cd97868fedb")
-		(property "Reference" "D9"
-			(at 119.38 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED green 3 mm"
-			(at 119.38 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 119.38 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "WP710A10GD"
-			(at 119.38 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "Kingbright or any 3 mm green"
-			(at 119.38 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db113578-0dc8-4987-89da-38d8fc28d242")
-		)
-		(pin "2"
-			(uuid "34486477-5f73-4505-9e07-37c21ed243f5")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "D9")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -6316,6 +6630,209 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Screw_Terminal_01x03")
+		(at 30.48 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44658ad1-2a4b-4143-afb7-bc9aa3b9bf5b")
+		(property "Reference" "J3"
+			(at 30.48 193.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3-way 5.08 mm terminal, 24 A"
+			(at 30.48 225.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal"
+			(at 30.48 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 209.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MKDS 3/ 3-5,08"
+			(at 30.48 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Phoenix MKDS 3; the machine ground point"
+			(at 30.48 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0453e697-e84c-4b78-a03b-57266d6a85a1")
+		)
+		(pin "2"
+			(uuid "69511ee2-12e0-4f9d-afa6-a2548111eea4")
+		)
+		(pin "3"
+			(uuid "c4512859-3fbe-427c-8741-491e0fe0e4ff")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 240.03 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4734d732-4860-49e3-8841-1cb137f01455")
+		(property "Reference" "F5"
+			(at 240.03 164.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "mini blade fuse holder"
+			(at 240.03 196.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+			(at 240.03 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "3568"
+			(at 240.03 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Keystone 3568; mini blade fuse 32 V, value per rails load (12 V side only)"
+			(at 240.03 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3322d048-d838-4651-8455-ee85baff8387")
+		)
+		(pin "2"
+			(uuid "063555c6-4b46-4454-b4aa-a49b53e99ea9")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "F5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 30.48 229.87 0)
 		(unit 1)
@@ -6325,7 +6842,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4369d2cd-d672-43a0-920c-8d72e68d50f6")
+		(uuid "48793ef6-81e0-41bd-ba6c-01432f250270")
 		(property "Reference" "H1"
 			(at 30.48 213.87 0)
 			(show_name no)
@@ -6388,154 +6905,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 190.5 250.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "44658ad1-2a4b-4143-afb7-bc9aa3b9bf5b")
-		(property "Reference" "#FLG04"
-			(at 190.5 234.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 190.5 266.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 190.5 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0453e697-e84c-4b78-a03b-57266d6a85a1")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 74.93 229.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4734d732-4860-49e3-8841-1cb137f01455")
-		(property "Reference" "H4"
-			(at 74.93 213.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3"
-			(at 74.93 245.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 74.93 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
+		(lib_id "Device:Polyfuse")
 		(at 180.34 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -6545,7 +6915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c501d89-a0cf-466a-8254-3bf1a659f9ce")
-		(property "Reference" "J3"
+		(property "Reference" "RT4"
 			(at 180.34 164.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6555,7 +6925,7 @@
 				)
 			)
 		)
-		(property "Value" "3-way 5.08 mm terminal, 24 A"
+		(property "Value" "PTC 1.1 A"
 			(at 180.34 196.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6565,7 +6935,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W2.5mm_P5.00mm"
 			(at 180.34 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6597,7 +6967,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 3/ 3-5,08"
+		(property "MPN" "MF-R110"
 			(at 180.34 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6608,7 +6978,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 3; the machine ground point"
+		(property "Note" "Bourns radial PTC, 1.1 A hold, 30 V"
 			(at 180.34 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -6625,13 +6995,10 @@
 		(pin "2"
 			(uuid "0f544f8d-61ed-43dd-910c-0de56f05d0ec")
 		)
-		(pin "3"
-			(uuid "af61974e-2000-44d5-8b6a-f327558d2eee")
-		)
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J3")
+					(reference "RT4")
 					(unit 1)
 				)
 			)
@@ -6938,7 +7305,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
+		(lib_id "Connector_Generic:Conn_01x02")
 		(at 119.38 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -6948,7 +7315,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56abf3d7-415a-448d-9974-0c4ca6664793")
-		(property "Reference" "F5"
+		(property "Reference" "J9"
 			(at 119.38 164.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6958,7 +7325,7 @@
 				)
 			)
 		)
-		(property "Value" "mini blade fuse holder"
+		(property "Value" "XT30 female (12 V OUT)"
 			(at 119.38 196.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6968,7 +7335,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7000,7 +7367,7 @@
 				)
 			)
 		)
-		(property "MPN" "3568"
+		(property "MPN" "XT30UPB-F"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7011,7 +7378,7 @@
 				)
 			)
 		)
-		(property "Note" "Keystone 3568; mini blade fuse 32 V, value per rails load (12 V side only)"
+		(property "Note" "Amass vertical PCB"
 			(at 119.38 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7031,14 +7398,14 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "F5")
+					(reference "J9")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 149.86 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -7048,7 +7415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59d98ce5-9625-433b-9ed5-38f9a5ef1792")
-		(property "Reference" "C3"
+		(property "Reference" "J2"
 			(at 149.86 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,7 +7425,7 @@
 				)
 			)
 		)
-		(property "Value" "1000uF 100V"
+		(property "Value" "2-way 5.08 mm terminal, 24 A"
 			(at 149.86 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7068,7 +7435,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7100,7 +7467,7 @@
 				)
 			)
 		)
-		(property "MPN" "UHE2A102MHD"
+		(property "MPN" "MKDS 3/ 2-5,08"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7111,7 +7478,7 @@
 				)
 			)
 		)
-		(property "Note" "any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
+		(property "Note" "Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7131,7 +7498,107 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "C3")
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 209.55 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60570fc0-d835-49a4-add5-f19db7972591")
+		(property "Reference" "J11"
+			(at 209.55 164.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2-way 5.08 mm terminal"
+			(at 209.55 196.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 209.55 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 209.55 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MKDS 1,5/ 2-5,08"
+			(at 209.55 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Phoenix or any 5.08 mm"
+			(at 209.55 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36ae3128-78c9-4ca2-95a9-8a5239208cf4")
+		)
+		(pin "2"
+			(uuid "4369d2cd-d672-43a0-920c-8d72e68d50f6")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -7238,6 +7705,206 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 90.17 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a4d433b-9e80-40a5-8c1e-9850c6e3dc07")
+		(property "Reference" "D7"
+			(at 90.17 133.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED red 3 mm"
+			(at 90.17 165.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm"
+			(at 90.17 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WP710A10ID"
+			(at 90.17 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Kingbright or any 3 mm red"
+			(at 90.17 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a52f2c7-2572-4479-845b-fdcf0a9fc126")
+		)
+		(pin "2"
+			(uuid "c6b53aac-9d10-4e02-a4df-a1b7eed33dbb")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 30.48 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73b46238-9dff-448d-a613-98d146db1f95")
+		(property "Reference" "RT2"
+			(at 30.48 164.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTC 1.1 A"
+			(at 30.48 196.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W2.5mm_P5.00mm"
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MF-R110"
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Bourns radial PTC, 1.1 A hold, 30 V"
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e22c7ad-c6df-4c27-98d4-7b6aca9644bd")
+		)
+		(pin "2"
+			(uuid "d01ec948-43c8-4011-ae77-8883902d2162")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "RT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 59.69 229.87 0)
 		(unit 1)
@@ -7247,7 +7914,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7380fa7c-c118-49e8-ada3-752465c39057")
+		(uuid "778da4b6-068c-4fe7-8163-eba1eb12155c")
 		(property "Reference" "H3"
 			(at 59.69 213.87 0)
 			(show_name no)
@@ -7311,7 +7978,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 30.48 180.34 0)
+		(at 90.17 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7319,9 +7986,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "73b46238-9dff-448d-a613-98d146db1f95")
-		(property "Reference" "J10"
-			(at 30.48 164.34 0)
+		(uuid "7ae93698-76a5-4936-8bda-56bf64bd21f6")
+		(property "Reference" "J8"
+			(at 90.17 164.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7331,7 +7998,7 @@
 			)
 		)
 		(property "Value" "XT30 female (12 V OUT)"
-			(at 30.48 196.34 0)
+			(at 90.17 196.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7341,7 +8008,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
-			(at 30.48 180.34 0)
+			(at 90.17 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7352,7 +8019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 180.34 0)
+			(at 90.17 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7363,7 +8030,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 30.48 180.34 0)
+			(at 90.17 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7373,7 +8040,7 @@
 			)
 		)
 		(property "MPN" "XT30UPB-F"
-			(at 30.48 180.34 0)
+			(at 90.17 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7384,106 +8051,6 @@
 			)
 		)
 		(property "Note" "Amass vertical PCB"
-			(at 30.48 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6e22c7ad-c6df-4c27-98d4-7b6aca9644bd")
-		)
-		(pin "2"
-			(uuid "d01ec948-43c8-4011-ae77-8883902d2162")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 90.17 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ae93698-76a5-4936-8bda-56bf64bd21f6")
-		(property "Reference" "J11"
-			(at 90.17 164.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2-way 5.08 mm terminal"
-			(at 90.17 196.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 90.17 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MKDS 1,5/ 2-5,08"
-			(at 90.17 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "Phoenix or any 5.08 mm"
 			(at 90.17 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -7503,7 +8070,79 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J11")
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 74.93 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81088ecb-c842-4e27-adc8-91cf1c2cd164")
+		(property "Reference" "H4"
+			(at 74.93 213.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 74.93 245.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 74.93 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -7710,7 +8349,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
+		(lib_id "Device:LED")
 		(at 240.03 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -7720,7 +8359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8dc25538-29fd-40e8-bb53-55249c6cd2e6")
-		(property "Reference" "J8"
+		(property "Reference" "D9"
 			(at 240.03 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7730,7 +8369,7 @@
 				)
 			)
 		)
-		(property "Value" "XT30 female (12 V OUT)"
+		(property "Value" "LED green 3 mm"
 			(at 240.03 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7740,7 +8379,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 240.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7772,7 +8411,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT30UPB-F"
+		(property "MPN" "WP710A10GD"
 			(at 240.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7783,7 +8422,7 @@
 				)
 			)
 		)
-		(property "Note" "Amass vertical PCB"
+		(property "Note" "Kingbright or any 3 mm green"
 			(at 240.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7803,7 +8442,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J8")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -7913,82 +8552,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 160.02 250.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "90f6dee7-e5cd-4787-870b-c822b2d54bd0")
-		(property "Reference" "#FLG03"
-			(at 160.02 234.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 160.02 266.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dcbee4d7-1460-40cc-a818-f20e15a12bd0")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Thermistor_NTC")
+		(lib_id "Device:LED")
 		(at 119.38 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -7998,7 +8562,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "920d4883-a81e-4385-b528-23545015ac00")
-		(property "Reference" "TH2"
+		(property "Reference" "D11"
 			(at 119.38 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8008,7 +8572,7 @@
 				)
 			)
 		)
-		(property "Value" "NTC 15R 4A"
+		(property "Value" "LED red 3 mm"
 			(at 119.38 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8018,7 +8582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Varistor:RV_Disc_D12mm_W5mm_P7.5mm"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 119.38 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8050,7 +8614,7 @@
 				)
 			)
 		)
-		(property "MPN" "SL12 15004"
+		(property "MPN" "WP710A10ID"
 			(at 119.38 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8061,7 +8625,7 @@
 				)
 			)
 		)
-		(property "Note" "Ametherm SL12 inrush limiter (logic); verify lead pitch"
+		(property "Note" "Kingbright or any 3 mm red"
 			(at 119.38 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8081,7 +8645,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "TH2")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -8188,7 +8752,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:Fuse")
 		(at 180.34 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -8198,7 +8762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f0eebeb-7ef5-47ff-b4dc-5f928dbd6c45")
-		(property "Reference" "R3"
+		(property "Reference" "F4"
 			(at 180.34 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8208,7 +8772,7 @@
 				)
 			)
 		)
-		(property "Value" "10k 2W"
+		(property "Value" "5x20 fuse clips"
 			(at 180.34 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8218,7 +8782,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical"
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal"
 			(at 180.34 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8250,7 +8814,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-10K"
+		(property "MPN" "01110501Z"
 			(at 180.34 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8261,7 +8825,7 @@
 				)
 			)
 		)
-		(property "Note" "2 W metal oxide, upright"
+		(property "Note" "Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine"
 			(at 180.34 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8281,7 +8845,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "R3")
+					(reference "F4")
 					(unit 1)
 				)
 			)
@@ -8488,7 +9052,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x04")
+		(lib_id "Device:C_Polarized")
 		(at 270.51 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -8498,7 +9062,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a915f2f2-0420-4a6f-a5c7-4de9499db2f7")
-		(property "Reference" "J4"
+		(property "Reference" "C3"
 			(at 270.51 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8508,7 +9072,7 @@
 				)
 			)
 		)
-		(property "Value" "4-way 5.08 mm terminal"
+		(property "Value" "1000uF 100V"
 			(at 270.51 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8518,7 +9082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
 			(at 270.51 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8550,7 +9114,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 4-5,08"
+		(property "MPN" "UHE2A102MHD"
 			(at 270.51 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8561,7 +9125,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, rated >= 13 A"
+		(property "Note" "any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
 			(at 270.51 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8578,23 +9142,17 @@
 		(pin "2"
 			(uuid "ed528839-6d32-496a-bb7f-d1ef4329c7f2")
 		)
-		(pin "3"
-			(uuid "6cbd8f18-633c-4799-af75-b83de9354f36")
-		)
-		(pin "4"
-			(uuid "6a9c72d4-fa71-4e72-a31d-f02706c50022")
-		)
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:D_Zener")
 		(at 209.55 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -8604,7 +9162,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b160596d-a57b-4459-87cb-36cd5d64630c")
-		(property "Reference" "R4"
+		(property "Reference" "D2"
 			(at 209.55 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8614,7 +9172,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "1.5KE68A"
 			(at 209.55 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8624,7 +9182,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "Diode_THT:D_DO-201AD_P12.70mm_Horizontal"
 			(at 209.55 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8656,7 +9214,7 @@
 				)
 			)
 		)
-		(property "MPN" "MFR-25FBF52-22K"
+		(property "MPN" "1.5KE68A"
 			(at 209.55 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8667,7 +9225,7 @@
 				)
 			)
 		)
-		(property "Note" "Yageo 1/4 W, upright: 0.1 W at 48 V"
+		(property "Note" "58 V stand-off TVS, 1500 W, unidirectional"
 			(at 209.55 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8687,14 +9245,14 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "R4")
+					(reference "D2")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
+		(lib_id "Device:LED")
 		(at 59.69 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -8704,7 +9262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7e832e5-cab7-4461-94dd-7e5d92b03543")
-		(property "Reference" "F4"
+		(property "Reference" "D10"
 			(at 59.69 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8714,7 +9272,7 @@
 				)
 			)
 		)
-		(property "Value" "5x20 fuse clips"
+		(property "Value" "LED red 3 mm"
 			(at 59.69 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8724,7 +9282,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 59.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8756,7 +9314,7 @@
 				)
 			)
 		)
-		(property "MPN" "01110501Z"
+		(property "MPN" "WP710A10ID"
 			(at 59.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8767,7 +9325,7 @@
 				)
 			)
 		)
-		(property "Note" "Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine"
+		(property "Note" "Kingbright or any 3 mm red"
 			(at 59.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8787,25 +9345,25 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "F4")
+					(reference "D10")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 129.54 250.19 0)
+		(lib_id "Device:R")
+		(at 30.48 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_bom yes)
+		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bb16686d-264d-4566-8d40-47f4257a99db")
-		(property "Reference" "#FLG02"
-			(at 129.54 234.19 0)
+		(uuid "bd881436-5c5f-4d5e-8736-0529f2daeca6")
+		(property "Reference" "R3"
+			(at 30.48 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8814,8 +9372,8 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 129.54 266.19 0)
+		(property "Value" "10k 2W"
+			(at 30.48 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8824,8 +9382,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 129.54 250.19 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical"
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8836,7 +9394,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 250.19 0)
+			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8847,7 +9405,29 @@
 			)
 		)
 		(property "Description" ""
-			(at 129.54 250.19 0)
+			(at 30.48 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MO-2W-10K"
+			(at 30.48 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "2 W metal oxide, upright"
+			(at 30.48 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8857,12 +9437,87 @@
 			)
 		)
 		(pin "1"
-			(uuid "e8ba628f-f6fa-4f84-b8a8-510d8906a31d")
+			(uuid "76f814c7-b20e-453f-8da2-deeee2a0dc96")
+		)
+		(pin "2"
+			(uuid "1195f386-c9f7-4817-9d36-b75b7cce1bb8")
 		)
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "#FLG02")
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 44.45 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bfdae2bb-005d-429b-97a3-405743d1bb0a")
+		(property "Reference" "H2"
+			(at 44.45 213.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 44.45 245.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 44.45 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -8963,181 +9618,6 @@
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 219.71 250.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c4512859-3fbe-427c-8741-491e0fe0e4ff")
-		(property "Reference" "#FLG05"
-			(at 219.71 234.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 219.71 266.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 250.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8528ab24-e836-47a5-9996-af03bb948178")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "#FLG05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 90.17 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ccab7081-70f5-44cd-8f17-5e187934ef6b")
-		(property "Reference" "R9"
-			(at 90.17 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 90.17 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
-			(at 90.17 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 90.17 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MFR-25FBF52-2K2"
-			(at 90.17 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "Yageo 1/4 W, upright"
-			(at 90.17 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "330b95cb-b1c7-4192-bde4-2ba8ae9fe528")
-		)
-		(pin "2"
-			(uuid "a1477678-f4b4-4483-ad2a-15cb77800d5a")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9354,7 +9834,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcac1d3f-d173-4694-8322-7ad90862ff5a")
-		(property "Reference" "J7"
+		(property "Reference" "J10"
 			(at 149.86 164.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9364,7 +9844,7 @@
 				)
 			)
 		)
-		(property "Value" "XT60 female (OUT)"
+		(property "Value" "XT30 female (12 V OUT)"
 			(at 149.86 196.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9374,7 +9854,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9406,7 +9886,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT60PW-F"
+		(property "MPN" "XT30UPB-F"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9417,7 +9897,7 @@
 				)
 			)
 		)
-		(property "Note" "Amass vertical PCB; verify the part matches the footprint"
+		(property "Note" "Amass vertical PCB"
 			(at 149.86 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9437,14 +9917,14 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J7")
+					(reference "J10")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
+		(lib_id "Device:R")
 		(at 30.48 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -9454,7 +9934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e57ea216-bcdc-433d-9196-4800bb751a26")
-		(property "Reference" "J2"
+		(property "Reference" "R10"
 			(at 30.48 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,7 +9944,7 @@
 				)
 			)
 		)
-		(property "Value" "2-way 5.08 mm terminal, 24 A"
+		(property "Value" "22k"
 			(at 30.48 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9474,7 +9954,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 30.48 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9506,7 +9986,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 3/ 2-5,08"
+		(property "MPN" "MFR-25FBF52-22K"
 			(at 30.48 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9517,7 +9997,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent"
+		(property "Note" "Yageo 1/4 W, upright: 0.1 W at 48 V"
 			(at 30.48 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9537,7 +10017,107 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J2")
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 270.51 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8ba628f-f6fa-4f84-b8a8-510d8906a31d")
+		(property "Reference" "J7"
+			(at 270.51 164.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XT60 female (OUT)"
+			(at 270.51 196.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
+			(at 270.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XT60PW-F"
+			(at 270.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Amass vertical PCB; verify the part matches the footprint"
+			(at 270.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66e1d1aa-9004-40af-adaf-d345231496c2")
+		)
+		(pin "2"
+			(uuid "90f6dee7-e5cd-4787-870b-c822b2d54bd0")
+		)
+		(instances
+			(project "core-power-board"
+				(path "/0734bed0-7308-4e52-9168-9401c4265954"
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -9644,7 +10224,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse")
+		(lib_id "Device:D_Zener")
 		(at 180.34 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -9654,7 +10234,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb8a9784-f391-49fe-8a76-e8600d82b839")
-		(property "Reference" "RT2"
+		(property "Reference" "D3"
 			(at 180.34 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9664,7 +10244,7 @@
 				)
 			)
 		)
-		(property "Value" "PTC 1.1 A"
+		(property "Value" "P6KE16A"
 			(at 180.34 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9674,7 +10254,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Diode_THT:D_DO-15_P5.08mm_Vertical_AnodeUp"
 			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9706,7 +10286,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-R110"
+		(property "MPN" "P6KE16A"
 			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9717,7 +10297,7 @@
 				)
 			)
 		)
-		(property "Note" "Bourns radial PTC, 1.1 A hold, 30 V"
+		(property "Note" "13.6 V stand-off TVS, 600 W, upright"
 			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9737,7 +10317,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "RT2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -10050,7 +10630,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
+		(lib_id "Device:Polyfuse")
 		(at 270.51 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -10060,7 +10640,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f49db6d6-7c60-4530-82cf-c1e594ea1faa")
-		(property "Reference" "J9"
+		(property "Reference" "RT1"
 			(at 270.51 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10070,7 +10650,7 @@
 				)
 			)
 		)
-		(property "Value" "XT30 female (12 V OUT)"
+		(property "Value" "PTC 1.1 A"
 			(at 270.51 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10080,7 +10660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W2.5mm_P5.00mm"
 			(at 270.51 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10112,7 +10692,7 @@
 				)
 			)
 		)
-		(property "MPN" "XT30UPB-F"
+		(property "MPN" "MF-R110"
 			(at 270.51 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10123,7 +10703,7 @@
 				)
 			)
 		)
-		(property "Note" "Amass vertical PCB"
+		(property "Note" "Bourns radial PTC, 1.1 A hold, 30 V"
 			(at 270.51 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10143,107 +10723,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 59.69 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f6834c7e-fab4-4faa-8b4f-5e72965ce5c9")
-		(property "Reference" "D3"
-			(at 59.69 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "P6KE16A"
-			(at 59.69 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-15_P5.08mm_Vertical_AnodeUp"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 59.69 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "P6KE16A"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "13.6 V stand-off TVS, 600 W, upright"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a4d433b-9e80-40a5-8c1e-9850c6e3dc07")
-		)
-		(pin "2"
-			(uuid "0a52f2c7-2572-4479-845b-fdcf0a9fc126")
-		)
-		(instances
-			(project "core-power-board"
-				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "D3")
+					(reference "RT1")
 					(unit 1)
 				)
 			)
@@ -10350,7 +10830,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "Device:Thermistor_NTC")
 		(at 240.03 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -10360,7 +10840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd33136a-eb07-4fbf-b602-fafe38508d8d")
-		(property "Reference" "D7"
+		(property "Reference" "TH2"
 			(at 240.03 103.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10370,7 +10850,7 @@
 				)
 			)
 		)
-		(property "Value" "LED red 3 mm"
+		(property "Value" "NTC 15R 4A"
 			(at 240.03 135.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10380,7 +10860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "Varistor:RV_Disc_D12mm_W5mm_P7.5mm"
 			(at 240.03 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10412,7 +10892,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "SL12 15004"
 			(at 240.03 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10423,7 +10903,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Ametherm SL12 inrush limiter (logic); verify lead pitch"
 			(at 240.03 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10443,7 +10923,7 @@
 		(instances
 			(project "core-power-board"
 				(path "/0734bed0-7308-4e52-9168-9401c4265954"
-					(reference "D7")
+					(reference "TH2")
 					(unit 1)
 				)
 			)
