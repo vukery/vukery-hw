@@ -11,11 +11,11 @@ chain to each other over CAN. Every component board is the same size, so one bra
 | [Switch board](boards/switch-board/) | 75 × 50 mm | 7 switches + ground on screw terminals; opto 12 V terminals | rev A: checks clean, not ordered |
 | [RGB board](boards/rgb-board/) | 75 × 50 mm | 4 LED chains or servos, outputs off until enabled | rev A: checks clean, not ordered |
 | [Driver board](boards/driver-board/) | 75 × 50 mm | 4 low-side channels for coils, flashers, motors or GI | rev A: checks clean, not ordered |
-| Node board | 75 × 75 mm | ESP32-S3, 4 switch jacks, 5 universal jacks, chain IN/OUT | not drawn |
+| [Node board](boards/node-board/) | 100 × 100 mm | ESP32-S3, 4 switch jacks, 5 universal jacks, chain IN/OUT; 12 V in | rev A: in progress |
 | Power board | – | 48 V coil and logic inputs, banks, 12 V stage, buck bays | not drawn |
 
-All boards are through-hole for now, made to be hand-soldered. Mounting holes are M3 on a
-67 × 42 mm pattern on every board.
+All boards are through-hole for now, made to be hand-soldered. The component boards share
+one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its own (92 × 92 mm).
 
 ## Layout
 
@@ -29,7 +29,8 @@ tools/            kigen.py (shared generator helpers), build.sh, release.sh, com
 ## Build
 
 Needs KiCad 10 at `/Applications/KiCad`, and Freerouting 2.6 at
-`~/Applications/freerouting/` for boards with autorouted logic (Java 21+).
+`~/Applications/freerouting/` for boards with autorouted logic (Java 21+). The node board takes
+~10 minutes to route; an unchanged board reuses the last route from `out/route/`.
 
 ```sh
 tools/build.sh driver-board     # generate, ERC, DRC, Gerbers, BOM, PDFs, renders -> boards/driver-board/out/

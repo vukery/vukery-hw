@@ -64,7 +64,8 @@ def _skip_strings_block(text, start):
 
 def lib_symbol(lib, name):
     """The library symbol `name` from `lib`, renamed to lib:name for a schematic's lib_symbols,
-    plus its pins as {number: (x, y, angle)} in symbol coordinates (y up)."""
+    plus its pins as {number: (x, y, angle, unit)} in symbol coordinates (y up). Unit 0 means
+    the pin belongs to every unit (single-unit symbols put their pins in unit 1 or 0)."""
     text = open(SYMLIB + lib + '.kicad_sym').read()
     i = text.index('\t(symbol "%s"\n' % name) + 1
     blk = _skip_strings_block(text, i)
@@ -72,9 +73,24 @@ def lib_symbol(lib, name):
         raise ValueError('extends not supported: ' + name)
     blk = blk.replace('(symbol "%s"' % name, '(symbol "%s:%s"' % (lib, name), 1)
     pins = {}
-    for m in re.finditer(r'\(pin \w+ \w+\s*\(at ([-\d.]+) ([-\d.]+) (\d+)\).*?\(number "([^"]+)"', blk, re.S):
-        pins[m.group(4)] = (float(m.group(1)), float(m.group(2)), int(m.group(3)))
+    for m in re.finditer(r'\(symbol "%s_(\d+)_\d+"' % re.escape(name), blk):
+        unit = int(m.group(1))
+        sub = _skip_strings_block(blk, m.start())
+        for q in re.finditer(r'\(pin \w+ \w+\s*\(at ([-\d.]+) ([-\d.]+) (\d+)\).*?\(number "([^"]+)"', sub, re.S):
+            pins[q.group(4)] = (float(q.group(1)), float(q.group(2)), int(q.group(3)), unit)
     return blk, pins
+
+
+def nc_net(lib, name, ref, num):
+    """The net name KiCad gives an unconnected pin, so board pads match the schematic:
+    unconnected-(REF[unit letter]-PINNAME-PadN), or unconnected-(REF-PadN) for an unnamed pin."""
+    blk, pins = lib_symbol(lib, name)
+    names = {m.group(2): m.group(1) for m in re.finditer(r'\(name "([^"]*)".*?\(number "([^"]+)"', blk, re.S)}
+    units = {p[3] for p in pins.values()}
+    letter = chr(ord('A') + pins[num][3] - 1) if len(units - {0}) > 1 else ''
+    pin = names.get(num, '')
+    mid = '' if pin in ('', '~') else '-' + pin
+    return 'unconnected-(%s%s%s-Pad%s)' % (ref, letter, mid, num)
 
 
 class Schematic:
@@ -84,47 +100,53 @@ class Schematic:
         self.libs, self.items = {}, []
 
     def symbol(self, lib, name, ref, value, footprint, x, y, fields=None, label_pins=None, in_bom=True,
-               on_board=True, nc_pins=()):
+               on_board=True, nc_pins=(), units=None):
         """Place a symbol; label_pins maps pin number -> net label placed on that pin.
-        Returns the symbol's uuid (the PCB footprint's path)."""
+        units: {unit: (x, y)} for a multi-unit symbol (every unit is placed); default unit 1 at x, y.
+        Returns the uuid of the first unit placed (the PCB footprint's path)."""
         key = lib + ':' + name
         if key not in self.libs:
             self.libs[key] = lib_symbol(lib, name)
         blk, pins = self.libs[key]
         g = 1.27  # snap to the 50 mil connection grid
-        x, y = round(x / g) * g, round(y / g) * g
-        u = uid()
-        props = [('Reference', ref, False, (x, y - 16)), ('Value', value, False, (x, y + 16)),
-                 ('Footprint', footprint, True, (x, y)), ('Datasheet', '~', True, (x, y))]
-        for k, v in (fields or {}).items():
-            props.append((k, v, True, (x, y)))
-        s = ['(symbol (lib_id "%s") (at %.2f %.2f 0) (unit 1) (exclude_from_sim no) (in_bom yes) '
-             '(on_board yes) (dnp no) (uuid "%s")' % (key, x, y, u)]
-        if not in_bom:
-            s[0] = s[0].replace('(in_bom yes)', '(in_bom no)')
-        if not on_board:
-            s[0] = s[0].replace('(on_board yes)', '(on_board no)')
-        for k, v, hide, (px, py) in props:
-            s.append('  (property "%s" "%s" (at %.2f %.2f 0) (effects (font (size 1.27 1.27))%s))'
-                     % (k, v, px, py, ' (hide yes)' if hide else ''))
-        for num in pins:
-            s.append('  (pin "%s" (uuid "%s"))' % (num, uid()))
-        s.append('  (instances (project "%s" (path "/%s" (reference "%s") (unit 1))))' % (self.project, self.root, ref))
-        s.append(')')
-        self.items.append('\n'.join(s))
-        for num, net in (label_pins or {}).items():
-            px, py, ang = pins[num]
-            lx, ly = x + px, y - py
-            # the label points away from the symbol body
-            la = {0: 180, 180: 0, 90: 270, 270: 90}[ang]
-            just = 'right' if la == 180 else 'left'
-            self.items.append('(label "%s" (at %.2f %.2f %d) (fields_autoplaced yes) '
-                              '(effects (font (size 1.27 1.27)) (justify %s bottom)) (uuid "%s"))'
-                              % (net, lx, ly, la, just, uid()))
-        for num in nc_pins:
-            px, py, _ = pins[num]
-            self.items.append('(no_connect (at %.2f %.2f) (uuid "%s"))' % (x + px, y - py, uid()))
-        return u
+        first = None
+        for unit, (ux, uy) in sorted((units or {1: (x, y)}).items()):
+            ux, uy = round(ux / g) * g, round(uy / g) * g
+            u = uid()
+            first = first or u
+            mine = {n: p for n, p in pins.items() if p[3] in (0, unit) or (units is None)}
+            props = [('Reference', ref, False, (ux, uy - 16)), ('Value', value, False, (ux, uy + 16)),
+                     ('Footprint', footprint, True, (ux, uy)), ('Datasheet', '~', True, (ux, uy))]
+            for k, v in (fields or {}).items():
+                props.append((k, v, True, (ux, uy)))
+            s = ['(symbol (lib_id "%s") (at %.2f %.2f 0) (unit %d) (exclude_from_sim no) (in_bom %s) '
+                 '(on_board %s) (dnp no) (uuid "%s")' % (key, ux, uy, unit, 'yes' if in_bom else 'no',
+                                                         'yes' if on_board else 'no', u)]
+            for k, v, hide, (px, py) in props:
+                s.append('  (property "%s" "%s" (at %.2f %.2f 0) (effects (font (size 1.27 1.27))%s))'
+                         % (k, v, px, py, ' (hide yes)' if hide else ''))
+            for num in mine:
+                s.append('  (pin "%s" (uuid "%s"))' % (num, uid()))
+            s.append('  (instances (project "%s" (path "/%s" (reference "%s") (unit %d))))' % (self.project, self.root, ref, unit))
+            s.append(')')
+            self.items.append('\n'.join(s))
+            for num, net in (label_pins or {}).items():
+                if num not in mine:
+                    continue
+                px, py, ang, _ = pins[num]
+                lx, ly = ux + px, uy - py
+                # the label points away from the symbol body
+                la = {0: 180, 180: 0, 90: 270, 270: 90}[ang]
+                just = 'right' if la == 180 else 'left'
+                self.items.append('(label "%s" (at %.2f %.2f %d) (fields_autoplaced yes) '
+                                  '(effects (font (size 1.27 1.27)) (justify %s bottom)) (uuid "%s"))'
+                                  % (net, lx, ly, la, just, uid()))
+            for num in nc_pins:
+                if num not in mine:
+                    continue
+                px, py, _, _ = pins[num]
+                self.items.append('(no_connect (at %.2f %.2f) (uuid "%s"))' % (ux + px, uy - py, uid()))
+        return first
 
     def power_flag(self, net, x, y, n):
         """A PWR_FLAG on `net`, so ERC knows the net is driven (it comes in on a connector)."""
@@ -196,6 +218,10 @@ def board_helpers(pcbnew):
         b = pcbnew.BOARD()
         ds = b.GetDesignSettings()
         ds.SetCopperLayerCount(2)
+        # the same rules as the project file, so the autorouter's DSN carries them too
+        ds.m_CopperEdgeClearance = mm(RULES['edge'] + 0.1)   # a little margin for the router
+        ds.m_MinClearance = mm(RULES['clearance'])
+        ds.m_TrackMinWidth = mm(RULES['min_track'])
         ox, oy = ORIGIN
         r = 1.0  # corner radius
         def seg(a, c):
@@ -290,26 +316,80 @@ def board_helpers(pcbnew):
         pcbnew.ZONE_FILLER(b).Fill(b.Zones())
         return zs
 
-    return dict(V=V, new_board=new_board, nets=nets, place=place, holes=holes, pad_xy=pad_xy,
+    def edge_keepout(b, w, d, inset=0.65):
+        """A ring just inside the board edge where tracks and vias are not allowed: the autorouter
+        honours keepouts, but not the board's edge clearance."""
+        ox, oy = ORIGIN
+        z = pcbnew.ZONE(b); z.SetIsRuleArea(True)
+        z.SetLayerSet(pcbnew.LSET.AllCuMask())
+        z.SetDoNotAllowTracks(True); z.SetDoNotAllowVias(True)
+        z.SetDoNotAllowZoneFills(False); z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False)
+        ol = z.Outline(); ol.NewOutline()
+        for x, y in [(ox, oy), (ox + w, oy), (ox + w, oy + d), (ox, oy + d)]:
+            ol.Append(mm(x), mm(y))
+        ol.NewHole()
+        for x, y in [(ox + inset, oy + inset), (ox + inset, oy + d - inset), (ox + w - inset, oy + d - inset), (ox + w - inset, oy + inset)]:
+            ol.Append(mm(x), mm(y), -1, 0)
+        b.Add(z)
+
+    return dict(V=V, new_board=new_board, edge_keepout=edge_keepout, nets=nets, place=place, holes=holes, pad_xy=pad_xy,
                 track=track, via=via, text=text, rect=rect, pour=pour)
 
 
 # ---------------------------------------------------------------- autorouting
-def autoroute(pcbnew, board, folder, name, passes=40):
+def autoroute(pcbnew, board, folder, name, passes=40, timeout=3600):
     """Route every unrouted connection with Freerouting (headless), keeping existing tracks.
     Hand-routed tracks should be locked first: they export as protected wiring.
     Writes <folder>/out/route/<name>.dsn and .ses (kept for inspection)."""
     rd = os.path.join(folder, 'out', 'route')
     os.makedirs(rd, exist_ok=True)
     dsn, ses = os.path.join(rd, name + '.dsn'), os.path.join(rd, name + '.ses')
-    if os.path.exists(ses):
-        os.remove(ses)
     if not pcbnew.ExportSpecctraDSN(board, dsn):
         raise RuntimeError('DSN export failed')
-    r = subprocess.run(['java', '-jar', FREEROUTING, '-de', dsn, '-do', ses, '-mp', str(passes),
-                        '--gui.enabled=false'], capture_output=True, text=True, timeout=900)
-    open(os.path.join(rd, 'freerouting.log'), 'w').write(r.stdout + r.stderr)
+    # an unchanged board (same DSN) reuses the last session: routing can take many minutes
+    import hashlib
+    digest = hashlib.sha256(open(dsn, 'rb').read()).hexdigest()
+    stamp = os.path.join(rd, name + '.dsn.sha256')
+    if os.path.exists(ses) and os.path.exists(stamp) and open(stamp).read() == digest:
+        if not pcbnew.ImportSpecctraSES(board, ses):
+            raise RuntimeError('SES import failed')
+        _fix_necks(pcbnew, board)
+        return
+    for f in (ses, stamp):
+        if os.path.exists(f):
+            os.remove(f)
+    with open(os.path.join(rd, 'freerouting.log'), 'w') as log:   # written as it runs
+        subprocess.run(['java', '-jar', FREEROUTING, '-de', dsn, '-do', ses, '-mp', str(passes),
+                        '--gui.enabled=false'], stdout=log, stderr=subprocess.STDOUT, timeout=timeout)
     if not os.path.exists(ses):
         raise RuntimeError('Freerouting wrote no session; see out/route/freerouting.log')
     if not pcbnew.ImportSpecctraSES(board, ses):
         raise RuntimeError('SES import failed')
+    open(stamp, 'w').write(digest)
+    _fix_necks(pcbnew, board)
+
+
+def _fix_necks(pcbnew, board):
+    """Freerouting sometimes necks a track below the minimum where it enters a pad: widen those."""
+    lo = pcbnew.FromMM(RULES['min_track'])
+    for t in board.GetTracks():
+        if t.GetClass() == 'PCB_TRACK' and t.GetWidth() < lo:
+            t.SetWidth(lo)
+    # two vias of one net almost on top of each other (a router artefact): keep the first, and
+    # join the second's position to it on both layers so every track stays connected
+    gap = pcbnew.FromMM(0.5)
+    vias = [t for t in board.GetTracks() if t.GetClass() == 'PCB_VIA']
+    gone = set()
+    for i, a in enumerate(vias):
+        if id(a) in gone:
+            continue
+        for c in vias[i + 1:]:
+            if id(c) in gone or a.GetNetCode() != c.GetNetCode():
+                continue
+            d = (a.GetPosition() - c.GetPosition()).EuclideanNorm()
+            if d - (a.GetDrillValue() + c.GetDrillValue()) / 2 < gap:
+                for layer in (pcbnew.F_Cu, pcbnew.B_Cu):
+                    t = pcbnew.PCB_TRACK(board); t.SetStart(a.GetPosition()); t.SetEnd(c.GetPosition())
+                    t.SetWidth(max(lo, pcbnew.FromMM(RULES['track']))); t.SetLayer(layer); t.SetNet(a.GetNet())
+                    board.Add(t)
+                board.Remove(c); gone.add(id(c))

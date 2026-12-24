@@ -10,10 +10,14 @@ KC=/Applications/KiCad/KiCad.app/Contents
 PY="$KC/Frameworks/Python.framework/Versions/Current/bin/python3"
 K="$KC/MacOS/kicad-cli"
 
-"$PY" gen.py 2>&1 | grep -v -e wxApp -e stdpbase || true
+mkdir -p out
+"$PY" gen.py > out/gen.log 2>&1 || { grep -v -e wxApp -e stdpbase out/gen.log; echo "gen.py failed: see out/gen.log"; exit 1; }
+grep -v -e wxApp -e stdpbase out/gen.log || true
 "$K" sch upgrade "$B.kicad_sch" >/dev/null
 
-rm -rf out && mkdir -p out/gerbers
+# keep out/route/ (the autorouter cache); clear the rest
+find out -mindepth 1 -maxdepth 1 ! -name route ! -name gen.log -exec rm -rf {} + 2>/dev/null || true
+mkdir -p out/gerbers
 # electrical rules: must be clean
 "$K" sch erc --severity-all --exit-code-violations -o out/erc.rpt "$B.kicad_sch" > out/erc.log || { cat out/erc.log; echo "ERC failed: see out/erc.rpt"; exit 1; }
 grep Found out/erc.log
