@@ -1,0 +1,1696 @@
+# price snapshot written by tools/parts.py fetch; do not edit
+date: '2026-12-24'
+lcsc:
+  C10183:
+    mpn: P6KE16A
+    mfr: RUILON
+    package: DO-15
+    desc: 22.5VC Clamp 27A@10/1000us Ipp TVS DIODE DO-15
+    stock: 395
+    moq: 5
+    mult: 5
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 5
+      - 0.1031
+    - - 50
+      - 0.0881
+    - - 150
+      - 0.0806
+    - - 500
+      - 0.0749
+    - - 2000
+      - 0.0622
+    - - 4000
+      - 0.06
+    url: https://www.lcsc.com/product-detail/C10183.html
+  C10193:
+    mpn: P6KE56A
+    mfr: RUILON
+    package: DO-15
+    desc: 77VC Clamp 7.8A@10/1000us Ipp TVS DIODE DO-15
+    stock: 1170
+    moq: 5
+    mult: 5
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 5
+      - 0.0898
+    - - 50
+      - 0.0715
+    - - 150
+      - 0.0624
+    - - 500
+      - 0.0555
+    - - 2000
+      - 0.0501
+    - - 4000
+      - 0.0473
+    url: https://www.lcsc.com/product-detail/C10193.html
+  C109225:
+    mpn: LTV-817-C
+    mfr: LITEON
+    package: DIP-4
+    desc: Phototransistor Output 5kVrms 1 Channel DIP-4
+    stock: 43375
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.0833
+    - - 50
+      - 0.0674
+    - - 200
+      - 0.0542
+    - - 500
+      - 0.0482
+    - - 2000
+      - 0.0435
+    - - 5000
+      - 0.0411
+    url: https://www.lcsc.com/product-detail/C109225.html
+  C111607:
+    mpn: IRL540NPBF
+    mfr: Infineon
+    package: TO-220AB
+    desc: N-Channel 100V 36A 140W Through Hole TO-220AB
+    stock: 664
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.0059
+    - - 10
+      - 0.7859
+    - - 50
+      - 0.6767
+    - - 100
+      - 0.5675
+    - - 500
+      - 0.503
+    - - 1000
+      - 0.4683
+    url: https://www.lcsc.com/product-detail/C111607.html
+  C124482:
+    mpn: 2N3904BU
+    mfr: onsemi
+    package: TO-92
+    desc: Bipolar (BJT) Transistor NPN 40V 200mA 300MHz 625mW Through Hole TO-92
+    stock: 29780
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1015
+    - - 50
+      - 0.081
+    - - 150
+      - 0.0708
+    - - 1000
+      - 0.0536
+    - - 2000
+      - 0.0474
+    - - 5000
+      - 0.0443
+    url: https://www.lcsc.com/product-detail/C124482.html
+  C132955:
+    mpn: 1.5KE68A
+    mfr: ST
+    package: DO-201
+    desc: 121VC Clamp 83A@8/20us Ipp TVS DIODE DO-201
+    stock: 16
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.2295
+    - - 10
+      - 0.2246
+    - - 30
+      - 0.2214
+    - - 100
+      - 0.2165
+    url: https://www.lcsc.com/product-detail/C132955.html
+  C1330019:
+    mpn: 2200LL-221-H-RC
+    mfr: BOURNS
+    package: Through Hole,D=27.9mm
+    desc: 4.4A 220uH ±15% 63mΩ Through Hole,D=27.9mm Fixed Inductors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 2.1642
+    - - 200
+      - 0.838
+    - - 500
+      - 0.8087
+    - - 1000
+      - 0.7933
+    url: https://www.lcsc.com/product-detail/C1330019.html
+  C1335261:
+    mpn: 2000-330-H-RC
+    mfr: BOURNS
+    package: Through Hole,D=17.3mm
+    desc: 3.5A 33uH ±20% 54mΩ Through Hole,D=17.3mm Fixed Inductors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 2.0814
+    - - 200
+      - 0.8064
+    - - 360
+      - 0.778
+    - - 1080
+      - 0.7638
+    url: https://www.lcsc.com/product-detail/C1335261.html
+  C1364243:
+    mpn: MFR-25FBF52-3K09
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 3.09kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 7300
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0092
+    - - 500
+      - 0.009
+    - - 2000
+      - 0.0089
+    - - 5000
+      - 0.0088
+    url: https://www.lcsc.com/product-detail/C1364243.html
+  C1364273:
+    mpn: MFR-25FBF52-18K7
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 18.7kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 500
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0169
+    - - 500
+      - 0.0134
+    - - 2000
+      - 0.0115
+    - - 5000
+      - 0.0103
+    - - 25000
+      - 0.0093
+    - - 50000
+      - 0.0088
+    url: https://www.lcsc.com/product-detail/C1364273.html
+  C1364426:
+    mpn: MFR-25FBF52-1K5
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 1.5kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 1520
+    moq: 20
+    mult: 20
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 20
+      - 0.0233
+    - - 200
+      - 0.0185
+    - - 1000
+      - 0.0158
+    - - 2000
+      - 0.0142
+    - - 10000
+      - 0.0128
+    - - 20000
+      - 0.0121
+    url: https://www.lcsc.com/product-detail/C1364426.html
+  C1364484:
+    mpn: MFR-25FBF52-1K
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 1kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 13720
+    moq: 20
+    mult: 20
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 20
+      - 0.0251
+    - - 200
+      - 0.0195
+    - - 1000
+      - 0.0164
+    - - 2000
+      - 0.0146
+    - - 10000
+      - 0.013
+    - - 20000
+      - 0.0121
+    url: https://www.lcsc.com/product-detail/C1364484.html
+  C1367494:
+    mpn: MFR-25FBF52-4K12
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 4.12kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 9150
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0176
+    - - 500
+      - 0.0139
+    - - 2000
+      - 0.0118
+    - - 5000
+      - 0.0106
+    - - 25000
+      - 0.0095
+    - - 50000
+      - 0.0089
+    url: https://www.lcsc.com/product-detail/C1367494.html
+  C1369703:
+    mpn: MFR-12FTF52-120R
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 120Ω 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0044
+    - - 200
+      - 0.0017
+    url: https://www.lcsc.com/product-detail/C1369703.html
+  C1369800:
+    mpn: MFR-12FTF52-100K
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 100kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0044
+    - - 200
+      - 0.0017
+    url: https://www.lcsc.com/product-detail/C1369800.html
+  C1369900:
+    mpn: MFR-25FBF52-330R
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 330Ω 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 5850
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0205
+    - - 500
+      - 0.0162
+    - - 2000
+      - 0.0137
+    - - 5000
+      - 0.0123
+    - - 20000
+      - 0.011
+    - - 50000
+      - 0.0104
+    url: https://www.lcsc.com/product-detail/C1369900.html
+  C1371015:
+    mpn: MFR-12FTF52-1K
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 1kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 200
+    moq: 50
+    mult: 50
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 50
+      - 0.0044
+    - - 1500
+      - 0.0043
+    - - 5000
+      - 0.0042
+    url: https://www.lcsc.com/product-detail/C1371015.html
+  C1371370:
+    mpn: MFR-12FTF52-4K7
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 4.7kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0044
+    - - 200
+      - 0.0017
+    url: https://www.lcsc.com/product-detail/C1371370.html
+  C1371435:
+    mpn: MFR-25FBF52-4K7
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 4.7kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 20
+    mult: 20
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 20
+      - 0.0224
+    - - 200
+      - 0.0179
+    - - 1000
+      - 0.0153
+    - - 2000
+      - 0.0138
+    - - 10000
+      - 0.0125
+    - - 20000
+      - 0.0118
+    url: https://www.lcsc.com/product-detail/C1371435.html
+  C1371450:
+    mpn: MFR-12FTF52-330R
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 330Ω 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 50
+    mult: 50
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0088
+    - - 500
+      - 0.007
+    - - 1500
+      - 0.006
+    - - 5000
+      - 0.0054
+    - - 25000
+      - 0.0048
+    - - 50000
+      - 0.0045
+    url: https://www.lcsc.com/product-detail/C1371450.html
+  C139390:
+    mpn: CD4021BE
+    mfr: TI
+    package: DIP-16
+    desc: 3V~18V 1 60ns@15V,50pF Parallel or Serial to Serial DIP-16 Shift Registers RoHS
+    stock: 55
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.2962
+    - - 10
+      - 1.0664
+    - - 25
+      - 0.9391
+    - - 100
+      - 0.7969
+    - - 500
+      - 0.7341
+    - - 1000
+      - 0.7044
+    url: https://www.lcsc.com/product-detail/C139390.html
+  C151075:
+    mpn: 01110501Z
+    mfr: Littelfuse
+    package: Through Hole
+    desc: Cylindrical 10A Clip Through Hole Fuseholders RoHS
+    stock: 1520
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1711
+    - - 50
+      - 0.1361
+    - - 150
+      - 0.1211
+    - - 500
+      - 0.1023
+    - - 2000
+      - 0.094
+    - - 4000
+      - 0.089
+    url: https://www.lcsc.com/product-detail/C151075.html
+  C1519255:
+    mpn: MFR-25FBF52-10K
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 10kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 14400
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0195
+    - - 500
+      - 0.0152
+    - - 2000
+      - 0.0128
+    - - 5000
+      - 0.0114
+    - - 20000
+      - 0.0101
+    - - 50000
+      - 0.0095
+    url: https://www.lcsc.com/product-detail/C1519255.html
+  C1548382:
+    mpn: CD74HCT241E
+    mfr: TI
+    package: PDIP-20
+    desc: TTL Compatible CMOS 4.5V~5.5V 4 2 38ns@4.5V,50pF PDIP-20 Buffers, Drivers, Receivers, Transceivers RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: stop_product
+    breaks:
+    - - 1
+      - 1.3678
+    - - 10
+      - 1.3347
+    - - 40
+      - 1.3141
+    - - 100
+      - 1.292
+    url: https://www.lcsc.com/product-detail/C1548382.html
+  C1562150:
+    mpn: MF-RG500-0
+    mfr: BOURNS
+    package: Through Hole
+    desc: Polymeric PTC Resettable Fuse 16V 5A Through Hole
+    stock: 2
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.7371
+    - - 10
+      - 0.7206
+    - - 30
+      - 0.7107
+    - - 100
+      - 0.6991
+    url: https://www.lcsc.com/product-detail/C1562150.html
+  C1579417:
+    mpn: LLS1K103MELC
+    mfr: Nichicon
+    package: Through Hole,D35xL50mm
+    desc: 10000uF ±20% 80V Aluminum Electrolytic Capacitors Through Hole,D35xL50mm 3000hrs@85℃
+    stock: 11
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 13.7768
+    - - 10
+      - 13.3913
+    url: https://www.lcsc.com/product-detail/C1579417.html
+  C1588447:
+    mpn: EEU-FR1A681B
+    mfr: PANASONIC
+    package: Through Hole,D8xL11.5mm
+    desc: ±20% 10V 680uF 56mΩ Through Hole,D8xL11.5mm Aluminum Electrolytic Capacitors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0949
+    - - 200
+      - 0.0368
+    - - 500
+      - 0.0355
+    - - 1000
+      - 0.0348
+    url: https://www.lcsc.com/product-detail/C1588447.html
+  C1588670:
+    mpn: EEU-FR1E471LB
+    mfr: PANASONIC
+    package: Through Hole,D8xL20mm
+    desc: ±20% 25V 470uF 30mΩ Through Hole,D8xL20mm Aluminum Electrolytic Capacitors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.1048
+    - - 200
+      - 0.0406
+    - - 500
+      - 0.0392
+    - - 1000
+      - 0.0385
+    url: https://www.lcsc.com/product-detail/C1588670.html
+  C1669291:
+    mpn: UHE1C681MPD
+    mfr: Nichicon
+    package: Through Hole
+    desc: ±20% 16V 680uF Through Hole Aluminum Electrolytic Capacitors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.2168
+    - - 200
+      - 0.0839
+    - - 500
+      - 0.081
+    - - 1000
+      - 0.0795
+    url: https://www.lcsc.com/product-detail/C1669291.html
+  C177060:
+    mpn: SB540-T
+    mfr: DIODES
+    package: DO-201AD
+    desc: 40V 1 Independent 550mV@5A 5A DO-201AD Single Diodes RoHS
+    stock: 27
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.9673
+    - - 10
+      - 0.9457
+    - - 30
+      - 0.9308
+    - - 100
+      - 0.9176
+    url: https://www.lcsc.com/product-detail/C177060.html
+  C178715:
+    mpn: EEUFR1V471
+    mfr: PANASONIC
+    package: Through Hole,D10xL16mm
+    desc: 470uF 35V Aluminum Electrolytic Capacitors Through Hole,D10xL16mm 8000hrs@105℃
+    stock: 0
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.4636
+    - - 50
+      - 0.3874
+    - - 150
+      - 0.3548
+    - - 500
+      - 0.2967
+    - - 2500
+      - 0.2785
+    - - 5000
+      - 0.2676
+    url: https://www.lcsc.com/product-detail/C178715.html
+  C185485:
+    mpn: MIC4427YN
+    mfr: MICROCHIP
+    package: PDIP-8
+    desc: 1.5A 4.5V~18V 1.5A PDIP-8 Gate Drivers RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.1069
+    - - 10
+      - 1.0977
+    - - 30
+      - 1.093
+    - - 100
+      - 1.0807
+    url: https://www.lcsc.com/product-detail/C185485.html
+  C208478:
+    mpn: MF-R075
+    mfr: BOURNS
+    package: Through Hole,P=5.08mm
+    desc: Polymeric PTC Resettable Fuse 60V 750mA Through Hole P=5.08mm
+    stock: 1820
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1447
+    - - 50
+      - 0.1147
+    - - 150
+      - 0.0997
+    - - 500
+      - 0.0885
+    - - 2500
+      - 0.0795
+    - - 5000
+      - 0.075
+    url: https://www.lcsc.com/product-detail/C208478.html
+  C208481:
+    mpn: MF-R110
+    mfr: BOURNS
+    package: Through Hole,P=5.08mm
+    desc: Polymeric PTC Resettable Fuse 30V 1.1A Through Hole P=5.08mm
+    stock: 3180
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1351
+    - - 50
+      - 0.1067
+    - - 150
+      - 0.0925
+    - - 500
+      - 0.0819
+    - - 2500
+      - 0.0733
+    - - 5000
+      - 0.0691
+    url: https://www.lcsc.com/product-detail/C208481.html
+  C208488:
+    mpn: MF-R400
+    mfr: BOURNS
+    package: Through Hole,P=5.08mm
+    desc: Polymeric PTC Resettable Fuse 30V 4A Through Hole P=5.08mm
+    stock: 5875
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.222
+    - - 50
+      - 0.1855
+    - - 150
+      - 0.1699
+    - - 500
+      - 0.1503
+    - - 2500
+      - 0.1416
+    - - 5000
+      - 0.1364
+    url: https://www.lcsc.com/product-detail/C208488.html
+  C21149:
+    mpn: LM2596T-ADJ/NOPB
+    mfr: TI
+    package: TO-220-5(T)
+    desc: 150kHz Step-down type Adjustable 1.2V~37V 3A TO-220-5(T) Voltage Regulators - DC DC Switching Regulators
+      RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: stop_product
+    breaks:
+    - - 1
+      - 3.1927
+    - - 10
+      - 2.6798
+    - - 45
+      - 2.3582
+    - - 90
+      - 2.0284
+    - - 450
+      - 1.88
+    - - 900
+      - 1.8157
+    url: https://www.lcsc.com/product-detail/C21149.html
+  C2167206:
+    mpn: K104K15X7RF5TL2
+    mfr: VISHAY
+    package: Through Hole,P=2.5mm
+    desc: 100nF ±10% 50V Ceramic Capacitor X7R Through Hole,P=2.5mm
+    stock: 0
+    moq: 5
+    mult: 5
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 5
+      - 0.0625
+    - - 50
+      - 0.0612
+    - - 150
+      - 0.0604
+    - - 500
+      - 0.0596
+    url: https://www.lcsc.com/product-detail/C2167206.html
+  C22371890:
+    mpn: R-78E5.0-1.0
+    mfr: YLPTEC
+    package: SIP,11.6x7.5mm
+    desc: Buck DC DC Converter 1 Output 5V 1A 7V~36V Input
+    stock: 2407
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 4.2168
+    - - 10
+      - 3.6433
+    - - 43
+      - 3.3031
+    - - 86
+      - 2.9597
+    - - 516
+      - 2.8003
+    - - 989
+      - 2.7279
+    url: https://www.lcsc.com/product-detail/C22371890.html
+  C238127:
+    mpn: '5011'
+    mfr: Keystone
+    package: '-'
+    desc: Test Points RoHS
+    stock: 16327
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.3693
+    - - 10
+      - 0.2873
+    - - 30
+      - 0.2512
+    - - 100
+      - 0.2068
+    - - 500
+      - 0.1872
+    - - 1000
+      - 0.1757
+    url: https://www.lcsc.com/product-detail/C238127.html
+  C238928:
+    mpn: 1N4744A
+    mfr: onsemi
+    package: DO-41
+    desc: Zener Diode Independent 15V 1W Through Hole,D2.03xL4.06mm
+    stock: 7840
+    moq: 10
+    mult: 10
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 10
+      - 0.0871
+    - - 100
+      - 0.0646
+    - - 250
+      - 0.0514
+    - - 1000
+      - 0.043
+    - - 6000
+      - 0.0362
+    - - 9000
+      - 0.0328
+    url: https://www.lcsc.com/product-detail/C238928.html
+  C2474:
+    mpn: 1N5819
+    mfr: MDD(Microdiode Semiconductor)
+    package: DO-41
+    desc: Diode 40V 1A Through Hole DO-41
+    stock: 60040
+    moq: 20
+    mult: 20
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 20
+      - 0.0379
+    - - 200
+      - 0.0306
+    - - 600
+      - 0.0266
+    - - 5000
+      - 0.0197
+    - - 10000
+      - 0.0176
+    - - 20000
+      - 0.0165
+    url: https://www.lcsc.com/product-detail/C2474.html
+  C2650:
+    mpn: IRFB4110PBF
+    mfr: Infineon
+    package: TO-220
+    desc: N-Channel 100V 180A 370W Through Hole TO-220
+    stock: 11864
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.9891
+    - - 10
+      - 0.8757
+    - - 50
+      - 0.672
+    - - 100
+      - 0.5915
+    - - 600
+      - 0.5587
+    - - 900
+      - 0.5422
+    url: https://www.lcsc.com/product-detail/C2650.html
+  C2847314:
+    mpn: 54602-908LF
+    mfr: Amphenol
+    package: Through Hole
+    desc: Jack Modular Connector Through Hole Unshielded cat3
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tray
+    status: normal
+    breaks:
+    - - 1
+      - 0.4467
+    - - 10
+      - 0.4384
+    - - 30
+      - 0.4334
+    - - 130
+      - 0.3904
+    url: https://www.lcsc.com/product-detail/C2847314.html
+  C2906765:
+    mpn: '5010'
+    mfr: Keystone
+    package: '-'
+    desc: Test Points RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.4763
+    - - 10
+      - 0.379
+    - - 30
+      - 0.3362
+    - - 100
+      - 0.2851
+    - - 500
+      - 0.262
+    - - 1000
+      - 0.2472
+    url: https://www.lcsc.com/product-detail/C2906765.html
+  C33441747:
+    error: not found
+  C3351744:
+    mpn: MFR-25FBF52-22K
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 22kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0047
+    - - 200
+      - 0.0019
+    - - 500
+      - 0.0018
+    url: https://www.lcsc.com/product-detail/C3351744.html
+  C3356784:
+    mpn: MFR-12FTF52-10K
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 10kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 50
+    mult: 50
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 50
+      - 0.0113
+    - - 500
+      - 0.0089
+    - - 1500
+      - 0.0076
+    - - 5000
+      - 0.0068
+    - - 25000
+      - 0.0061
+    - - 50000
+      - 0.0057
+    url: https://www.lcsc.com/product-detail/C3356784.html
+  C3406496:
+    mpn: MFR-12FTF52-3K3
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 3.3kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 4650
+    moq: 50
+    mult: 50
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 50
+      - 0.0088
+    - - 500
+      - 0.0069
+    - - 1500
+      - 0.0059
+    - - 5000
+      - 0.0053
+    - - 25000
+      - 0.0048
+    - - 50000
+      - 0.0045
+    url: https://www.lcsc.com/product-detail/C3406496.html
+  C3421622:
+    mpn: MFR-12FTF52-2K2
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 2.2kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0044
+    - - 200
+      - 0.0017
+    url: https://www.lcsc.com/product-detail/C3421622.html
+  C3454390:
+    mpn: MFR-25FBF52-2K2
+    mfr: YAGEO
+    package: Through Hole,D2.4xL6.3mm
+    desc: 2.2kΩ 250mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D2.4xL6.3mm Through Hole Resistors RoHS
+    stock: 17100
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0201
+    - - 500
+      - 0.0158
+    - - 2000
+      - 0.0134
+    - - 5000
+      - 0.0119
+    - - 20000
+      - 0.0107
+    - - 50000
+      - 0.01
+    url: https://www.lcsc.com/product-detail/C3454390.html
+  C3491257:
+    mpn: MFR-12FTF52-10R
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 10Ω 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.0044
+    - - 200
+      - 0.0017
+    url: https://www.lcsc.com/product-detail/C3491257.html
+  C3496321:
+    mpn: MFR-12FTF52-18K
+    mfr: YAGEO
+    package: Through Hole,D1.9xL3.4mm
+    desc: 18kΩ 167mW Metal Film Resistor ±100ppm/℃ ±1% Through Hole,D1.9xL3.4mm Through Hole Resistors RoHS
+    stock: 2200
+    moq: 50
+    mult: 50
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 50
+      - 0.0046
+    - - 500
+      - 0.0045
+    - - 1500
+      - 0.0044
+    url: https://www.lcsc.com/product-detail/C3496321.html
+  C3761330:
+    mpn: SL12 15004
+    mfr: Ametherm
+    package: '-'
+    desc: 15Ω 4A Inrush Current Limiters (ICL) RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.4058
+    - - 200
+      - 0.1571
+    - - 500
+      - 0.1516
+    - - 1000
+      - 0.1488
+    url: https://www.lcsc.com/product-detail/C3761330.html
+  C41425356:
+    error: not found
+  C417544:
+    mpn: SB5100
+    mfr: LRC
+    package: DO-201AD
+    desc: Diode 100V 5A Through Hole DO-201AD
+    stock: 640
+    moq: 5
+    mult: 5
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.29
+    - - 50
+      - 0.2299
+    - - 150
+      - 0.2041
+    - - 800
+      - 0.172
+    - - 2400
+      - 0.1577
+    - - 4800
+      - 0.1491
+    url: https://www.lcsc.com/product-detail/C417544.html
+  C428721:
+    mpn: XT30UPB-M
+    mfr: Changzhou Amass Elec
+    package: '-'
+    desc: PCB Vertical Connector XT30UPB30-M.G.* Male Plug for Battery Board
+    stock: 48600
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2661
+    - - 50
+      - 0.2507
+    - - 1000
+      - 0.1979
+    - - 5000
+      - 0.1902
+    url: https://www.lcsc.com/product-detail/C428721.html
+  C428722:
+    mpn: XT60PW-F
+    mfr: Changzhou Amass Elec
+    package: '-'
+    desc: PCB Connector  XT60PW-F  2-Pin Right Angle Female Plug  30A High Current Gold Plated  Yellow
+    stock: 81300
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.6517
+    - - 10
+      - 0.6137
+    - - 250
+      - 0.4847
+    - - 1000
+      - 0.4665
+    url: https://www.lcsc.com/product-detail/C428722.html
+  C4355043:
+    mpn: PREC040SAAN-RC
+    mfr: Sullins
+    package: Through Hole,P=2.54mm
+    desc: Pin Header 40 Position 2.54mm Pitch Single Row Through Hole -40℃~+105℃
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.7048
+    - - 200
+      - 0.2734
+    - - 500
+      - 0.2639
+    - - 1000
+      - 0.2592
+    url: https://www.lcsc.com/product-detail/C4355043.html
+  C445425:
+    mpn: UHE1E471MPD
+    mfr: Nichicon
+    package: Through Hole,D8xL20mm
+    desc: 470uF 25V Aluminum Electrolytic Capacitors Through Hole,D8xL20mm 7000hrs@105℃
+    stock: 50
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1943
+    - - 50
+      - 0.1543
+    - - 200
+      - 0.1371
+    - - 400
+      - 0.1157
+    - - 2000
+      - 0.1062
+    - - 5000
+      - 0.1004
+    url: https://www.lcsc.com/product-detail/C445425.html
+  C480516:
+    mpn: '1715721'
+    mfr: Phoenix Contact
+    package: Through Hole,P=5.08mm
+    desc: 2 Position Wire to Board Terminal Block Through Hole 5.08mm
+    stock: 6181
+    moq: 1
+    mult: 1
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.5108
+    - - 10
+      - 0.3975
+    - - 30
+      - 0.3498
+    - - 250
+      - 0.2809
+    - - 500
+      - 0.2546
+    - - 1000
+      - 0.2382
+    url: https://www.lcsc.com/product-detail/C480516.html
+  C5114343:
+    mpn: EEU-FR1E101B
+    mfr: PANASONIC
+    package: Through Hole,D6.3xL12.7mm
+    desc: ±20% 25V 100uF Through Hole,D6.3xL12.7mm Aluminum Electrolytic Capacitors RoHS
+    stock: 26
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 0.5815
+    - - 10
+      - 0.4642
+    - - 30
+      - 0.413
+    - - 100
+      - 0.3502
+    - - 500
+      - 0.3222
+    - - 1000
+      - 0.3056
+    url: https://www.lcsc.com/product-detail/C5114343.html
+  C5139867:
+    mpn: WP710A10YD
+    mfr: Kingbright
+    package: Through Hole,D=3mm
+    desc: Yellow 590nm LED Indication - Discrete 2.4V Through Hole,D=3mm
+    stock: 45
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1658
+    - - 50
+      - 0.1325
+    - - 150
+      - 0.1182
+    - - 1000
+      - 0.0964
+    - - 2000
+      - 0.0884
+    - - 5000
+      - 0.0837
+    url: https://www.lcsc.com/product-detail/C5139867.html
+  C52457:
+    mpn: CD14538BE
+    mfr: TI
+    package: DIP-16
+    desc: Schmitt trigger DIP-16 Multivibrators RoHS
+    stock: 1447
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 2.3038
+    - - 10
+      - 1.9653
+    - - 25
+      - 1.6038
+    - - 100
+      - 1.3885
+    - - 500
+      - 1.29
+    - - 1000
+      - 1.2472
+    url: https://www.lcsc.com/product-detail/C52457.html
+  C5246148:
+    error: not found
+  C527398:
+    mpn: LM2576HVT-ADJ/NOPB
+    mfr: TI
+    package: TO-220-5
+    desc: 52kHz Step-down type Adjustable 1.23V~57V 3A TO-220-5 Voltage Regulators - DC DC Switching Regulators
+      RoHS
+    stock: 90
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 4.0071
+    - - 10
+      - 3.3371
+    - - 45
+      - 2.9938
+    - - 90
+      - 2.6457
+    - - 450
+      - 2.4864
+    - - 900
+      - 2.4141
+    url: https://www.lcsc.com/product-detail/C527398.html
+  C5828287:
+    mpn: PH1-02-UA
+    mfr: ADAM TECH
+    package: Through Hole,P=2.54mm
+    desc: Pin Header 2 Position 2.54mm Pitch Single Row Through Hole -40℃~+105℃
+    stock: 0
+    moq: 10
+    mult: 10
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 10
+      - 0.0585
+    - - 100
+      - 0.0461
+    - - 300
+      - 0.04
+    - - 1000
+      - 0.0354
+    - - 5000
+      - 0.0317
+    - - 10000
+      - 0.0298
+    url: https://www.lcsc.com/product-detail/C5828287.html
+  C5831626:
+    mpn: WP710A10ID
+    mfr: Kingbright
+    package: Through Hole,D=2.9mm
+    desc: Red 627nm LED Indication - Discrete 2.3V Through Hole,D=2.9mm
+    stock: 3060
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1494
+    - - 50
+      - 0.1179
+    - - 150
+      - 0.1021
+    - - 500
+      - 0.0903
+    - - 2500
+      - 0.0809
+    - - 5000
+      - 0.0762
+    url: https://www.lcsc.com/product-detail/C5831626.html
+  C6001420:
+    mpn: WP710A10GD
+    mfr: Kingbright
+    package: Through Hole,D=2.9mm
+    desc: Emerald Green 565nm LED Indication - Discrete 2.2V Through Hole,D=2.9mm
+    stock: 755
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1499
+    - - 50
+      - 0.1187
+    - - 150
+      - 0.1031
+    - - 1000
+      - 0.0862
+    - - 2000
+      - 0.0769
+    - - 5000
+      - 0.0722
+    url: https://www.lcsc.com/product-detail/C6001420.html
+  C6358405:
+    mpn: PPTC221LFBN-RC
+    mfr: Sullins
+    package: Through Hole,P=2.54mm
+    desc: Female Header 22 Position 2.54mm Pitch Single Row Through Hole -40℃~+105℃
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tray
+    status: normal
+    breaks:
+    - - 1
+      - 1.9094
+    - - 200
+      - 0.7628
+    - - 500
+      - 0.7368
+    - - 1000
+      - 0.7238
+    url: https://www.lcsc.com/product-detail/C6358405.html
+  C640345:
+    mpn: MCP2562-E/P
+    mfr: MICROCHIP
+    package: PDIP-8
+    desc: 4.5V~5.5V CAN Transceiver 1Mbps PDIP-8 Drivers, Receivers, Transceivers RoHS
+    stock: 94
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 2.3321
+    - - 10
+      - 1.9633
+    - - 30
+      - 1.7317
+    - - 100
+      - 1.4952
+    - - 500
+      - 1.3894
+    - - 1000
+      - 1.3431
+    url: https://www.lcsc.com/product-detail/C640345.html
+  C713608:
+    mpn: BC327-40
+    mfr: LGE
+    package: TO-92
+    desc: Bipolar (BJT) Transistor PNP 45V 800mA 260MHz 625mW Through Hole TO-92
+    stock: 3190
+    moq: 10
+    mult: 10
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 10
+      - 0.0626
+    - - 100
+      - 0.0508
+    - - 300
+      - 0.0449
+    - - 2000
+      - 0.0374
+    - - 4000
+      - 0.0338
+    - - 10000
+      - 0.0321
+    url: https://www.lcsc.com/product-detail/C713608.html
+  C7165039:
+    mpn: '1715789'
+    mfr: Phoenix Contact
+    package: Through Hole,P=5.08mm
+    desc: -40℃~+105℃ 15A 1x8P 300V Green 14~26 Through Hole 8 1 5.08mm Through Hole,P=5.08mm Wire to Board RoHS
+    stock: 40
+    moq: 1
+    mult: 1
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.47
+    - - 10
+      - 1.2085
+    - - 50
+      - 1.0655
+    - - 100
+      - 0.9027
+    - - 500
+      - 0.8304
+    - - 1000
+      - 0.7991
+    url: https://www.lcsc.com/product-detail/C7165039.html
+  C840659:
+    mpn: 4609X-101-472LF
+    mfr: BOURNS
+    package: SIP-9-2.54mm
+    desc: 8 ±2% 4.7kΩ 200mW ±100ppm/℃ SIP-9-2.54mm Resistor Networks, Arrays RoHS
+    stock: 2095
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2919
+    - - 50
+      - 0.2263
+    - - 150
+      - 0.1982
+    - - 500
+      - 0.1631
+    - - 2500
+      - 0.1475
+    - - 5000
+      - 0.1381
+    url: https://www.lcsc.com/product-detail/C840659.html
+  C840662:
+    mpn: 4608X-102-103LF
+    mfr: BOURNS
+    package: SIP-8
+    desc: 4 ±2% 10kΩ 300mW ±100ppm/℃ SIP-8 Resistor Networks, Arrays RoHS
+    stock: 155
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2368
+    - - 50
+      - 0.1835
+    - - 150
+      - 0.1607
+    - - 500
+      - 0.1323
+    - - 2500
+      - 0.1196
+    - - 5000
+      - 0.112
+    url: https://www.lcsc.com/product-detail/C840662.html
+  C840666:
+    mpn: 4605X-101-103LF
+    mfr: BOURNS
+    package: SIP-5
+    desc: 4 ±2% 10kΩ 200mW ±100ppm/℃ SIP-5 Resistor Networks, Arrays RoHS
+    stock: 110
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1748
+    - - 50
+      - 0.1374
+    - - 150
+      - 0.1214
+    - - 1000
+      - 0.1014
+    - - 2000
+      - 0.0925
+    - - 5000
+      - 0.0872
+    url: https://www.lcsc.com/product-detail/C840666.html
+  C84067:
+    mpn: UF4007
+    mfr: Changzhou Starsea Elec
+    package: DO-41
+    desc: 75ns 1kV 1.7V@1A 1A DO-41 Single Diodes RoHS
+    stock: 1620
+    moq: 20
+    mult: 20
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 20
+      - 0.0301
+    - - 200
+      - 0.0238
+    - - 600
+      - 0.0204
+    - - 5000
+      - 0.0183
+    - - 10000
+      - 0.0164
+    - - 20000
+      - 0.0155
+    url: https://www.lcsc.com/product-detail/C84067.html
+  C8926:
+    mpn: P6KE18CA
+    mfr: RUILON
+    package: DO-15
+    desc: 25.2VC Clamp 24A@10/1000us Ipp TVS DIODE DO-15
+    stock: 4070
+    moq: 5
+    mult: 5
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 5
+      - 0.0883
+    - - 50
+      - 0.0702
+    - - 150
+      - 0.0612
+    - - 500
+      - 0.0544
+    - - 2000
+      - 0.0471
+    - - 4000
+      - 0.0444
+    url: https://www.lcsc.com/product-detail/C8926.html
+  C89660:
+    mpn: MF-R010
+    mfr: BOURNS
+    package: Through Hole,P=5.08mm
+    desc: Polymeric PTC Resettable Fuse 60V 100mA Through Hole P=5.08mm
+    stock: 3750
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1481
+    - - 50
+      - 0.1187
+    - - 150
+      - 0.1039
+    - - 500
+      - 0.087
+    - - 2500
+      - 0.0782
+    - - 5000
+      - 0.0738
+    url: https://www.lcsc.com/product-detail/C89660.html
+  C98732:
+    mpn: XT60PW-M
+    mfr: Changzhou Amass Elec
+    package: '-'
+    desc: PCB Connector  XT60PW-M  2-Pin Right Angle Male Plug for LiPo Battery
+    stock: 80446
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.5922
+    - - 10
+      - 0.5558
+    - - 250
+      - 0.4648
+    - - 1000
+      - 0.4483
+    url: https://www.lcsc.com/product-detail/C98732.html
+  C9900186146:
+    error: not found
+digikey: {}

@@ -1,0 +1,1200 @@
+# vukery-hw parts catalog (MIT). One entry per part the boards use, keyed like the board BOMs
+# (MPN, or Value when there is no MPN). Each candidate is something that drops in: same footprint,
+# pinout and ratings. dropin: yes = checked and used for pricing; check = looks right, verify before
+# use; no = kept so nobody re-tries it. Vendor part numbers: lcsc (Cxxxx), digikey (xxx-ND).
+# A kit replaces one BOM unit with several parts:  kit: [{mpn, lcsc, digikey, qty}, ...]
+# Edit by hand; tools/parts.py seed only adds new entries. Prices live in parts/prices/.
+01110501Z:
+  need: 5x20 fuse clips — Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine,Littelfuse 111 clips x2;
+    5x20 slow-blow, value per the rails load (<= 10 A)
+  footprint: Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal
+  boards:
+  - core-power-board
+  - driver-board
+  - rails-board
+  candidates:
+  - mpn: 01110501Z
+    mfr: null
+    lcsc: C151075
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+1.5KE68A:
+  need: 1.5KE68A — 58 V stand-off TVS, 1500 W, unidirectional
+  footprint: D_DO-201AD_P12.70mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: 1.5KE68A
+    mfr: null
+    lcsc: C132955
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+'1715721':
+  need: 2-way 5.08 mm terminal — Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  - rails-board
+  candidates:
+  - mpn: '1715721'
+    mfr: null
+    lcsc: C480516
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+'1715789':
+  need: 8-way 5.08 mm screw terminal — Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions;
+    rated >= 10 A
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal
+  boards:
+  - driver-board
+  candidates:
+  - mpn: '1715789'
+    mfr: null
+    lcsc: C7165039
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+1N4744A:
+  need: 1N4744A — 15 V zener, gate-source clamp, upright
+  footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: 1N4744A
+    mfr: null
+    lcsc: C238928
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+1N5819:
+  need: 1N5819 — reverse-polarity block, upright
+  footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
+  boards:
+  - node-board
+  candidates:
+  - mpn: 1N5819
+    mfr: null
+    lcsc: C2474
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+2000-330-H-RC:
+  need: 33uH 3.5A — Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm
+  footprint: L_Toroid_Horizontal_D17.3mm_P15.24mm_Bourns_2000
+  boards:
+  - rails-board
+  candidates:
+  - mpn: 2000-330-H-RC
+    mfr: null
+    lcsc: C1335261
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+2200LL-221-H-RC:
+  need: 220uH 4.4A — Bourns 2200 series toroid, 220 uH, 4.4 A, 63 mOhm; verify lead pitch; nylon M3 screw + washer
+    through the centre
+  footprint: L_Toroid_Horizontal_D28.0mm_P25.10mm_Bourns_2200
+  boards:
+  - rails-board
+  candidates:
+  - mpn: 2200LL-221-H-RC
+    mfr: null
+    lcsc: C1330019
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+2N3904:
+  need: 2N3904 — NPN, TO-92 E-B-C
+  footprint: TO-92_Inline
+  boards:
+  - node-board
+  candidates:
+  - mpn: 2N3904
+    mfr: null
+    lcsc: C124482
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+4605X-101-103LF:
+  need: 4x10k bussed — Bourns SIP-5, pin 1 common
+  footprint: R_Array_SIP5
+  boards:
+  - driver-board
+  - node-board
+  candidates:
+  - mpn: 4605X-101-103LF
+    mfr: null
+    lcsc: C840666
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+4608X-102-103LF:
+  need: 4x10k isolated — Bourns SIP-8, 4 isolated
+  footprint: R_Array_SIP8
+  boards:
+  - node-board
+  candidates:
+  - mpn: 4608X-102-103LF
+    mfr: null
+    lcsc: C840662
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+4609X-101-472LF:
+  need: 7x4.7k bussed — Bourns SIP-8, pin 1 common
+  footprint: R_Array_SIP8
+  boards:
+  - node-board
+  candidates:
+  - mpn: 4609X-101-472LF
+    mfr: null
+    lcsc: C840659
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+'5010':
+  need: test point — Keystone 5010 red (5011 black for GND)
+  footprint: TestPoint_Keystone_5010-5014_Multipurpose
+  boards:
+  - rails-board
+  candidates:
+  - mpn: '5010'
+    mfr: null
+    lcsc: C2906765
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+'5011':
+  need: test point GND — Keystone 5011 black
+  footprint: TestPoint_Keystone_5010-5014_Multipurpose
+  boards:
+  - rails-board
+  candidates:
+  - mpn: '5011'
+    mfr: null
+    lcsc: C238127
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+531002B02500G:
+  need: TO-220 heatsink 13.4 C/W — Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3
+    screw; no insulator needed (the tab is GND)
+  footprint: Heatsink_AAVID_Extruded_531002B02500G_34.9x12.7mm_H25.4mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: 531002B02500G
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+54602-908LF:
+  need: RJ45 8P8C — Amphenol or equivalent, unshielded
+  footprint: RJ45_Amphenol_54602-x08_Horizontal
+  boards:
+  - driver-board
+  - node-board
+  - rgb-board
+  - switch-board
+  candidates:
+  - mpn: 54602-908LF
+    mfr: null
+    lcsc: C2847314
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+576802B03900G:
+  need: TO-220 clip heatsink — Boyd/Aavid 5768 plug-in, 27 C/W; solder tab to GND (the regulator tab is GND)
+  footprint: Heatsink_AAVID_576802B03900G
+  boards:
+  - rails-board
+  candidates:
+  - mpn: 576802B03900G
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+78B04ST:
+  need: DIP x4 (node number) — CTS or any 4-way 2.54 mm DIP switch
+  footprint: SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: 78B04ST
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+BAT85:
+  need: BAT85 — DATA clamp to 3.3 V, upright
+  footprint: D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp
+  boards:
+  - node-board
+  candidates:
+  - mpn: BAT85
+    mfr: null
+    lcsc: C9900186146
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+BC327-40:
+  need: BC327 — PNP 800 mA, TO-92 C-B-E
+  footprint: TO-92_Inline
+  boards:
+  - node-board
+  candidates:
+  - mpn: BC327-40
+    mfr: null
+    lcsc: C713608
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+CD14538BE:
+  need: CD4538BE — TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)
+  footprint: DIP-16_W7.62mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: CD14538BE
+    mfr: null
+    lcsc: C52457
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+CD4021BE:
+  need: CD4021BE — TI 8-stage shift register, runs at 12 V
+  footprint: DIP-16_W7.62mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: CD4021BE
+    mfr: null
+    lcsc: C139390
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+CD74HCT241E:
+  need: SN74HCT241N — TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket
+    optional
+  footprint: DIP-20_W7.62mm
+  boards:
+  - rgb-board
+  candidates:
+  - mpn: CD74HCT241E
+    mfr: null
+    lcsc: C1548382
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FR1A220:
+  need: 22uF 10V — any 22 uF 10 V electrolytic, 5 mm
+  footprint: CP_Radial_D5.0mm_P2.00mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: EEU-FR1A220
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FR1A681:
+  need: 680uF 10V — Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch
+  footprint: CP_Radial_D8.0mm_P3.50mm
+  boards:
+  - rgb-board
+  candidates:
+  - mpn: EEU-FR1A681
+    mfr: null
+    lcsc: C1588447
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FR1E100:
+  need: 10uF 25V — any 10 uF 25 V electrolytic, 2 mm pitch
+  footprint: CP_Radial_D5.0mm_P2.00mm
+  boards:
+  - core-power-board
+  - driver-board
+  candidates:
+  - mpn: EEU-FR1E100
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FR1E101:
+  need: 100uF 25V — any 100 uF 25 V electrolytic, 6.3 mm
+  footprint: CP_Radial_D6.3mm_P2.50mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: EEU-FR1E101
+    mfr: null
+    lcsc: C5114343
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FR1E471:
+  need: 470uF 25V low ESR — Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A
+  footprint: CP_Radial_D10.0mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: EEU-FR1E471
+    mfr: null
+    lcsc: C1588670
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FR1V471:
+  need: 470uF 35V low ESR — Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm
+  footprint: CP_Radial_D12.5mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: EEU-FR1V471
+    mfr: null
+    lcsc: C178715
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+EEU-FS1J221:
+  need: 220uF 63V low ESR — Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A
+  footprint: CP_Radial_D12.5mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: EEU-FS1J221
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+IRFB4110PBF:
+  need: IRFB4110 — Infineon 100 V 3.7 mOhm N-MOSFET, high side
+  footprint: TO-220-3_Vertical
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: IRFB4110PBF
+    mfr: null
+    lcsc: C2650
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+IRL540NPBF:
+  need: IRL540N — Infineon 100 V logic-level, TO-220 (D-032)
+  footprint: TO-220-3_Vertical
+  boards:
+  - driver-board
+  candidates:
+  - mpn: IRL540NPBF
+    mfr: null
+    lcsc: C111607
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+JST-SM 3P pigtail:
+  need: JST-SM 3-pin pigtail — the mating half of the strip plug; solder to pads
+  footprint: SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm
+  boards:
+  - rgb-board
+  candidates:
+  - mpn: JST-SM 3P pigtail
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+K104K15X7RF5TL2:
+  need: 100nF — any 100 nF 50 V ceramic, 2.5 mm pitch
+  footprint: C_Disc_D3.0mm_W1.6mm_P2.50mm
+  boards:
+  - driver-board
+  - node-board
+  - rgb-board
+  candidates:
+  - mpn: K104K15X7RF5TL2
+    mfr: null
+    lcsc: C2167206
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+K474K15X7RF53H5:
+  need: 470nF — watchdog timing, X7R 2.5 mm pitch
+  footprint: C_Disc_D3.0mm_W1.6mm_P2.50mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: K474K15X7RF53H5
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+LLS1K103MELC:
+  need: 10000uF 80V — Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits
+  footprint: CP_Radial_D35.0mm_P10.00mm_SnapIn
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: LLS1K103MELC
+    mfr: null
+    lcsc: C1579417
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+LM2576HVT-ADJ/NOPB:
+  need: LM2576HVT-ADJ — TI LM2576HV, 60 V in, 3 A buck, 52 kHz; keep the 48 V supply <= 52 V
+  footprint: TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: LM2576HVT-ADJ/NOPB
+    mfr: null
+    lcsc: C527398
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+LM2596T-ADJ/NOPB:
+  need: LM2596T-ADJ — TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form
+  footprint: TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: LM2596T-ADJ/NOPB
+    mfr: null
+    lcsc: C21149
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+LTV-817-C:
+  need: PC817C — Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too
+  footprint: DIP-4_W7.62mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: LTV-817-C
+    mfr: null
+    lcsc: C109225
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MCP2562-E/P:
+  need: MCP2562-E/P — Microchip CAN transceiver, 3.3 V logic side
+  footprint: DIP-8_W7.62mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: MCP2562-E/P
+    mfr: null
+    lcsc: C640345
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MF-R010:
+  need: PTC 100 mA — Bourns radial PTC, 0.1 A hold
+  footprint: C_Disc_D7.5mm_W2.5mm_P5.00mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: MF-R010
+    mfr: null
+    lcsc: C89660
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MF-R075:
+  need: PTC 750 mA — Bourns radial PTC, 0.75 A hold
+  footprint: C_Disc_D7.5mm_W2.5mm_P5.00mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: MF-R075
+    mfr: null
+    lcsc: C208478
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MF-R110:
+  need: PTC 1.1 A — Bourns radial PTC, 1.1 A hold, 30 V
+  footprint: C_Disc_D9.0mm_W2.5mm_P5.00mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MF-R110
+    mfr: null
+    lcsc: C208481
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MF-R400:
+  need: PTC 4 A hold — Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint
+  footprint: C_Disc_D11.0mm_W5.0mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MF-R400
+    mfr: null
+    lcsc: C208488
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MF-RG500-0:
+  need: PTC 5 A hold — Bourns, 16 V; verify hold vs strips (D-065)
+  footprint: Fuse_Bourns_MF-RG500
+  boards:
+  - rgb-board
+  candidates:
+  - mpn: MF-RG500-0
+    mfr: null
+    lcsc: C1562150
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-100K:
+  need: 100k — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-100K
+    mfr: null
+    lcsc: C1369800
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-10K:
+  need: 10k — Yageo 1/6 W, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - driver-board
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-10K
+    mfr: null
+    lcsc: C3356784
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-10R:
+  need: 10R — Yageo 1/6 W, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - driver-board
+  candidates:
+  - mpn: MFR-12FTF52-10R
+    mfr: null
+    lcsc: C3491257
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-120R:
+  need: 120 — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-120R
+    mfr: null
+    lcsc: C1369703
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-18K:
+  need: 18k — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-18K
+    mfr: null
+    lcsc: C3496321
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-1K:
+  need: 1k — Yageo 1/6 W, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - driver-board
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-1K
+    mfr: null
+    lcsc: C1371015
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-2K2:
+  need: 2.2k — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-2K2
+    mfr: null
+    lcsc: C3421622
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-330R:
+  need: 330 — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-330R
+    mfr: null
+    lcsc: C1371450
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-3K3:
+  need: 3.3k — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-3K3
+    mfr: null
+    lcsc: C3406496
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-4K7:
+  need: 4.7k — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: MFR-12FTF52-4K7
+    mfr: null
+    lcsc: C1371370
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-10K:
+  need: 10k — Yageo 1/4 W, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - core-power-board
+  - rails-board
+  - rgb-board
+  candidates:
+  - mpn: MFR-25FBF52-10K
+    mfr: null
+    lcsc: C1519255
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-18K7:
+  need: 18.7k — Yageo 1 % 1/4 W metal film, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-18K7
+    mfr: null
+    lcsc: C1364273
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-1K:
+  need: 1k — Yageo 1/4 W, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - core-power-board
+  - rails-board
+  - rgb-board
+  - switch-board
+  candidates:
+  - mpn: MFR-25FBF52-1K
+    mfr: null
+    lcsc: C1364484
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-1K5:
+  need: 1.5k — Yageo 1 % 1/4 W metal film, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-1K5
+    mfr: null
+    lcsc: C1364426
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-22K:
+  need: '22k — Yageo 1/4 W, upright: 0.1 W at 48 V'
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - core-power-board
+  - driver-board
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-22K
+    mfr: null
+    lcsc: C3351744
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-2K2:
+  need: 2.2k — Yageo 1/4 W, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - core-power-board
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-2K2
+    mfr: null
+    lcsc: C3454390
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-330R:
+  need: 330R — Yageo 1/4 W, mounted upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rgb-board
+  candidates:
+  - mpn: MFR-25FBF52-330R
+    mfr: null
+    lcsc: C1369900
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-3K09:
+  need: 3.09k — Yageo 1 % 1/4 W metal film, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-3K09
+    mfr: null
+    lcsc: C1364243
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-4K12:
+  need: 4.12k — Yageo 1 % 1/4 W metal film, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-4K12
+    mfr: null
+    lcsc: C1367494
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-25FBF52-4K7:
+  need: 4.7k — Yageo 1 % 1/4 W metal film, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MFR-25FBF52-4K7
+    mfr: null
+    lcsc: C1371435
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MIC4427YN:
+  need: MIC4427YN — Microchip dual non-inverting gate driver; TC4427ACPA fits too
+  footprint: DIP-8_W7.62mm
+  boards:
+  - driver-board
+  candidates:
+  - mpn: MIC4427YN
+    mfr: null
+    lcsc: C185485
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MKDS 1,5/ 4-5,08:
+  need: 4-way 5.08 mm terminal — Phoenix or any 5.08 mm, rated >= 13 A
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MKDS 1,5/ 4-5,08
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MKDS 1,5/ 6-5,08:
+  need: 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) — Phoenix or any 5.08 mm screw terminal, 6 positions;
+    only on boards with optos
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal
+  boards:
+  - switch-board
+  candidates:
+  - mpn: MKDS 1,5/ 6-5,08
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MKDS 1,5/11-5,08:
+  need: 11-way 5.08 mm screw terminal — Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks
+    that add up to 11)
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal
+  boards:
+  - switch-board
+  candidates:
+  - mpn: MKDS 1,5/11-5,08
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MKDS 3/ 2-5,08:
+  need: 2-way 5.08 mm terminal, 24 A — Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent
+  footprint: TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MKDS 3/ 2-5,08
+    mfr: null
+    lcsc: C41425356
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MKDS 3/ 3-5,08:
+  need: 3-way 5.08 mm terminal, 24 A — Phoenix MKDS 3; the machine ground point
+  footprint: TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MKDS 3/ 3-5,08
+    mfr: null
+    lcsc: C33441747
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MO-2W-10K:
+  need: 10k 2W — 2 W metal oxide, upright
+  footprint: R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MO-2W-10K
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MO-2W-4K7:
+  need: '4.7k 2W — bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min'
+  footprint: R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MO-2W-4K7
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+P6KE16A:
+  need: P6KE16A — 13.6 V stand-off TVS, 600 W, upright
+  footprint: D_DO-15_P5.08mm_Vertical_AnodeUp
+  boards:
+  - core-power-board
+  - rails-board
+  candidates:
+  - mpn: P6KE16A
+    mfr: null
+    lcsc: C10183
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+P6KE18CA:
+  need: 'P6KE18CA — 18 V TVS: a 48 V lead clamps and trips the PTC'
+  footprint: D_DO-15_P3.81mm_Vertical_AnodeUp
+  boards:
+  - node-board
+  candidates:
+  - mpn: P6KE18CA
+    mfr: null
+    lcsc: C8926
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+P6KE56A:
+  need: P6KE56A — 47.8 V stand-off TVS, 600 W, upright
+  footprint: D_DO-15_P5.08mm_Vertical_AnodeUp
+  boards:
+  - rails-board
+  candidates:
+  - mpn: P6KE56A
+    mfr: null
+    lcsc: C10193
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+PH1-02-UA:
+  need: jumper (no door switch) — 2-pin header + shunt
+  footprint: PinHeader_1x02_P2.54mm_Vertical
+  boards:
+  - core-power-board
+  - node-board
+  candidates:
+  - mpn: PH1-02-UA
+    mfr: null
+    lcsc: C5828287
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+PPTC221LFBN-RC:
+  need: 1x22 female header — Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall
+  footprint: PinSocket_1x22_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: PPTC221LFBN-RC
+    mfr: null
+    lcsc: C6358405
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+PREC040SAAN-RC:
+  need: Servo header 1x3 — cut from a 40-pin 2.54 mm strip
+  footprint: PinHeader_1x03_P2.54mm_Vertical
+  boards:
+  - rgb-board
+  candidates:
+  - mpn: PREC040SAAN-RC
+    mfr: null
+    lcsc: C4355043
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+R-78E5.0-1.0:
+  need: R-78E5.0-1.0 — RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)
+  footprint: Converter_DCDC_RECOM_R-78E-0.5_THT
+  boards:
+  - node-board
+  candidates:
+  - mpn: R-78E5.0-1.0
+    mfr: null
+    lcsc: C22371890
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+SB5100:
+  need: 'SB5100 — 5 A 100 V Schottky: catches the coil bus when Q1 opens'
+  footprint: D_DO-201AD_P12.70mm_Horizontal
+  boards:
+  - core-power-board
+  - rails-board
+  candidates:
+  - mpn: SB5100
+    mfr: null
+    lcsc: C417544
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+SB540:
+  need: SB540 — 5 A 40 V Schottky catch diode, upright
+  footprint: D_DO-201AD_P5.08mm_Vertical_AnodeUp
+  boards:
+  - rails-board
+  candidates:
+  - mpn: SB540
+    mfr: null
+    lcsc: C177060
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+SL12 15004:
+  need: NTC 15R 4A — Ametherm SL12 inrush limiter (logic); verify lead pitch
+  footprint: RV_Disc_D12mm_W5mm_P7.5mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: SL12 15004
+    mfr: null
+    lcsc: C3761330
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+SL15 2R512:
+  need: NTC 2.5R 12A — Ametherm SL15 inrush limiter (coil bank); verify lead pitch
+  footprint: RV_Disc_D15.5mm_W5mm_P7.5mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: SL15 2R512
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+TME 1212S:
+  need: 'TME 1212S — Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout'
+  footprint: Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: TME 1212S
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+UF4007:
+  need: UF4007 — flyback, 1 A 1000 V ultrafast, mounted upright
+  footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
+  boards:
+  - driver-board
+  candidates:
+  - mpn: UF4007
+    mfr: null
+    lcsc: C84067
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+UHE1C681MPD:
+  need: 680uF 16V low ESR — Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch
+  footprint: CP_Radial_D10.0mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: UHE1C681MPD
+    mfr: null
+    lcsc: C1669291
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+UHE1E471MPD:
+  need: 470uF 25V — any 470 uF 25 V, 10 mm, 5 mm pitch
+  footprint: CP_Radial_D10.0mm_P5.00mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: UHE1E471MPD
+    mfr: null
+    lcsc: C445425
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+UHE2A102MHD:
+  need: 1000uF 100V — any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch
+  footprint: CP_Radial_D18.0mm_P7.50mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: UHE2A102MHD
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+WP710A10GD:
+  need: LED green 3 mm — Kingbright or any 3 mm green
+  footprint: LED_D3.0mm
+  boards:
+  - core-power-board
+  - node-board
+  - rails-board
+  - rgb-board
+  candidates:
+  - mpn: WP710A10GD
+    mfr: null
+    lcsc: C6001420
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+WP710A10ID:
+  need: LED red 3 mm — Kingbright or any 3 mm red
+  footprint: LED_D3.0mm
+  boards:
+  - core-power-board
+  - driver-board
+  - rails-board
+  candidates:
+  - mpn: WP710A10ID
+    mfr: null
+    lcsc: C5831626
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+WP710A10YD:
+  need: LED amber 3 mm — Kingbright or any 3 mm amber
+  footprint: LED_D3.0mm
+  boards:
+  - driver-board
+  - node-board
+  candidates:
+  - mpn: WP710A10YD
+    mfr: null
+    lcsc: C5139867
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+XT30UPB-F:
+  need: XT30 female (12 V OUT) — Amass vertical PCB
+  footprint: AMASS_XT30UPB-F_1x02_P5.0mm_Vertical
+  boards:
+  - core-power-board
+  - rails-board
+  - rgb-board
+  candidates:
+  - mpn: XT30UPB-F
+    mfr: null
+    lcsc: C5246148
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+XT30UPB-M:
+  need: XT30 male (12 V IN) — Amass vertical PCB
+  footprint: AMASS_XT30UPB-M_1x02_P5.0mm_Vertical
+  boards:
+  - node-board
+  - rgb-board
+  candidates:
+  - mpn: XT30UPB-M
+    mfr: null
+    lcsc: C428721
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+XT60PW-F:
+  need: XT60 female (OUT) — Amass vertical PCB; verify the part matches the footprint
+  footprint: AMASS_XT60-F_1x02_P7.20mm_Vertical
+  boards:
+  - core-power-board
+  - driver-board
+  - rails-board
+  candidates:
+  - mpn: XT60PW-F
+    mfr: null
+    lcsc: C428722
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+XT60PW-M:
+  need: XT60 male (POWER IN) — Amass vertical PCB; verify the part matches the footprint
+  footprint: AMASS_XT60-M_1x02_P7.20mm_Vertical
+  boards:
+  - driver-board
+  - rails-board
+  candidates:
+  - mpn: XT60PW-M
+    mfr: null
+    lcsc: C98732
+    digikey: null
+    dropin: 'yes'
+    note: as designed

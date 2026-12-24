@@ -1,0 +1,12 @@
+# Shipping and duty per vendor, used by tools/parts.py bom to compare whole orders. These are
+# ESTIMATES: replace them with what your own checkout shows (they change with carrier and tariffs).
+#   shipping:  flat fee per order, USD
+#   free_over: order subtotal at which shipping is free (leave out if never)
+#   duty_pct:  import duty or tariff as a percent of the parts subtotal
+lcsc:
+  shipping: 20.0
+  duty_pct: 0
+digikey:
+  shipping: 7.0
+  free_over: 100.0
+  duty_pct: 0
