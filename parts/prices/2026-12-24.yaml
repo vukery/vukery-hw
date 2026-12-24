@@ -49,6 +49,26 @@ lcsc:
     - - 4000
       - 0.0473
     url: https://www.lcsc.com/product-detail/C10193.html
+  C108769:
+    mpn: XT30UPB-F30.G.Y
+    mfr: Changzhou Amass Elec
+    package: '-'
+    desc: PCB Vertical Connector XT30UPB30-F.G.* Female Plug 2-Pin for Battery Board
+    stock: 83520
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2352
+    - - 50
+      - 0.2214
+    - - 1000
+      - 0.1869
+    - - 5000
+      - 0.18
+    url: https://www.lcsc.com/product-detail/C108769.html
   C109225:
     mpn: LTV-817-C
     mfr: LITEON
@@ -687,6 +707,54 @@ lcsc:
     - - 100
       - 1.0807
     url: https://www.lcsc.com/product-detail/C185485.html
+  C18723481:
+    mpn: CD4021BE(XBLW)
+    mfr: XBLW
+    package: DIP-16
+    desc: 3V~15V 1 80ns@15V,50pF Parallel-to-Serial DIP-16 Shift Registers RoHS
+    stock: 985
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.3616
+    - - 50
+      - 0.2876
+    - - 150
+      - 0.2558
+    - - 500
+      - 0.2162
+    - - 2000
+      - 0.1986
+    - - 5000
+      - 0.188
+    url: https://www.lcsc.com/product-detail/C18723481.html
+  C19576:
+    mpn: GR106M025D11RR0VH4FP0
+    mfr: Chengx
+    package: Through Hole,D5xL11mm
+    desc: 10uF 25V Aluminum Electrolytic Capacitors Through Hole,D5xL11mm 2000hrs@105℃
+    stock: 12850
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0193
+    - - 500
+      - 0.0158
+    - - 2000
+      - 0.011
+    - - 5000
+      - 0.0098
+    - - 25000
+      - 0.0088
+    - - 50000
+      - 0.0083
+    url: https://www.lcsc.com/product-detail/C19576.html
   C208478:
     mpn: MF-R075
     mfr: BOURNS
@@ -828,6 +896,30 @@ lcsc:
     - - 989
       - 2.7279
     url: https://www.lcsc.com/product-detail/C22371890.html
+  C22390237:
+    mpn: CD4021BE(LX)
+    mfr: lingxingic
+    package: DIP-16
+    desc: '3V~15V 1 40ns@15V,50pF DIP-16 Shift Registers '
+    stock: 125
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.247
+    - - 50
+      - 0.1882
+    - - 150
+      - 0.1661
+    - - 500
+      - 0.1386
+    - - 2500
+      - 0.1264
+    - - 5000
+      - 0.119
+    url: https://www.lcsc.com/product-detail/C22390237.html
   C238127:
     mpn: '5011'
     mfr: Keystone
@@ -944,6 +1036,30 @@ lcsc:
     - - 130
       - 0.3904
     url: https://www.lcsc.com/product-detail/C2847314.html
+  C2902702:
+    mpn: R-RJ45S08P-A004
+    mfr: Ckmtw
+    package: Through Hole
+    desc: Jack Modular Connector RJ45 Through Hole Unshielded
+    stock: 26290
+    moq: 5
+    mult: 5
+    packing: Tray
+    status: normal
+    breaks:
+    - - 5
+      - 0.2195
+    - - 50
+      - 0.1786
+    - - 160
+      - 0.1559
+    - - 480
+      - 0.1423
+    - - 4960
+      - 0.1241
+    - - 10000
+      - 0.1223
+    url: https://www.lcsc.com/product-detail/C2902702.html
   C2906765:
     mpn: '5010'
     mfr: Keystone
@@ -968,6 +1084,54 @@ lcsc:
     - - 1000
       - 0.2472
     url: https://www.lcsc.com/product-detail/C2906765.html
+  C32710636:
+    mpn: CD4538BE(LX)
+    mfr: lingxingic
+    package: DIP-16
+    desc: 'DIP-16 Multivibrators '
+    stock: 300
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2316
+    - - 50
+      - 0.1818
+    - - 150
+      - 0.1605
+    - - 500
+      - 0.1339
+    - - 2500
+      - 0.1221
+    - - 5000
+      - 0.115
+    url: https://www.lcsc.com/product-detail/C32710636.html
+  C3312828:
+    mpn: BAT85S-TAP
+    mfr: VISHAY
+    package: DO-35(DO-204AH)
+    desc: 1 Independent 30V 800mV@100mA 200mA DO-35(DO-204AH) Single Diodes RoHS
+    stock: 5270
+    moq: 5
+    mult: 5
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 5
+      - 0.1404
+    - - 50
+      - 0.1111
+    - - 150
+      - 0.0964
+    - - 500
+      - 0.0854
+    - - 2500
+      - 0.0766
+    - - 5000
+      - 0.0722
+    url: https://www.lcsc.com/product-detail/C3312828.html
   C33441747:
     error: not found
   C3351744:
@@ -1130,6 +1294,74 @@ lcsc:
     - - 1000
       - 0.1488
     url: https://www.lcsc.com/product-detail/C3761330.html
+  C407875:
+    mpn: EEUFR1A681
+    mfr: PANASONIC
+    package: Through Hole,D8xL11.5mm
+    desc: 680uF 10V Aluminum Electrolytic Capacitors Through Hole,D8xL11.5mm 6000hrs@105℃
+    stock: 0
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1393
+    - - 50
+      - 0.1367
+    - - 150
+      - 0.135
+    - - 500
+      - 0.111
+    url: https://www.lcsc.com/product-detail/C407875.html
+  C409438:
+    mpn: 204-10SYGD/S530-E2
+    mfr: EVERLIGHT
+    package: Through Hole,D=3mm
+    desc: Yellow Green 575nm LED Indication - Discrete 2V Through Hole,D=3mm
+    stock: 39420
+    moq: 20
+    mult: 20
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 20
+      - 0.0414
+    - - 200
+      - 0.0329
+    - - 1000
+      - 0.028
+    - - 2000
+      - 0.0251
+    - - 10000
+      - 0.0227
+    - - 20000
+      - 0.0213
+    url: https://www.lcsc.com/product-detail/C409438.html
+  C41376161:
+    mpn: HC-PM254-8.5H-1x22PZ
+    mfr: Hong Cheng
+    package: Through Hole,P=2.54mm
+    desc: Female Header 22 Position 2.54mm Pitch Single Row Through Hole -40℃~+105℃
+    stock: 21120
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2282
+    - - 50
+      - 0.1787
+    - - 150
+      - 0.1575
+    - - 500
+      - 0.131
+    - - 2500
+      - 0.1192
+    - - 5000
+      - 0.1122
+    url: https://www.lcsc.com/product-detail/C41376161.html
   C41425356:
     error: not found
   C417544:
@@ -1156,6 +1388,30 @@ lcsc:
     - - 4800
       - 0.1491
     url: https://www.lcsc.com/product-detail/C417544.html
+  C42163271:
+    mpn: K7805-1000R3
+    mfr: EVISUN
+    package: SIP,11.9x7.7mm
+    desc: DC DC Converter 1 Output 5V 1A 8V~32V Input
+    stock: 203
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.2752
+    - - 10
+      - 1.1661
+    - - 34
+      - 1.0999
+    - - 102
+      - 1.0304
+    - - 493
+      - 0.999
+    - - 1003
+      - 0.9858
+    url: https://www.lcsc.com/product-detail/C42163271.html
   C428721:
     mpn: XT30UPB-M
     mfr: Changzhou Amass Elec
@@ -1240,6 +1496,54 @@ lcsc:
     - - 5000
       - 0.1004
     url: https://www.lcsc.com/product-detail/C445425.html
+  C474952:
+    mpn: KF128-5.08-2P-AA
+    mfr: Cixi Kefa Elec
+    package: Through Hole,P=5.08mm
+    desc: 2 Position Wire to Board Terminal Block Through Hole 5.08mm
+    stock: 54985
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1945
+    - - 50
+      - 0.1522
+    - - 150
+      - 0.1316
+    - - 600
+      - 0.1098
+    - - 2400
+      - 0.1048
+    - - 4800
+      - 0.1018
+    url: https://www.lcsc.com/product-detail/C474952.html
+  C474953:
+    mpn: KF128-5.08-3P-AA
+    mfr: Cixi Kefa Elec
+    package: Through Hole,P=5.08mm
+    desc: 3 Position Wire to Board Terminal Block Through Hole 5.08mm
+    stock: 16440
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.3206
+    - - 50
+      - 0.2568
+    - - 150
+      - 0.2295
+    - - 400
+      - 0.1828
+    - - 2400
+      - 0.1676
+    - - 4800
+      - 0.1585
+    url: https://www.lcsc.com/product-detail/C474953.html
   C480516:
     mpn: '1715721'
     mfr: Phoenix Contact
@@ -1363,6 +1667,102 @@ lcsc:
     - - 900
       - 2.4141
     url: https://www.lcsc.com/product-detail/C527398.html
+  C5378004:
+    mpn: K7805-1000R3
+    mfr: JETEKPS
+    package: SIP,11.6x7.5mm
+    desc: Buck DC DC Converter 1 Output 5V 1A 6.5V~30V Input
+    stock: 1986
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.8547
+    - - 10
+      - 1.5834
+    - - 34
+      - 1.4338
+    - - 102
+      - 1.2644
+    - - 510
+      - 1.1888
+    - - 1020
+      - 1.1559
+    url: https://www.lcsc.com/product-detail/C5378004.html
+  C54858200:
+    mpn: TC4427CPA-TUDI
+    mfr: Tudi
+    package: DIP-8
+    desc: '1.5A 4.5V~18V 1.5A DIP-8 Gate Drivers '
+    stock: 696
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.6203
+    - - 10
+      - 0.5029
+    - - 50
+      - 0.4433
+    - - 100
+      - 0.3854
+    - - 500
+      - 0.3507
+    - - 1000
+      - 0.3325
+    url: https://www.lcsc.com/product-detail/C54858200.html
+  C55064248:
+    mpn: MIC4427BN-TUDI
+    mfr: Tudi
+    package: DIP-8
+    desc: '1.5A 4.5V~18V 1.5A DIP-8 Gate Drivers '
+    stock: 42
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.5601
+    - - 10
+      - 0.4533
+    - - 50
+      - 0.4008
+    - - 100
+      - 0.3482
+    - - 500
+      - 0.3154
+    - - 1000
+      - 0.3006
+    url: https://www.lcsc.com/product-detail/C55064248.html
+  C5632430:
+    mpn: 178MU0006
+    mfr: KNSCHA
+    package: Through Hole,P=2.54mm
+    desc: 100nF ±10% 50V Ceramic Capacitor X7R Through Hole,P=2.54mm
+    stock: 312550
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.018
+    - - 500
+      - 0.0145
+    - - 2000
+      - 0.0108
+    - - 5000
+      - 0.0097
+    - - 25000
+      - 0.0086
+    - - 50000
+      - 0.0081
+    url: https://www.lcsc.com/product-detail/C5632430.html
   C5828287:
     mpn: PH1-02-UA
     mfr: ADAM TECH
@@ -1623,6 +2023,30 @@ lcsc:
     - - 20000
       - 0.0155
     url: https://www.lcsc.com/product-detail/C84067.html
+  C84774:
+    mpn: 204-10SDRD/S530-A3-L
+    mfr: EVERLIGHT
+    package: Through Hole,D=3mm
+    desc: Red LED Indication - Discrete Through Hole,D=3mm
+    stock: 134500
+    moq: 20
+    mult: 20
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 20
+      - 0.0339
+    - - 200
+      - 0.0254
+    - - 1000
+      - 0.0215
+    - - 2000
+      - 0.0186
+    - - 10000
+      - 0.0175
+    - - 20000
+      - 0.0167
+    url: https://www.lcsc.com/product-detail/C84774.html
   C8926:
     mpn: P6KE18CA
     mfr: RUILON
@@ -1671,6 +2095,34 @@ lcsc:
     - - 5000
       - 0.0738
     url: https://www.lcsc.com/product-detail/C89660.html
+  C962226:
+    mpn: KH-BM2.54-4P
+    mfr: kinghelm
+    package: Through Hole,P=2.54mm
+    desc: Dip Switch 4 Position Through Hole Slide, Rocked 100mA 24V
+    stock: 2455
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.3086
+    - - 50
+      - 0.2384
+    - - 160
+      - 0.21
+    - - 480
+      - 0.1745
+    - - 2480
+      - 0.1588
+    - - 5000
+      - 0.1493
+    - - 10000
+      - 0.1473
+    - - 20000
+      - 0.146
+    url: https://www.lcsc.com/product-detail/C962226.html
   C98732:
     mpn: XT60PW-M
     mfr: Changzhou Amass Elec
@@ -1693,4 +2145,2090 @@ lcsc:
     url: https://www.lcsc.com/product-detail/C98732.html
   C9900186146:
     error: not found
-digikey: {}
+digikey:
+  01110501Z:
+    pn: F4189-ND
+    mpn: 01110501Z
+    mfr: Littelfuse Inc.
+    desc: FUSE CLIP CARTRIDGE 250V 10A PCB
+    stock: 254078
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.2
+    - - 5
+      - 0.162
+    - - 10
+      - 0.15
+    - - 50
+      - 0.1244
+    - - 100
+      - 0.1147
+    - - 250
+      - 0.10316
+    - - 500
+      - 0.09518
+    - - 2000
+      - 0.08096
+    - - 6000
+      - 0.07962
+    url: https://www.digikey.com/en/products/detail/littelfuse-inc/01110501Z/2518598
+  1.5KE68A:
+    error: not found
+  102-6197-ND:
+    pn: 102-6197-ND
+    mpn: TB006-508-08BE
+    mfr: Same Sky (Formerly CUI Devices)
+    desc: TERMINAL BLOCK, SCREW TYPE, 5.08
+    stock: 3273
+    moq: 1
+    mult: 1
+    packing: Box
+    status: Active
+    breaks:
+    - - 1
+      - 1.76
+    - - 10
+      - 1.269
+    - - 25
+      - 1.1056
+    - - 90
+      - 0.92256
+    - - 180
+      - 0.84567
+    - - 270
+      - 0.80741
+    - - 540
+      - 0.75211
+    - - 1080
+      - 0.70802
+    - - 5040
+      - 0.6409
+    url: https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/TB006-508-08BE/10064121
+  160-1961-ND:
+    pn: 160-1961-ND
+    mpn: LTL-4251
+    mfr: Lite-On Inc.
+    desc: LED YELLOW DIFFUSED T-1 T/H
+    stock: 11352
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.21
+    - - 10
+      - 0.14
+    - - 100
+      - 0.0975
+    - - 500
+      - 0.0778
+    - - 1000
+      - 0.07123
+    - - 2000
+      - 0.06563
+    - - 5000
+      - 0.05947
+    - - 10000
+      - 0.05562
+    - - 25000
+      - 0.05139
+    url: https://www.digikey.com/en/products/detail/liteon/LTL-4251/3198534
+  '1715721':
+    pn: 277-1263-ND
+    mpn: '1715721'
+    mfr: Phoenix Contact
+    desc: TERM BLK 2P SIDE ENT 5.08MM PCB
+    stock: 30097
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 1.16
+    - - 10
+      - 0.955
+    url: https://www.digikey.com/en/products/detail/phoenix-contact/1715721/260631
+  '1715789':
+    pn: 277-1266-ND
+    mpn: '1715789'
+    mfr: Phoenix Contact
+    desc: TERM BLK 8P SIDE ENT 5.08MM PCB
+    stock: 904
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 4.59
+    - - 10
+      - 3.769
+    url: https://www.digikey.com/en/products/detail/phoenix-contact/1715789/260634
+  178MU0006:
+    error: not found
+  1N4744A:
+    error: not found
+  1N5819:
+    error: not found
+  2000-330-H-RC:
+    pn: 2000-330-H-RC-ND
+    mpn: 2000-330-H-RC
+    mfr: Bourns Inc.
+    desc: FIXED IND 33UH 3.5A 54 MOHM TH
+    stock: 0
+    moq: 2160
+    mult: 1
+    packing: Tray
+    status: Active
+    breaks:
+    - - 2160
+      - 1.232
+    url: https://www.digikey.com/en/products/detail/bourns-inc/2000-330-H-RC/6152829
+  204-10SDRD/S530-A3-L:
+    pn: 1080-204-10SDRD/S530-A3-L-ND
+    mpn: 204-10SDRD/S530-A3-L
+    mfr: Everlight Electronics Co Ltd
+    desc: 204-10SDRD/S530-A3-L
+    stock: 0
+    moq: 3000
+    mult: 1
+    packing: Bag
+    status: Active
+    breaks:
+    - - 3000
+      - 0.09654
+    url: https://www.digikey.com/en/products/detail/everlight-electronics-co-ltd/204-10SDRD-S530-A3-L/29722705
+  204-10SYGD/S530-E2:
+    error: not found
+  2057-MTJ-88TX1-ND:
+    pn: 2057-MTJ-88TX1-ND
+    mpn: MTJ-88TX1
+    mfr: Adam Tech
+    desc: MOD JACK RJ45 8P8C
+    stock: 3678
+    moq: 1
+    mult: 1
+    packing: Tray
+    status: Active
+    breaks:
+    - - 1
+      - 0.52
+    - - 10
+      - 0.444
+    - - 25
+      - 0.416
+    - - 80
+      - 0.38313
+    - - 160
+      - 0.36481
+    - - 320
+      - 0.34738
+    - - 560
+      - 0.33391
+    - - 1040
+      - 0.31963
+    - - 2560
+      - 0.29993
+    url: https://www.digikey.com/en/products/detail/adam-tech/MTJ-88TX1/9832304
+  2200LL-221-H-RC:
+    pn: M1437-ND
+    mpn: 2200LL-221-H-RC
+    mfr: Bourns Inc.
+    desc: FIXED IND 220UH 4.4A 63 MOHM TH
+    stock: 191
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 4.5
+    - - 10
+      - 3.7
+    - - 25
+      - 3.4232
+    - - 50
+      - 3.2276
+    - - 108
+      - 3.02361
+    - - 324
+      - 2.75506
+    - - 540
+      - 2.63863
+    - - 1080
+      - 2.48871
+    - - 2592
+      - 2.39825
+    url: https://www.digikey.com/en/products/detail/bourns-inc/2200LL-221-H-RC/725984
+  2223-DS01C-254-S-04BE-ND:
+    pn: 2223-DS01C-254-S-04BE-ND
+    mpn: DS01C-254-S-04BE
+    mfr: Same Sky (Formerly CUI Devices)
+    desc: SWITCH DIP SLIDE SPST 25MA 24V
+    stock: 6357
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 0.74
+    - - 10
+      - 0.637
+    - - 40
+      - 0.571
+    - - 120
+      - 0.52142
+    - - 280
+      - 0.48579
+    - - 520
+      - 0.4616
+    - - 1000
+      - 0.43788
+    - - 2520
+      - 0.40781
+    - - 5000
+      - 0.38812
+    url: https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/DS01C-254-S-04BE/11310871
+  2N3904:
+    error: not found
+  445-181252-ND:
+    pn: 445-181252-ND
+    mpn: FG18X7R1H474KRT00
+    mfr: TDK
+    desc: CAP CER 0.47UF 50V X7R RADIAL
+    stock: 3202
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.35
+    - - 10
+      - 0.208
+    - - 50
+      - 0.1522
+    - - 100
+      - 0.1352
+    - - 500
+      - 0.1063
+    url: https://www.digikey.com/en/products/detail/tdk/FG18X7R1H474KRT00/7326541
+  4605X-101-103LF:
+    pn: 4605X-101-103LF-ND
+    mpn: 4605X-101-103LF
+    mfr: Bourns Inc.
+    desc: RES ARRAY 4 RES 10K OHM 5SIP
+    stock: 1645
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.28
+    - - 10
+      - 0.176
+    - - 25
+      - 0.1488
+    - - 50
+      - 0.1314
+    - - 200
+      - 0.1042
+    - - 400
+      - 0.09353
+    - - 600
+      - 0.08805
+    - - 1000
+      - 0.08185
+    - - 5000
+      - 0.06654
+    url: https://www.digikey.com/en/products/detail/bourns-inc/4605X-101-103LF/3593670
+  4608X-102-103LF:
+    pn: 4608X-2-103LF-ND
+    mpn: 4608X-102-103LF
+    mfr: Bourns Inc.
+    desc: RES ARRAY 4 RES 10K OHM 8SIP
+    stock: 82215
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.35
+    - - 10
+      - 0.226
+    - - 25
+      - 0.1912
+    - - 50
+      - 0.1694
+    - - 200
+      - 0.1347
+    - - 400
+      - 0.12115
+    - - 600
+      - 0.1142
+    - - 1000
+      - 0.10631
+    - - 5000
+      - 0.08684
+    url: https://www.digikey.com/en/products/detail/bourns-inc/4608X-102-103LF/1089107
+  4609X-101-472LF:
+    pn: 4609X-101-472LF-ND
+    mpn: 4609X-101-472LF
+    mfr: Bourns Inc.
+    desc: RES ARRAY 8 RES 4.7K OHM 9SIP
+    stock: 29047
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.39
+    - - 10
+      - 0.249
+    - - 25
+      - 0.2104
+    - - 50
+      - 0.1866
+    - - 200
+      - 0.14865
+    - - 400
+      - 0.13383
+    - - 600
+      - 0.12622
+    - - 1000
+      - 0.11758
+    - - 5000
+      - 0.09627
+    url: https://www.digikey.com/en/products/detail/bourns-inc/4609X-101-472LF/3593671
+  '5010':
+    error: not found
+  '5011':
+    error: not found
+  531002B02500G:
+    pn: HS351-ND
+    mpn: 531002B02500G
+    mfr: Boyd Laconia, LLC
+    desc: HEATSINK TO-220 W/PINS 1" TALL
+    stock: 4661
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 6.63
+    - - 10
+      - 5.869
+    - - 25
+      - 5.59
+    - - 50
+      - 5.388
+    - - 100
+      - 5.1931
+    - - 250
+      - 4.94608
+    - - 540
+      - 4.74728
+    - - 1080
+      - 4.575
+    url: https://www.digikey.com/en/products/detail/boyd-laconia-llc/531002B02500G/1216358
+  54602-908LF:
+    pn: 609-1046-ND
+    mpn: 54602-908LF
+    mfr: Amphenol ICC (FCI)
+    desc: CONN MOD JACK 8P8C R/A UNSHLD
+    stock: 24219
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Last Time Buy
+    breaks:
+    - - 1
+      - 0.78
+    - - 10
+      - 0.659
+    - - 25
+      - 0.618
+    - - 50
+      - 0.5884
+    - - 100
+      - 0.5602
+    - - 250
+      - 0.52508
+    - - 500
+      - 0.50002
+    - - 1000
+      - 0.47613
+    - - 2500
+      - 0.44632
+    url: https://www.digikey.com/en/products/detail/amphenol-cs-fci/54602-908LF/1001360
+  576802B03900G:
+    pn: HS365-ND
+    mpn: 576802B03900G
+    mfr: Boyd Laconia, LLC
+    desc: HEATSINK TO220 CLIPON W/TAB.75"
+    stock: 14769
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 1.84
+    - - 10
+      - 1.632
+    - - 25
+      - 1.5544
+    - - 50
+      - 1.4982
+    - - 100
+      - 1.444
+    - - 250
+      - 1.37544
+    - - 500
+      - 1.3257
+    - - 4000
+      - 1.18671
+    - - 8000
+      - 1.14361
+    url: https://www.digikey.com/en/products/detail/boyd-laconia-llc/576802B03900G/1216370
+  78B04ST:
+    pn: GH7184-ND
+    mpn: 78B04ST
+    mfr: Grayhill Inc.
+    desc: SWITCH SLIDE DIP SPST 0.15A 30V
+    stock: 3084
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 3.19
+    - - 21
+      - 2.51952
+    - - 42
+      - 2.37762
+    - - 105
+      - 2.20343
+    - - 252
+      - 2.05306
+    - - 504
+      - 1.94605
+    - - 1008
+      - 1.84981
+    - - 2520
+      - 1.73867
+    - - 5019
+      - 1.66651
+    url: https://www.digikey.com/en/products/detail/grayhill-inc/78B04ST/726242
+  BAT85:
+    error: not found
+  BAT85S-TAPCT-ND:
+    pn: BAT85S-TAPCT-ND
+    mpn: BAT85S-TAP
+    mfr: Vishay General Semiconductor - Diodes Division
+    desc: DIODE SCHOTTKY 30V 200MA DO204AH
+    stock: 23829
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.5
+    - - 10
+      - 0.305
+    - - 50
+      - 0.2206
+    - - 100
+      - 0.193
+    - - 500
+      - 0.1444
+    url: https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/BAT85S-TAP/3104127
+  BC327-40:
+    error: not found
+  CD14538BE:
+    pn: 296-14074-5-ND
+    mpn: CD14538BE
+    mfr: Texas Instruments
+    desc: IC MMV 2-CIR 100-NS 16-PDIP
+    stock: 6715
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 2.03
+    - - 10
+      - 1.497
+    - - 25
+      - 1.3636
+    - - 100
+      - 1.2161
+    - - 250
+      - 1.14584
+    - - 500
+      - 1.14432
+    - - 2500
+      - 1.07954
+    url: https://www.digikey.com/en/products/detail/texas-instruments/CD14538BE/525847
+  CD4021BE:
+    pn: 296-2040-5-ND
+    mpn: CD4021BE
+    mfr: Texas Instruments
+    desc: IC SR PUSH-PULL 8-BIT 16-PDIP
+    stock: 2979
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.79
+    - - 10
+      - 1.318
+    - - 25
+      - 1.1988
+    - - 100
+      - 1.068
+    - - 250
+      - 1.00552
+    - - 500
+      - 0.96792
+    - - 1000
+      - 0.93694
+    - - 2500
+      - 0.90425
+    - - 5000
+      - 0.88455
+    url: https://www.digikey.com/en/products/detail/texas-instruments/CD4021BE/67261
+  CD4021BE(LX):
+    error: not found
+  CD4021BE(XBLW):
+    error: not found
+  CD4538BE(LX):
+    error: not found
+  CD74HCT241E:
+    error: not found
+  CT2094LPST-ND:
+    pn: CT2094LPST-ND
+    mpn: 209-4LPST
+    mfr: CTS Electrocomponents
+    desc: SWITCH DIP SLIDE SPST 100MA 20V
+    stock: 7256
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 0.81
+    - - 10
+      - 0.69
+    - - 45
+      - 0.61244
+    - - 135
+      - 0.55889
+    - - 270
+      - 0.52744
+    - - 540
+      - 0.49822
+    - - 1035
+      - 0.47297
+    - - 2520
+      - 0.44198
+    - - 5040
+      - 0.42067
+    url: https://www.digikey.com/en/products/detail/cts-electrocomponents/209-4LPST/117902
+  EEU-FR1A220:
+    error: not found
+  EEU-FR1A681:
+    pn: P14376-ND
+    mpn: EEU-FR1A681
+    mfr: Panasonic Industry
+    desc: CAP ALUM 680UF 20% 10V RADIAL TH
+    stock: 3789
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.75
+    - - 10
+      - 0.472
+    - - 50
+      - 0.3534
+    - - 200
+      - 0.28445
+    - - 600
+      - 0.24513
+    - - 1000
+      - 0.23041
+    - - 2600
+      - 0.20771
+    - - 5000
+      - 0.19519
+    url: https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1A681/2433510
+  EEU-FR1E100:
+    error: not found
+  EEU-FR1E101:
+    pn: P14413-ND
+    mpn: EEU-FR1E101
+    mfr: Panasonic Industry
+    desc: CAP ALUM 100UF 20% 25V RADIAL TH
+    stock: 16670
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.48
+    - - 10
+      - 0.297
+    - - 50
+      - 0.2192
+    - - 200
+      - 0.17365
+    - - 600
+      - 0.1476
+    - - 1000
+      - 0.13784
+    - - 2600
+      - 0.12279
+    - - 5000
+      - 0.11448
+    url: https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1E101/2433547
+  EEU-FR1E471:
+    pn: P14419-ND
+    mpn: EEU-FR1E471
+    mfr: Panasonic Industry
+    desc: CAP ALUM 470UF 20% 25V RADIAL TH
+    stock: 3624
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 1.0
+    - - 10
+      - 0.635
+    - - 50
+      - 0.482
+    - - 200
+      - 0.39285
+    - - 600
+      - 0.34213
+    - - 1000
+      - 0.32315
+    - - 2600
+      - 0.2939
+    - - 5000
+      - 0.27778
+    url: https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1E471/2433553
+  EEU-FR1V471:
+    pn: P14441-ND
+    mpn: EEU-FR1V471
+    mfr: Panasonic Industry
+    desc: CAP ALUM 470UF 20% 35V RADIAL TH
+    stock: 3953
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 1.15
+    - - 10
+      - 0.73
+    - - 50
+      - 0.5556
+    - - 200
+      - 0.45425
+    - - 600
+      - 0.39658
+    - - 1000
+      - 0.37498
+    - - 2600
+      - 0.34171
+    - - 5000
+      - 0.32337
+    url: https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1V471/2433575
+  EEU-FS1J221:
+    error: not found
+  GR106M025D11RR0VH4FP0:
+    error: not found
+  HC-PM254-8.5H-1x22PZ:
+    error: not found
+  IRFB4110PBF:
+    pn: 448-IRFB4110PBF-ND
+    mpn: IRFB4110PBF
+    mfr: Infineon Technologies
+    desc: MOSFET N-CH 100V 120A TO220AB
+    stock: 13750
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 4.4
+    - - 10
+      - 2.895
+    - - 50
+      - 2.2474
+    - - 100
+      - 2.0387
+    - - 500
+      - 1.673
+    url: https://www.digikey.com/en/products/detail/infineon-technologies/IRFB4110PBF/935978
+  IRL540NPBF:
+    pn: IRL540NPBF-ND
+    mpn: IRL540NPBF
+    mfr: Infineon Technologies
+    desc: MOSFET N-CH 100V 36A TO220AB
+    stock: 63689
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 2.47
+    - - 10
+      - 1.578
+    - - 50
+      - 1.1946
+    - - 100
+      - 1.0709
+    - - 500
+      - 0.85368
+    url: https://www.digikey.com/en/products/detail/infineon-technologies/IRL540NPBF/812000
+  JST-SM 3P pigtail:
+    error: not found
+  K104K15X7RF5TL2:
+    pn: BC1084CT-ND
+    mpn: K104K15X7RF5TL2
+    mfr: Vishay Beyschlag/Draloric/BC Components
+    desc: CAP CER 0.1UF 50V X7R RADIAL
+    stock: 229306
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.29
+    - - 10
+      - 0.17
+    - - 50
+      - 0.1226
+    - - 100
+      - 0.1083
+    - - 500
+      - 0.08412
+    url: https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K15X7RF5TL2/286538
+  K474K15X7RF53H5:
+    error: not found
+  K7805-1000R3:
+    pn: 2725-K7805-1000R3-ND
+    mpn: K7805-1000R3
+    mfr: Mornsun America, LLC
+    desc: LINEAR REGULATOR REPLACEMENT DC
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Not For New Designs
+    breaks:
+    - - 1
+      - 2.2
+    url: https://www.digikey.com/en/products/detail/mornsun-america-llc/K7805-1000R3/16784579
+  KF128-5.08-2P-AA:
+    error: not found
+  KF128-5.08-3P-AA:
+    error: not found
+  KH-BM2.54-4P:
+    error: not found
+  LLS1K103MELC:
+    pn: 493-14392-ND
+    mpn: LLS1K103MELC
+    mfr: Nichicon
+    desc: CAP ALUM 10000UF 20% 80V SNAP TH
+    stock: 727
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 11.22
+    - - 10
+      - 8.075
+    - - 50
+      - 6.7792
+    - - 200
+      - 6.03245
+    - - 600
+      - 5.60935
+    - - 1000
+      - 5.45135
+    url: https://www.digikey.com/en/products/detail/nichicon/LLS1K103MELC/2548907
+  LM2576HVT-ADJ/NOPB:
+    pn: LM2576HVT-ADJ/NOPB-ND
+    mpn: LM2576HVT-ADJ/NOPB
+    mfr: Texas Instruments
+    desc: IC REG BUCK ADJ 3A TO220-5
+    stock: 589
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 8.93
+    - - 10
+      - 6.922
+    - - 45
+      - 6.15889
+    - - 135
+      - 5.77326
+    - - 270
+      - 5.58448
+    - - 540
+      - 5.42919
+    - - 1035
+      - 5.30845
+    url: https://www.digikey.com/en/products/detail/texas-instruments/LM2576HVT-ADJ-NOPB/212635
+  LM2596T-ADJ/NOPB:
+    pn: LM2596T-ADJ/NOPB-ND
+    mpn: LM2596T-ADJ/NOPB
+    mfr: Texas Instruments
+    desc: IC REG BUCK ADJ 3A TO220-5
+    stock: 2120
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 5.67
+    - - 10
+      - 4.334
+    - - 45
+      - 3.82711
+    - - 135
+      - 3.57081
+    - - 270
+      - 3.44544
+    - - 540
+      - 3.34222
+    - - 1035
+      - 3.26203
+    - - 2520
+      - 3.17357
+    url: https://www.digikey.com/en/products/detail/texas-instruments/LM2596T-ADJ-NOPB/363709
+  LTV-817-C:
+    pn: LTV-817-C-ND
+    mpn: LTV-817-C
+    mfr: Lite-On Inc.
+    desc: OPTOISOLATOR 5KV 1CH TRANS 4-DIP
+    stock: 4664
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 0.41
+    - - 10
+      - 0.282
+    - - 100
+      - 0.2004
+    - - 500
+      - 0.16354
+    - - 1000
+      - 0.1514
+    - - 2000
+      - 0.14107
+    - - 5000
+      - 0.12975
+    - - 10000
+      - 0.12268
+    - - 25000
+      - 0.11495
+    url: https://www.digikey.com/en/products/detail/liteon/LTV-817-C/3199511
+  MCP2562-E/P:
+    pn: MCP2562-E/P-ND
+    mpn: MCP2562-E/P
+    mfr: Microchip Technology
+    desc: IC TXRX 8-PDIP
+    stock: 415
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.31
+    - - 25
+      - 1.1
+    - - 100
+      - 0.99
+    url: https://www.digikey.com/en/products/detail/microchip-technology/MCP2562-E-P/4079966
+  MF-R010:
+    pn: MF-R010-ND
+    mpn: MF-R010
+    mfr: Bourns Inc.
+    desc: PTC RESET FUSE 60V 100MA RADIAL
+    stock: 14705
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.4
+    - - 5
+      - 0.33
+    - - 10
+      - 0.304
+    - - 50
+      - 0.2522
+    - - 100
+      - 0.2328
+    - - 250
+      - 0.20932
+    - - 500
+      - 0.1931
+    - - 1000
+      - 0.17808
+    - - 5000
+      - 0.14736
+    url: https://www.digikey.com/en/products/detail/bourns-inc/MF-R010/259959
+  MF-R075:
+    pn: MF-R075-ND
+    mpn: MF-R075
+    mfr: Bourns Inc.
+    desc: PTC RESET FUSE 60V 750MA RADIAL
+    stock: 1401
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.47
+    - - 5
+      - 0.392
+    - - 10
+      - 0.362
+    - - 50
+      - 0.3002
+    - - 100
+      - 0.2771
+    - - 250
+      - 0.24908
+    - - 500
+      - 0.22978
+    - - 1000
+      - 0.21191
+    - - 5000
+      - 0.17531
+    url: https://www.digikey.com/en/products/detail/bourns-inc/MF-R075/259967
+  MF-R110:
+    pn: MF-R110-ND
+    mpn: MF-R110
+    mfr: Bourns Inc.
+    desc: PTC RESET FUSE 30V 1.1A RADIAL
+    stock: 5625
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.47
+    - - 5
+      - 0.392
+    - - 10
+      - 0.362
+    - - 50
+      - 0.3002
+    - - 100
+      - 0.277
+    - - 250
+      - 0.24904
+    - - 500
+      - 0.22972
+    - - 1000
+      - 0.21186
+    - - 5000
+      - 0.17526
+    url: https://www.digikey.com/en/products/detail/bourns-inc/MF-R110/259970
+  MF-R400:
+    pn: MF-R400-ND
+    mpn: MF-R400
+    mfr: Bourns Inc.
+    desc: PTC RESET FUSE 30V 4A RADIAL
+    stock: 5170
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.62
+    - - 5
+      - 0.514
+    - - 10
+      - 0.475
+    - - 50
+      - 0.3938
+    - - 100
+      - 0.3634
+    - - 250
+      - 0.32672
+    - - 500
+      - 0.30136
+    - - 1000
+      - 0.27788
+    - - 5000
+      - 0.2298
+    url: https://www.digikey.com/en/products/detail/bourns-inc/MF-R400/259976
+  MF-RG500-0:
+    pn: MF-RG500-0-ND
+    mpn: MF-RG500-0
+    mfr: Bourns Inc.
+    desc: PTC RESET FUSE 16V 5A RADIAL
+    stock: 1337
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 1.1
+    - - 5
+      - 0.91
+    - - 10
+      - 0.839
+    - - 50
+      - 0.6964
+    - - 100
+      - 0.6425
+    - - 250
+      - 0.57752
+    - - 500
+      - 0.5326
+    - - 1000
+      - 0.49098
+    - - 5000
+      - 0.40565
+    url: https://www.digikey.com/en/products/detail/bourns-inc/MF-RG500-0/3780258
+  MFR-12FTF52-100K:
+    pn: 13-MFR-12FTF52-100KCT-ND
+    mpn: MFR-12FTF52-100K
+    mfr: YAGEO
+    desc: RES 100K OHM 1% 1/6W AXIAL
+    stock: 3720
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-100K/9133807
+  MFR-12FTF52-10K:
+    pn: 13-MFR-12FTF52-10KCT-ND
+    mpn: MFR-12FTF52-10K
+    mfr: YAGEO
+    desc: RES 10K OHM 1% 1/6W AXIAL
+    stock: 3370
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-10K/9133815
+  MFR-12FTF52-10R:
+    pn: 13-MFR-12FTF52-10RCT-ND
+    mpn: MFR-12FTF52-10R
+    mfr: YAGEO
+    desc: RES 10 OHM 1% 1/6W AXIAL
+    stock: 4820
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-10R/9133819
+  MFR-12FTF52-120R:
+    pn: 13-MFR-12FTF52-120RCT-ND
+    mpn: MFR-12FTF52-120R
+    mfr: YAGEO
+    desc: RES 120 OHM 1% 1/6W AXIAL
+    stock: 473
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-120R/9133840
+  MFR-12FTF52-18K:
+    pn: 13-MFR-12FTF52-18KCT-ND
+    mpn: MFR-12FTF52-18K
+    mfr: YAGEO
+    desc: RES 18K OHM 1% 1/6W AXIAL
+    stock: 2629
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-18K/9133921
+  MFR-12FTF52-1K:
+    pn: 13-MFR-12FTF52-1KCT-ND
+    mpn: MFR-12FTF52-1K
+    mfr: YAGEO
+    desc: RES 1K OHM 1% 1/6W AXIAL
+    stock: 2569
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-1K/9133935
+  MFR-12FTF52-2K2:
+    pn: 13-MFR-12FTF52-2K2CT-ND
+    mpn: MFR-12FTF52-2K2
+    mfr: YAGEO
+    desc: RES 2.2K OHM 1% 1/6W AXIAL
+    stock: 1784
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-2K2/9134052
+  MFR-12FTF52-330R:
+    pn: 13-MFR-12FTF52-330RCT-ND
+    mpn: MFR-12FTF52-330R
+    mfr: YAGEO
+    desc: RES 330 OHM 1% 1/6W AXIAL
+    stock: 4353
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-330R/9134089
+  MFR-12FTF52-3K3:
+    pn: 13-MFR-12FTF52-3K3CT-ND
+    mpn: MFR-12FTF52-3K3
+    mfr: YAGEO
+    desc: RES 3.3K OHM 1% 1/6W AXIAL
+    stock: 3253
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-3K3/9134137
+  MFR-12FTF52-4K7:
+    pn: 13-MFR-12FTF52-4K7CT-ND
+    mpn: MFR-12FTF52-4K7
+    mfr: YAGEO
+    desc: RES 4.7K OHM 1% 1/6W AXIAL
+    stock: 3070
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.038
+    - - 25
+      - 0.032
+    - - 50
+      - 0.028
+    - - 100
+      - 0.0245
+    - - 250
+      - 0.02076
+    - - 500
+      - 0.01842
+    - - 1000
+      - 0.01643
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-12FTF52-4K7/9134204
+  MFR-25FBF52-10K:
+    pn: 10.0KXBK-ND
+    mpn: MFR-25FBF52-10K
+    mfr: YAGEO
+    desc: RES 10K OHM 1% 1/4W AXIAL
+    stock: 102596
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-10K/13219
+  MFR-25FBF52-18K7:
+    pn: 18.7KXBK-ND
+    mpn: MFR-25FBF52-18K7
+    mfr: YAGEO
+    desc: RES 18.7K OHM 1% 1/4W AXIAL
+    stock: 2421
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-18K7/13270
+  MFR-25FBF52-1K:
+    pn: 1.00KXBK-ND
+    mpn: MFR-25FBF52-1K
+    mfr: YAGEO
+    desc: RES 1K OHM 1% 1/4W AXIAL
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-1K/13011
+  MFR-25FBF52-1K5:
+    pn: 1.50KXBK-ND
+    mpn: MFR-25FBF52-1K5
+    mfr: YAGEO
+    desc: RES 1.5K OHM 1% 1/4W AXIAL
+    stock: 38262
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-1K5/13046
+  MFR-25FBF52-22K:
+    pn: MFR-25FBF52-22K-ND
+    mpn: MFR-25FBF52-22K
+    mfr: YAGEO
+    desc: RES 22K OHM 1% 1/4W AXIAL
+    stock: 13075
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-22K/9138098
+  MFR-25FBF52-2K2:
+    pn: MFR-25FBF52-2K2-ND
+    mpn: MFR-25FBF52-2K2
+    mfr: YAGEO
+    desc: RES 2.2K OHM 1% 1/4W AXIAL
+    stock: 4904
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-2K2/9138108
+  MFR-25FBF52-330R:
+    pn: MFR-25FBF52-330R-ND
+    mpn: MFR-25FBF52-330R
+    mfr: YAGEO
+    desc: RES 330 OHM 1% 1/4W AXIAL
+    stock: 3328
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-330R/9138136
+  MFR-25FBF52-3K09:
+    pn: 3.09KXBK-ND
+    mpn: MFR-25FBF52-3K09
+    mfr: YAGEO
+    desc: RES 3.09K OHM 1% 1/4W AXIAL
+    stock: 9286
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-3K09/13122
+  MFR-25FBF52-4K12:
+    pn: 4.12KXBK-ND
+    mpn: MFR-25FBF52-4K12
+    mfr: YAGEO
+    desc: RES 4.12K OHM 1% 1/4W AXIAL
+    stock: 6239
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-4K12/13145
+  MFR-25FBF52-4K7:
+    pn: MFR-25FBF52-4K7-ND
+    mpn: MFR-25FBF52-4K7
+    mfr: YAGEO
+    desc: RES 4.7K OHM 1% 1/4W AXIAL
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.1
+    - - 10
+      - 0.042
+    - - 25
+      - 0.0348
+    - - 50
+      - 0.0304
+    - - 100
+      - 0.0268
+    - - 250
+      - 0.02272
+    - - 500
+      - 0.02016
+    - - 1000
+      - 0.01799
+    - - 5000
+      - 0.01412
+    url: https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-4K7/9138176
+  MIC4427BN-TUDI:
+    error: not found
+  MIC4427YN:
+    pn: 576-1205-ND
+    mpn: MIC4427YN
+    mfr: Microchip Technology
+    desc: IC GATE DRVR LOW-SIDE 8DIP
+    stock: 345
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.73
+    - - 25
+      - 1.45
+    - - 100
+      - 1.31
+    url: https://www.digikey.com/en/products/detail/microchip-technology/MIC4427YN/771674
+  MKDS 1,5/ 4-5,08:
+    error: not found
+  MKDS 1,5/ 6-5,08:
+    error: not found
+  MKDS 1,5/11-5,08:
+    error: not found
+  MKDS 3/ 2-5,08:
+    error: not found
+  MKDS 3/ 3-5,08:
+    error: not found
+  MO-2W-10K:
+    error: not found
+  MO-2W-4K7:
+    error: not found
+  P6KE16A:
+    error: not found
+  P6KE18CA:
+    error: not found
+  P6KE56A:
+    error: not found
+  PH1-02-UA:
+    pn: 2057-PH1-02-UA-ND
+    mpn: PH1-02-UA
+    mfr: Adam Tech
+    desc: CONN HEADER VERT 2POS 2.54MM
+    stock: 211711
+    moq: 1
+    mult: 1
+    packing: Bag
+    status: Active
+    breaks:
+    - - 1
+      - 0.11
+    - - 10
+      - 0.031
+    - - 100
+      - 0.0265
+    - - 500
+      - 0.02366
+    - - 1000
+      - 0.02253
+    - - 5000
+      - 0.0201
+    - - 10000
+      - 0.01914
+    url: https://www.digikey.com/en/products/detail/adam-tech/PH1-02-UA/9830266
+  PPTC221LFBN-RC:
+    pn: S7020-ND
+    mpn: PPTC221LFBN-RC
+    mfr: Sullins Connector Solutions
+    desc: CONN HDR 22POS 0.1 TIN PCB
+    stock: 1318
+    moq: 1
+    mult: 1
+    packing: Tray
+    status: Active
+    breaks:
+    - - 1
+      - 1.36
+    - - 10
+      - 1.154
+    - - 100
+      - 0.9808
+    - - 500
+      - 0.87546
+    - - 1000
+      - 0.83366
+    - - 5000
+      - 0.7442
+    - - 10000
+      - 0.70871
+    url: https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPTC221LFBN-RC/810160
+  PREC040SAAN-RC:
+    pn: S1012EC-40-ND
+    mpn: PREC040SAAN-RC
+    mfr: Sullins Connector Solutions
+    desc: CONN HEADER VERT 40POS 2.54MM
+    stock: 34944
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.49
+    - - 10
+      - 0.413
+    - - 100
+      - 0.351
+    - - 500
+      - 0.31326
+    - - 1000
+      - 0.2983
+    - - 5000
+      - 0.26627
+    - - 10000
+      - 0.25356
+    url: https://www.digikey.com/en/products/detail/sullins-connector-solutions/PREC040SAAN-RC/2774814
+  R-78E5.0-1.0:
+    pn: 945-2201-ND
+    mpn: R-78E5.0-1.0
+    mfr: Recom Power
+    desc: DC DC CONVERTER 5V 5W
+    stock: 47916
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 4.51
+    - - 5
+      - 4.344
+    - - 10
+      - 4.274
+    - - 25
+      - 4.1828
+    - - 50
+      - 4.1148
+    - - 100
+      - 4.0481
+    - - 250
+      - 3.96128
+    - - 500
+      - 3.8968
+    url: https://www.digikey.com/en/products/detail/recom-power/R-78E5-0-1-0/4930585
+  R-RJ45S08P-A004:
+    error: not found
+  SB5100:
+    error: not found
+  SB540:
+    error: not found
+  SL12 15004:
+    error: not found
+  SL15 2R512:
+    error: not found
+  TC4427ACPA-ND:
+    pn: TC4427ACPA-ND
+    mpn: TC4427ACPA
+    mfr: Microchip Technology
+    desc: IC GATE DRVR LOW-SIDE 8DIP
+    stock: 107
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.78
+    - - 25
+      - 1.49
+    - - 100
+      - 1.35
+    url: https://www.digikey.com/en/products/detail/microchip-technology/TC4427ACPA/418665
+  TC4427CPA-ND:
+    pn: TC4427CPA-ND
+    mpn: TC4427CPA
+    mfr: Microchip Technology
+    desc: IC GATE DRVR LOW-SIDE 8DIP
+    stock: 1258
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.78
+    - - 25
+      - 1.49
+    - - 100
+      - 1.35
+    url: https://www.digikey.com/en/products/detail/microchip-technology/TC4427CPA/115309
+  TC4427CPA-TUDI:
+    error: not found
+  TC4538BP(NF)-ND:
+    pn: TC4538BP(NF)-ND
+    mpn: TC4538BP(N,F)
+    mfr: Toshiba Semiconductor and Storage
+    desc: IC MMV 2-CIR 100-NS 16-DIP
+    stock: 863
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.48
+    - - 10
+      - 1.079
+    - - 25
+      - 0.9788
+    - - 100
+      - 0.8688
+    - - 250
+      - 0.81632
+    - - 500
+      - 0.7847
+    - - 1000
+      - 0.75867
+    - - 2500
+      - 0.73119
+    - - 5000
+      - 0.71464
+    url: https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TC4538BP-N-F/6679225
+  TME 1212S:
+    pn: 1951-2667-ND
+    mpn: TME 1212S
+    mfr: Traco Power
+    desc: DC DC CONVERTER 12V 1W
+    stock: 4431
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 5.81
+    - - 5
+      - 5.598
+    - - 10
+      - 5.508
+    - - 30
+      - 5.367
+    - - 50
+      - 5.3028
+    - - 100
+      - 5.2167
+    - - 250
+      - 5.10488
+    - - 500
+      - 5.02172
+    url: https://www.digikey.com/en/products/detail/traco-power/TME-1212S/9383701
+  UF4007:
+    error: not found
+  UHE1C681MPD:
+    pn: 493-1524-ND
+    mpn: UHE1C681MPD
+    mfr: Nichicon
+    desc: CAP ALUM 680UF 20% 16V RADIAL TH
+    stock: 658
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.89
+    - - 10
+      - 0.559
+    - - 50
+      - 0.4212
+    - - 100
+      - 0.3776
+    - - 500
+      - 0.3023
+    - - 2000
+      - 0.25883
+    - - 4000
+      - 0.24243
+    - - 6000
+      - 0.23416
+    url: https://www.digikey.com/en/products/detail/nichicon/UHE1C681MPD/589265
+  UHE1E471MPD:
+    pn: 493-1552-ND
+    mpn: UHE1E471MPD
+    mfr: Nichicon
+    desc: CAP ALUM 470UF 20% 25V RADIAL TH
+    stock: 2830
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.9
+    - - 10
+      - 0.567
+    - - 50
+      - 0.4276
+    - - 200
+      - 0.3465
+    - - 600
+      - 0.30033
+    - - 1000
+      - 0.28305
+    - - 2600
+      - 0.25642
+    - - 5000
+      - 0.24174
+    url: https://www.digikey.com/en/products/detail/nichicon/UHE1E471MPD/589293
+  UHE2A102MHD:
+    error: not found
+  WP710A10GD:
+    pn: 754-1603-ND
+    mpn: WP710A10GD
+    mfr: Kingbright
+    desc: LED GREEN DIFFUSED T-1 T/H
+    stock: 35458
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.24
+    - - 10
+      - 0.16
+    - - 100
+      - 0.1117
+    - - 500
+      - 0.08954
+    - - 1000
+      - 0.08219
+    - - 2000
+      - 0.07591
+    - - 6000
+      - 0.06782
+    - - 10000
+      - 0.06471
+    - - 26000
+      - 0.05981
+    url: https://www.digikey.com/en/products/detail/kingbright/WP710A10GD/2769808
+  WP710A10ID:
+    pn: 754-1606-ND
+    mpn: WP710A10ID
+    mfr: Kingbright
+    desc: LED RED DIFFUSED T-1 T/H
+    stock: 143218
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.24
+    - - 10
+      - 0.16
+    - - 100
+      - 0.1117
+    - - 500
+      - 0.08954
+    - - 1000
+      - 0.08219
+    - - 2000
+      - 0.07591
+    - - 6000
+      - 0.06782
+    - - 10000
+      - 0.06471
+    - - 26000
+      - 0.05981
+    url: https://www.digikey.com/en/products/detail/kingbright/WP710A10ID/2769809
+  WP710A10YD:
+    pn: 754-1602-ND
+    mpn: WP710A10YD
+    mfr: Kingbright
+    desc: LED YELLOW DIFFUSED T-1 T/H
+    stock: 1812
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.26
+    - - 10
+      - 0.177
+    - - 100
+      - 0.1238
+    - - 500
+      - 0.0997
+    - - 1000
+      - 0.09173
+    - - 2000
+      - 0.08493
+    - - 6000
+      - 0.07615
+    - - 10000
+      - 0.07278
+    - - 26000
+      - 0.06748
+    url: https://www.digikey.com/en/products/detail/kingbright/WP710A10YD/2769824
+  XT30UPB-F:
+    error: not found
+  XT30UPB-F30.G.Y:
+    error: not found
+  XT30UPB-M:
+    error: not found
+  XT60PW-F:
+    error: not found
+  XT60PW-M:
+    error: not found

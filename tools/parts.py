@@ -173,18 +173,26 @@ class DigiKey:
             breaks=[[int(b['BreakQuantity']), float(b['UnitPrice'])] for b in v.get('StandardPricing') or []],
             url=p.get('ProductUrl'))
 
-    def search(self, keyword, n=20):
-        r = requests.post(self.API + '/products/v4/search/keyword', headers=self.headers(), timeout=25,
-                          json={'Keywords': keyword, 'Limit': n, 'Offset': 0})
+    PACKAGE_PARAMS = ('Package / Case', 'Supplier Device Package', 'Size / Dimension', 'Lead Spacing', 'Pitch',
+                      'Number of Positions', 'Mounting Type')
+
+    def search(self, keyword, n=20, in_stock=True):
+        body = {'Keywords': keyword, 'Limit': n, 'Offset': 0,
+                'SortOptions': {'Field': 'Price', 'SortOrder': 'Ascending'}}
+        if in_stock:
+            body['FilterOptionsRequest'] = {'SearchOptions': ['InStock'], 'MarketPlaceFilter': 'ExcludeMarketPlace'}
+        r = requests.post(self.API + '/products/v4/search/keyword', headers=self.headers(), timeout=25, json=body)
         r.raise_for_status()
         out = []
         for p in r.json().get('Products') or []:
             v = self._variation(p)
             price = (v.get('StandardPricing') or [{}])[0].get('UnitPrice') if v else None
+            params = {q.get('ParameterText'): q.get('ValueText') for q in p.get('Parameters') or []}
+            pkg = '; '.join('%s' % params[k] for k in self.PACKAGE_PARAMS if params.get(k) and params[k] != '-')
             out.append(dict(digikey=v.get('DigiKeyProductNumber') if v else None, mpn=p.get('ManufacturerProductNumber'),
                             mfr=(p.get('Manufacturer') or {}).get('Name'), stock=int(p.get('QuantityAvailable') or 0),
                             desc=(p.get('Description') or {}).get('ProductDescription'), price=price,
-                            package=None))
+                            package=pkg, status=(p.get('ProductStatus') or {}).get('Status')))
         return out
 
 
@@ -246,8 +254,8 @@ def cmd_discover(args):
         if dk.ok:
             print('== DigiKey: %s' % w)
             for c in dk.search(w, args.n):
-                print('  %-22s %-26s %-18s stock %-7d $%s  %s' % (c['digikey'], (c['mpn'] or '')[:26], (c['mfr'] or '')[:18],
-                                                               c['stock'], c['price'], (c['desc'] or '')[:40]))
+                print('  %-22s %-26s %-18s stock %-7d $%s  %s | %s' % (c['digikey'], (c['mpn'] or '')[:26], (c['mfr'] or '')[:18],
+                                                                    c['stock'], c['price'], (c['desc'] or '')[:40], (c['package'] or '')[:60]))
 
 
 def cmd_fetch(args):
@@ -326,8 +334,9 @@ def quote(cand, qty, vendor, prices):
         if rec.get('stock', 0) < c[0]:
             short = True
         pn = rec.get('pn') or pn
+        nxt = next(([b, u] for b, u in sorted(rec['breaks']) if b > c[0]), None)   # the next price break up
         lines.append(dict(pn=pn, mpn=rec.get('mpn') or it.get('mpn'), qty=c[0], unit=c[1], ext=c[2], stock=rec.get('stock'),
-                          date=rec.get('date')))
+                          date=rec.get('date'), next=nxt))
         total += c[2]
     return dict(vendor=vendor, ext=total, short=short, lines=lines, cand=cand)
 
@@ -396,17 +405,18 @@ def cmd_bom(args):
                         for ln in q['lines']:
                             w.writerow([ln['qty'], ln['pn'], ln['mpn'], r['MPN'] or r['Value']])
     md += summary + ['']
-    md += ['## Cheapest per line', '', '| Line | Need | Vendor | Part | Order | Unit | Extended | Stock | Note |',
-           '|---|---|---|---|---|---|---|---|---|']
+    md += ['## Cheapest per line', '', '| Line | Need | Vendor | Part | Order | Unit | Extended | Next break | Stock | Note |',
+           '|---|---|---|---|---|---|---|---|---|---|']
     for r, q in result['best']:
         key = r['MPN'] or r['Value']
         if not q:
-            md.append('| %s | %s | — | **no priced drop-in** | | | | | %s |' % (r['Value'], r['Buy'],
+            md.append('| %s | %s | — | **no priced drop-in** | | | | | | %s |' % (r['Value'], r['Buy'],
                       'not in catalog' if key in missing else 'add or verify a candidate'))
             continue
         for ln in q['lines']:
-            md.append('| %s | %s | %s | %s %s | %d | $%.4f | $%.2f | %s | %s%s |' % (
-                r['Value'], r['Buy'], q['vendor'], ln['mpn'], ln['pn'], ln['qty'], ln['unit'], ln['ext'], ln['stock'],
+            nb = '%d+ $%.4f ($%.2f)' % (ln['next'][0], ln['next'][1], ln['next'][0] * ln['next'][1]) if ln['next'] else ''
+            md.append('| %s | %s | %s | %s %s | %d | $%.4f | $%.2f | %s | %s | %s%s |' % (
+                r['Value'], r['Buy'], q['vendor'], ln['mpn'], ln['pn'], ln['qty'], ln['unit'], ln['ext'], nb, ln['stock'],
                 'BACKORDER ' if q['short'] else '', '' if q['cand'].get('note') == 'as designed' else (q['cand'].get('note') or '')))
     md += ['', 'Upload files: `bom/%s-lcsc.csv`, `bom/%s-digikey.csv` (one vendor each) and `bom/%s-best-lcsc.csv` +' % (name, name, name),
            '`bom/%s-best-digikey.csv` (the cheapest-per-line split). Both sites take Quantity + part number columns.' % name, '']
@@ -450,7 +460,7 @@ def main():
     d = sub.add_parser('discover'); d.add_argument('key'); d.add_argument('-n', type=int, default=15); d.set_defaults(fn=cmd_discover)
     f = sub.add_parser('fetch'); f.add_argument('keys', nargs='*'); f.set_defaults(fn=cmd_fetch)
     b = sub.add_parser('bom'); b.add_argument('csv', nargs='?', default=os.path.join(ROOT, 'bom', 'combat-bom.csv'))
-    b.add_argument('--name'); b.add_argument('--include-check', action='store_true', help='also price dropin: check candidates')
+    b.add_argument('--name'); b.add_argument('--include-check', action='store_true', help='also price dropin: check candidates (writes bom/N-check-*)')
     b.set_defaults(fn=cmd_bom)
     h = sub.add_parser('history'); h.add_argument('key'); h.set_defaults(fn=cmd_history)
     args = ap.parse_args()
