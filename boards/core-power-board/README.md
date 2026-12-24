@@ -37,7 +37,7 @@ Build: `tools/build.sh core-power-board` (needs Freerouting).
   **12 V** light. Shared out as:
   - **NODE 1–3:** XT30 female, each on a 1.1 A PTC (the node has its own 0.75 A PTC too);
   - **12 V AUX** (J11): 2-way terminal on a 1.1 A PTC;
-  - **RAILS:** XT60 female on a mini blade fuse (F5, 32 V, value per rails load) to the rails
+  - **RAILS:** XT60 female on a 5×20 slow-blow fuse (F5, value per rails load, ≤ 10 A) to the rails
     board.
 - **GROUND (J3):** 3-way 24 A terminal: the machine's one ground point. Every input, output and
   the coil and logic returns share this board's ground pour.

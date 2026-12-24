@@ -38,7 +38,7 @@ Build: `tools/build.sh rails-board` (needs Freerouting).
   | E | 12 V | (no regulator) | 12 V | XT60 female, to a driver board |
 
   Another voltage is a different Rtop: a 7.5 V or 9 V bay is one resistor change.
-- **Every output:** a resettable fuse (Bourns MF-R400, 4 A hold, 30 V) on A–D, a mini blade fuse
+- **Every output:** a resettable fuse (Bourns MF-R400, 4 A hold, 30 V) on A–D, a 5×20 slow-blow fuse
   (≤ 5 A) on E; a green light and a test point after the fuse.
 
 ## Wiring

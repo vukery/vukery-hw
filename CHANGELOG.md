@@ -17,11 +17,11 @@ One entry per board revision. A revision is fixed once released to `production/`
 - **core-power-board rev A:** 100 × 100 mm; COIL IN and LOGIC IN with 5×20 fuse, 1.5KE68A TVS
   and NTC each; coil bank 2 × 10,000 µF 80 V; IRFB4110 high-side coin-door interlock (PC817 +
   isolated TME 1212S gate supply, JP1 bypass) and COIL ON contact; 2 fused XT60 coil outputs;
-  48 V out / 12 V in for a module; 3 XT30 node feeds and a 12 V terminal on PTCs; mini-blade
+  48 V out / 12 V in for a module; 3 XT30 node feeds and a 12 V terminal on PTCs; 5×20-fused
   XT60 to the rails board; 3-way ground block. Power hand-routed, the rest autorouted.
   A red light after each coil-output fuse (OUT 1, OUT 2).
 - **rails-board rev A:** 100 × 100 mm; 12 V in on XT60, three LM2596T-ADJ bays (5 V LEDs on
   XT30, 6.3 V GI on XT60, 5 V servos on a terminal, ~3 A each); 48 V in on a fused terminal and an
-  LM2576HVT-ADJ bay for 24 V (~3 A) with its 220 uH toroid clamped in the middle; mini-blade
+  LM2576HVT-ADJ bay for 24 V (~3 A) with its 220 uH toroid clamped in the middle; 5×20-fused
   12 V out on XT60; MF-R400 PTC, light and test point on each output. Autorouted with net
   classes, regulator nets on the top layer.

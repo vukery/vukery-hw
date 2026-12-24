@@ -6741,7 +6741,7 @@
 				)
 			)
 		)
-		(property "Value" "mini blade fuse holder"
+		(property "Value" "5x20 fuse clips, <= 5 A"
 			(at 55.88 214.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6751,7 +6751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal"
 			(at 55.88 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -6783,7 +6783,7 @@
 				)
 			)
 		)
-		(property "MPN" "3568"
+		(property "MPN" "01110501Z"
 			(at 55.88 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -6794,7 +6794,7 @@
 				)
 			)
 		)
-		(property "Note" "Keystone 3568; mini blade 32 V fuse, value per the driver board load (<= 10 A)"
+		(property "Note" "Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A)"
 			(at 55.88 198.12 0)
 			(hide yes)
 			(show_name no)

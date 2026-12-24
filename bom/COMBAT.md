@@ -44,11 +44,10 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 3 | 2 | SB5100 | SB5100 | core-power-board D4; rails-board D41 | 5 A 100 V Schottky: catches the coil bus when Q1 opens; rails-board: 5 A 100 V Schottky catch diode, upright |
 | 4 | 3 | SB540 | SB540 | rails-board D11,D21,D31 | 5 A 40 V Schottky catch diode, upright |
 | 22 | 20 | UF4007 | UF4007 | driver-board D1-D4 | flyback, 1 A 1000 V ultrafast, mounted upright |
-| 11 | 10 | 5x20 fuse clips | 01110501Z | driver-board F1; core-power-board F1-F4; rails-board F1 | Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017); core-power-board: Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine; rails-board: Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay |
+| 14 | 12 | 5x20 fuse clips | 01110501Z | driver-board F1; core-power-board F1-F5; rails-board F1; rails-board F2 | Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017); core-power-board: Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine,Littelfuse 111 clips x2; 5x20 slow-blow, value per the rails load (<= 10 A); rails-board: Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay; rails-board: Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A) |
 | 17 | 15 | PTC 100 mA | MF-R010 | node-board F2-F6 | Bourns radial PTC, 0.1 A hold |
 | 3 | 2 | PTC 5 A hold | MF-RG500-0 | rgb-board F1 | Bourns, 16 V; verify hold vs strips (D-065) |
 | 4 | 3 | PTC 750 mA | MF-R075 | node-board F1 | Bourns radial PTC, 0.75 A hold |
-| 3 | 2 | mini blade fuse holder | 3568 | core-power-board F5; rails-board F2 | Keystone 3568; mini blade fuse 32 V, value per rails load (12 V side only); rails-board: Keystone 3568; mini blade 32 V fuse, value per the driver board load (<= 10 A) |
 | 4 | 3 | TO-220 clip heatsink | 576802B03900G | rails-board HS1-HS3 | Boyd/Aavid 5768 plug-in, 27 C/W; solder tab to GND (the regulator tab is GND) |
 | 2 | 1 | TO-220 heatsink 13.4 C/W | 531002B02500G | rails-board HS4 | Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3 screw; no insulator needed (the tab is GND) |
 | 8 | 7 | 11-way 5.08 mm screw terminal | MKDS 1,5/11-5,08 | switch-board J2 | Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11) |

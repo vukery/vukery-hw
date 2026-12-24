@@ -5,7 +5,7 @@
 closed (opto + isolated TME 1212S gate supply); a second opto gives a COIL ON contact for a switch
 input. Two fused XT60 coil outputs. The logic input charges a small bank and goes out to a
 48 -> 12 V module; the module's 12 V (or the owner's own 12 V) comes back and is shared out:
-3 XT30 node feeds and a 12 V terminal on PTCs, and a mini-blade-fused XT60 to the rails board.
+3 XT30 node feeds and a 12 V terminal on PTCs, and a 5x20-fused XT60 to the rails board.
 All through-hole (D-074), 100 x 100 mm (D-082). Spec: README.md in this folder.
 High-current paths are routed here by hand and locked; Freerouting routes the rest.
 Run with KiCad's Python:
@@ -38,8 +38,8 @@ XT60F = (('Connector_AMASS', 'AMASS_XT60-F_1x02_P7.20mm_Vertical'), 'XT60 female
 XT30F = (('Connector_AMASS', 'AMASS_XT30UPB-F_1x02_P5.0mm_Vertical'), 'XT30 female (12 V OUT)', 'XT30UPB-F', 'Amass vertical PCB')
 FUSE = (('Fuse', 'Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal'), '5x20 fuse clips',
         '01110501Z', 'Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine')
-BLADE = (('Fuse', 'Fuseholder_Blade_Mini_Keystone_3568'), 'mini blade fuse holder', '3568',
-         'Keystone 3568; mini blade fuse 32 V, value per rails load (12 V side only)')
+FUSE12 = (FUSE[0], '5x20 fuse clips', '01110501Z',
+          'Littelfuse 111 clips x2; 5x20 slow-blow, value per the rails load (<= 10 A)')
 CAN = (('Capacitor_THT', 'CP_Radial_D35.0mm_P10.00mm_SnapIn'), '10000uF 80V', 'LLS1K103MELC',
        'Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits')
 C1000 = (('Capacitor_THT', 'CP_Radial_D18.0mm_P7.50mm'), '1000uF 100V', 'UHE2A102MHD',
@@ -134,7 +134,7 @@ PARTS = {
     'J10': (XT30F, 'Connector_Generic', 'Conn_01x02', {'1': 'GND', '2': 'N3'}),
     'RT4': (PTC, 'Device', 'Polyfuse', {'1': '+12V', '2': 'AUX'}),
     'J11': (TB2, 'Connector', 'Screw_Terminal_01x02', {'1': 'AUX', '2': 'GND'}),
-    'F5': (BLADE, 'Device', 'Fuse', {'1': '+12V', '2': 'RAILS'}),
+    'F5': (FUSE12, 'Device', 'Fuse', {'1': '+12V', '2': 'RAILS'}),
     'J7': (XT60F, 'Connector_Generic', 'Conn_01x02', {'1': 'GND', '2': 'RAILS'}),
     'J3': (TB_GND, 'Connector', 'Screw_Terminal_01x03', {'1': 'GND', '2': 'GND', '3': 'GND'}),
 }
@@ -234,9 +234,9 @@ box('JP1', 82.0, 56.9, 90)
 box('D9', 67.6, 62.0)
 box('RT4', 77.5, 62.5)
 # output lights (front middle, under C3)
-box('R10', 44.5, 76.8); box('D10', 50.0, 76.6)
-box('R11', 55.6, 76.8); box('D11', 61.1, 76.6)
-box('F5', 69.0, 80.0)
+box('R10', 44.0, 76.6, 90); box('D10', 47.4, 76.6)
+box('R11', 52.6, 76.6, 90); box('D11', 56.0, 76.6)
+box('F5', 61.3, 78.6)
 box('J7', 69.0, 88.3)
 for k, x in enumerate([31.5, 44.5, 57.5]):
     box('J%d' % (8 + k), x, 92.8)
@@ -351,14 +351,14 @@ TX('NO DOOR SW', 85.0, 61.6, 0.8)
 TX('12 V AUX', 88.0, 66.6, 0.8, angle=90)
 TX('GROUND', 86.6, 80.5, 0.8, angle=90, bold=True)
 TX('12 V', 70.0, 68.2, 0.8, bold=True)
-TX('OUT 1', 49.0, 82.0, 0.8, bold=True); TX('OUT 2', 60.1, 82.0, 0.8, bold=True)
+TX('OUT 1', 47.5, 82.4, 0.8, bold=True); TX('OUT 2', 56.1, 82.4, 0.8, bold=True)
 TX('LOGIC HV', 32.9, 81.2, 0.8, bold=True)
 TX('48 OUT', 11.6, 87.4, 0.8); TX('GND', 16.7, 87.4, 0.8); TX('12 IN', 21.8, 87.4, 0.8); TX('GND', 26.8, 87.4, 0.8)
 TX('48-12 V MODULE', 19.2, 85.6, 0.8, bold=True)
 for k in range(3):
     TX('NODE %d' % (k + 1), 37.1 + 13.0 * k, 87.5, 0.8)
 TX('12 V TO NODES', 50.0, 84.4, 0.8, bold=True)
-TX('RAILS 12 V · MINI BLADE', 77.3, 78.8, 0.8)
+TX('RAILS 12 V FUSE', 73.0, 77.6, 0.8)
 TX('CORE POWER BOARD · rev %s' % REV, 14.0, 78.4, 1.0, bold=True)
 TX('BANKS STAY CHARGED:', 14.0, 80.4, 0.8); TX('WAIT FOR HV LIGHTS OFF', 14.0, 82.0, 0.8)
 TX('vukery-hw · CORE POWER BOARD · rev %s · MIT' % REV, 37.0, 8.0, 1.0, layer=BS)

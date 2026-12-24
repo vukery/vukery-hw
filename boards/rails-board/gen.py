@@ -2,10 +2,10 @@
 
 Optional board for the low-voltage rails a machine needs beyond 48 V and 12 V (D-085). 12 V comes
 in from the core power board's RAILS XT60 and feeds three LM2596 buck bays (5 V LEDs, 6.3 V GI,
-5 V servos, ~3 A each) and a mini-blade-fused 12 V pass-through for a driver board. 48 V comes in on
+5 V servos, ~3 A each) and a 5x20-fused 12 V pass-through for a driver board. 48 V comes in on
 its own fused terminal and feeds one LM2576HV bay making 24 V (~3 A) for motors and shakers; its
 220 uH toroid sits in the middle of the board, clamped by a nylon screw through its centre.
-Every output has a resettable fuse (or the blade), a green light and a test point.
+Every output has a fuse (PTC on the regulated ones, 5x20 on 12 V), a green light and a test point.
 All through-hole (D-074), 100 x 100 mm (D-082). Spec: README.md in this folder.
 High-current paths are routed here by hand and locked; Freerouting routes the rest.
 Run with KiCad's Python:
@@ -35,8 +35,8 @@ TB2 = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.
        'MKDS 1,5/ 2-5,08', 'Phoenix or any 5.08 mm, rated >= 8 A')
 FUSE48 = (('Fuse', 'Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal'), '5x20 fuse clips, 3.15 A T',
           '01110501Z', 'Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay')
-BLADE = (('Fuse', 'Fuseholder_Blade_Mini_Keystone_3568'), 'mini blade fuse holder', '3568',
-         'Keystone 3568; mini blade 32 V fuse, value per the driver board load (<= 10 A)')
+FUSE12 = (FUSE48[0], '5x20 fuse clips, <= 5 A', '01110501Z',
+          'Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A)')
 PTC = (('Capacitor_THT', 'C_Disc_D11.0mm_W5.0mm_P5.00mm'), 'PTC 4 A hold', 'MF-R400',
        'Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint')
 REG = (('Package_TO_SOT_THT', 'TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical'), 'LM2596T-ADJ', 'LM2596T-ADJ/NOPB',
@@ -121,9 +121,9 @@ for n, (X, vin, reg, hs, ind, cin, cout, dio, rtop, rled, out, opins) in BAYS.it
         'J%d' % (n + 2): (out, 'Connector_Generic' if out is not TB2 else 'Connector',
                           'Conn_01x02' if out is not TB2 else 'Screw_Terminal_01x02', opins),
     })
-# E: 12 V pass-through on a mini blade
+# E: 12 V pass-through on a 5x20 fuse
 PARTS.update({
-    'F2': (BLADE, 'Device', 'Fuse', {'1': '+12V', '2': 'OE'}),
+    'F2': (FUSE12, 'Device', 'Fuse', {'1': '+12V', '2': 'OE'}),
     'R53': (RES('4.7k', 'MFR-25FBF52-4K7'), 'Device', 'R', {'1': 'OE', '2': 'LEDE'}),
     'D52': (LEDG, 'Device', 'LED', {'1': 'GND', '2': 'LEDE'}),
     'TP7': (TP, 'Connector', 'TestPoint', {'1': 'OE'}),
@@ -308,7 +308,7 @@ for n, x in COLS:
     kind = PARTS[jr][0]
     hgt = {XT30F: 6.3, XT60F: 9.3, TB2: 10.75}[kind]
     box(jr, x + (1.0 if kind is XT30F else 0.0), D - 0.5 - hgt)
-box('F2', 49.8, 70.0)
+box('F2', 49.6, 69.9)
 
 
 # ------------------------------------------------------------------ silkscreen
@@ -326,14 +326,14 @@ TX('+12V', 51.5, 25.9, 0.8); TX('GND', 56.5, 25.9, 0.8)
 TX('A  5 V', 8.0, 13.5, 1.0, bold=True); TX('B  6.3 V', 8.0, 47.5, 1.0, bold=True)
 TX('C  5 V', 92.0, 13.5, 1.0, bold=True)
 TX('D  24 V', 96.6, 60.0, 1.0, angle=90, bold=True)
-for x, t in ((15.0, '5 V LEDS'), (31.0, '6.3 V GI'), (68.0, '24 V'), (80.6, '5 V SERVOS')):
+for x, t in ((15.0, '5 V LEDS'), (31.0, '6.3 V GI'), (75.0, '24 V'), (80.6, '5 V SERVOS')):
     TX(t, x, 77.6, 0.8, bold=True)
 TX('12 V OUT', 46.0, 82.2, 0.8, bold=True)
-TX('12 V BLADE', 58.1, 69.2, 0.8)
+TX('12 V FUSE', 61.3, 69.1, 0.8)
 TX('vukery-hw · RAILS BOARD · rev %s · MIT' % REV, 50.0, 39.6, 1.0, layer=BS, bold=True)
 TX('A 5 V LEDS · B 6.3 V GI · C 5 V SERVOS', 50.0, 41.6, 0.8, layer=BS)
 TX('D 24 V FROM 48 V (SUPPLY <= 52 V) · E 12 V', 50.0, 43.2, 0.8, layer=BS)
-TX('OUTPUTS 3 A EACH (E: BLADE <= 5 A)', 50.0, 58.2, 0.8, layer=BS)
+TX('OUTPUTS 3 A EACH (E: 5x20 FUSE <= 5 A)', 50.0, 58.2, 0.8, layer=BS)
 
 # the toroid's clamp: a 3.2 mm hole through its centre for a nylon M3 screw
 lt = fps['L4']
