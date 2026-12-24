@@ -19,6 +19,50 @@ chain to each other over CAN. Every component board is the same size, so one bra
 All boards are through-hole for now, made to be hand-soldered. The component boards share
 one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its own (92 × 92 mm).
 
+## Status: designed, not yet proven
+
+No board has been built yet. Everything below is how the boards are designed to behave; none of it
+has been measured on real hardware, and **nothing here should go into a machine until the tests
+listed are done and their results published here.**
+
+**Coil safety**
+- *What the hardware does:* every driver's gate drivers run from EN, and with EN off they are
+  unpowered and 10 kΩ pulls each gate low. EN is live only while two things hold:
+  - the node's **watchdog** (a CD4538 one-shot) keeps getting retriggered by the firmware. If the
+    firmware stops, or the pin sticks high or low, EN drops within about 50 ms.
+  - the **enable loop** through every node is closed. A pulled chain cable, the coin door or an
+    e-stop opens it, and EN drops on every node.
+- On the core power board the coin-door interlock disconnects the coil bank from the coil outputs,
+  so an open door means no 48 V at the coils. Each coil output and each driver board has a fuse.
+- *What it does not do:* nothing in hardware limits how long one coil stays on. The watchdog
+  catches firmware that stops, not firmware that keeps running with a coil held on. The maximum
+  pulse time per coil, and releasing every coil when the host goes quiet, are firmware jobs. Until
+  that firmware is written and tested, the fuses are the last line of defence.
+- *To prove:* EN drop time when the watchdog stops or the loop opens; coil outputs at 0 V with the
+  door open; a forced stuck-on coil caught by firmware before it overheats, with the fuse as backup.
+
+**CAN communication**
+- *Designed:* MCP2562 transceivers, a 120 Ω terminator by jumper at each end of the chain.
+- *To prove:* timing and dropped frames with several nodes busy at once (switch storms, many
+  coils firing together), and behaviour when a node drops off the bus.
+
+**Power distribution**
+- *Designed:* the core power board is the machine's single ground point; inputs have fuses, TVS
+  diodes and inrush limiters; 12 V branches have resettable fuses; driver boards join node ground
+  to power ground where the gate drivers need it.
+- *To prove:* inrush at power-on, ground noise while coils fire, and fuse ratings against real
+  coil loads.
+
+**Firmware**
+- The ESP32-S3 node firmware has not yet driven a physical pinball mechanism. Bench tests come
+  first: one board and one coil, then a full test rig, before any machine.
+
+**Serviceability**
+- *Designed:* every node reads its node number from a 4-way DIP switch, and boards connect by
+  patch cables and screw terminals. Replacing a node should mean setting the same number and
+  plugging the cables back in, with the game's configuration kept on the host rather than in the node.
+- *To prove:* a node swapped in a working setup with no other changes.
+
 ## Layout
 
 ```

@@ -9,6 +9,18 @@ in `parts/catalog.yaml` are used. Shipping and duty are the estimates in `parts/
 | All DigiKey | $221.92 | $0.00 | **$221.92** | 7 | 1 |
 | Cheapest per line | $125.98 | $27.00 | **$152.98** | 1 | 0 |
 
+## Quantities (cheapest per line)
+
+Need = parts for the boards; Buy = Need plus extras and rounding (the column the order uses).
+"Exact" orders that many (or the vendor minimum); "price breaks" moves up a break when the line costs less.
+
+| Quantity | Price breaks | Parts | Shipping (est.) | Total | Pieces ordered |
+|---|---|---|---|---|---|
+| Need | no (exact) | $110.73 | $27.00 | **$137.73** | 882 |
+| Need | yes | $108.26 | $27.00 | **$135.26** | 902 |
+| Buy | no (exact) | $125.98 | $27.00 | **$152.98** | 1126 |
+| Buy | yes | $125.98 | $27.00 | **$152.98** | 1126 |
+
 ## Cheapest per line
 
 | Line | Need | Vendor | Part | Order | Unit | Extended | Next break | Stock | Note |

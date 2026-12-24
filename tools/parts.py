@@ -301,9 +301,9 @@ def cmd_fetch(args):
 MOQ_SKIP, MOQ_TIMES = 100, 20
 
 
-def cost(rec, qty):
+def cost(rec, qty, breaks_up=True):
     """Cheapest way to get at least qty from one vendor record: (qty to order, unit, extended) or None.
-    Honours the minimum and the multiple, and buys up to a higher break when that costs less in total."""
+    Honours the minimum and the multiple, and (breaks_up) buys up to a higher break when that costs less in total."""
     if not rec or rec.get('error') or not rec.get('breaks'):
         return None
     moq, mult = max(1, rec.get('moq') or 1), max(1, rec.get('mult') or 1)
@@ -318,7 +318,7 @@ def cost(rec, qty):
                 u = p
         return u
     first = max(qty, moq, breaks[0][0])
-    tries = [first] + [b for b, _ in breaks if b > first]
+    tries = [first] + ([b for b, _ in breaks if b > first] if breaks_up else [])
     best = None
     for q in tries:
         q = int(math.ceil(q / float(mult)) * mult)
@@ -328,13 +328,13 @@ def cost(rec, qty):
     return best
 
 
-def quote(cand, qty, vendor, prices):
+def quote(cand, qty, vendor, prices, breaks_up=True):
     """Price one candidate for qty BOM units at one vendor: dict or None if the vendor lacks any item."""
     total, lines, short = 0.0, [], False
     for it in items(cand):
         pn = it.get('lcsc') if vendor == 'lcsc' else (it.get('digikey') or it.get('mpn'))
         rec = prices[vendor].get(pn) if pn else None
-        c = cost(rec, qty * it['qty'])
+        c = cost(rec, qty * it['qty'], breaks_up)
         if not c:
             return None
         if rec.get('stock', 0) < c[0]:
@@ -347,14 +347,14 @@ def quote(cand, qty, vendor, prices):
     return dict(vendor=vendor, ext=total, short=short, lines=lines, cand=cand)
 
 
-def pick(entry, qty, vendors, prices, allow_check=False):
+def pick(entry, qty, vendors, prices, allow_check=False, breaks_up=True):
     """Cheapest in-stock drop-in for qty across the given vendors (backordered only if nothing is in stock)."""
     qs = []
     for cand in entry['candidates']:
         if cand.get('dropin') != 'yes' and not (allow_check and cand.get('dropin') == 'check'):
             continue
         for v in vendors:
-            q = quote(cand, qty, v, prices)
+            q = quote(cand, qty, v, prices, breaks_up)
             if q:
                 qs.append(q)
     if not qs:
@@ -411,6 +411,26 @@ def cmd_bom(args):
                         for ln in q['lines']:
                             w.writerow([ln['qty'], ln['pn'], ln['mpn'], r['MPN'] or r['Value']])
     md += summary + ['']
+    # how much the quantities cost: exactly what the boards need vs the Buy column, each with and without
+    # moving up to a cheaper price break (vendor minimums and multiples apply in every case)
+    strat = ['## Quantities (cheapest per line)', '',
+             'Need = parts for the boards; Buy = Need plus extras and rounding (the column the order uses).',
+             '"Exact" orders that many (or the vendor minimum); "price breaks" moves up a break when the line costs less.', '',
+             '| Quantity | Price breaks | Parts | Shipping (est.) | Total | Pieces ordered |', '|---|---|---|---|---|---|']
+    for col in ('Need', 'Buy'):
+        for up in (False, True):
+            sub, pcs = {}, 0
+            for r in order:
+                e = cat.get(r['MPN'] or r['Value'])
+                q = pick(e, int(r.get(col) or r['Buy']), ('lcsc', 'digikey'), prices, args.include_check, up) if e else None
+                if q:
+                    sub[q['vendor']] = sub.get(q['vendor'], 0) + q['ext']
+                    pcs += sum(ln['qty'] for ln in q['lines'])
+            fees = sum(ship(v, x) for v, x in sub.items() if x > 0)
+            strat.append('| %s | %s | $%.2f | $%.2f | **$%.2f** | %d |' % (col, 'yes' if up else 'no (exact)',
+                         sum(sub.values()), fees, sum(sub.values()) + fees, pcs))
+    md += strat + ['']
+    print('\n'.join(strat[5:]))
     md += ['## Cheapest per line', '', '| Line | Need | Vendor | Part | Order | Unit | Extended | Next break | Stock | Note |',
            '|---|---|---|---|---|---|---|---|---|---|']
     for r, q in result['best']:
