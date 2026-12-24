@@ -96,7 +96,7 @@ def nc_net(lib, name, ref, num):
     units = {p[3] for p in pins.values()}
     letter = chr(ord('A') + pins[num][3] - 1) if len(units - {0}) > 1 else ''
     pin = names.get(num, '')
-    mid = '' if pin in ('', '~') else '-' + pin
+    mid = '' if pin in ('', '~') else '-' + pin.replace('/', '{slash}')   # KiCad escapes / in net names
     return 'unconnected-(%s%s%s-Pad%s)' % (ref, letter, mid, num)
 
 
@@ -107,7 +107,7 @@ class Schematic:
         self.libs, self.items = {}, []
 
     def symbol(self, lib, name, ref, value, footprint, x, y, fields=None, label_pins=None, in_bom=True,
-               on_board=True, nc_pins=(), units=None):
+               on_board=True, nc_pins=(), units=None, dnp=False):
         """Place a symbol; label_pins maps pin number -> net label placed on that pin.
         units: {unit: (x, y)} for a multi-unit symbol (every unit is placed); default unit 1 at x, y.
         Returns the uuid of the first unit placed (the PCB footprint's path)."""
@@ -127,8 +127,8 @@ class Schematic:
             for k, v in (fields or {}).items():
                 props.append((k, v, True, (ux, uy)))
             s = ['(symbol (lib_id "%s") (at %.2f %.2f 0) (unit %d) (exclude_from_sim no) (in_bom %s) '
-                 '(on_board %s) (dnp no) (uuid "%s")' % (key, ux, uy, unit, 'yes' if in_bom else 'no',
-                                                         'yes' if on_board else 'no', u)]
+                 '(on_board %s) (dnp %s) (uuid "%s")' % (key, ux, uy, unit, 'yes' if in_bom else 'no',
+                                                         'yes' if on_board else 'no', 'yes' if dnp else 'no', u)]
             for k, v, hide, (px, py) in props:
                 s.append('  (property "%s" "%s" (at %.2f %.2f 0) (effects (font (size 1.27 1.27))%s))'
                          % (k, v, px, py, ' (hide yes)' if hide else ''))

@@ -30,6 +30,28 @@ grep Found out/drc.log
 "$K" sch export bom --fields 'Reference,Value,Footprint,MPN,Note,${QUANTITY}' --labels 'Refs,Value,Footprint,MPN,Note,Qty' \
     --group-by 'Value,Footprint,MPN' --exclude-dnp -o "out/$B-bom.csv" "$B.kicad_sch" >/dev/null
 
+# JLCPCB assembly (boards whose parts carry LCSC numbers): BOM and placement, top-side SMD only
+if grep -q '"LCSC"' "$B.kicad_sch"; then
+  "$K" sch export bom --fields 'Value,Reference,Footprint,LCSC' --labels 'Comment,Designator,Footprint,LCSC Part #' \
+      --group-by 'Value,Footprint,LCSC' --exclude-dnp -o "out/$B-jlc-bom.csv" "$B.kicad_sch" >/dev/null
+  "$K" pcb export pos --format csv --units mm --side front --smd-only --exclude-dnp \
+      -o "out/$B-jlc-cpl.csv" "$B.kicad_pcb" >/dev/null
+  sed -i '' '1s/.*/Designator,Val,Package,Mid X,Mid Y,Rotation,Layer/' "out/$B-jlc-cpl.csv"
+  # the BOM keeps only what JLC places (top-side SMD): through-hole parts are fitted by hand
+  "$PY" - "out/$B-jlc-bom.csv" "out/$B-jlc-cpl.csv" <<'EOF'
+import csv, sys
+bom, cpl = sys.argv[1], sys.argv[2]
+placed = {r['Designator'] for r in csv.DictReader(open(cpl))}
+rows = list(csv.reader(open(bom)))
+out = [rows[0]]
+for r in rows[1:]:
+    refs = [d for d in r[1].split(',') if d in placed]
+    if refs:
+        out.append([r[0], ','.join(refs)] + r[2:])
+csv.writer(open(bom, 'w', newline=''), quoting=csv.QUOTE_ALL).writerows(out)
+EOF
+fi
+
 # JLCPCB: Gerbers + Excellon drill, zipped
 "$K" pcb export gerbers --layers F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts \
     --subtract-soldermask --no-x2 -o out/gerbers/ "$B.kicad_pcb" >/dev/null
