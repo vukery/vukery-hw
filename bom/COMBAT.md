@@ -44,7 +44,7 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 3 | 2 | SB5100 | SB5100 | core-power-board D4; rails-board D41 | 5 A 100 V Schottky: catches the coil bus when Q1 opens; rails-board: 5 A 100 V Schottky catch diode, upright |
 | 4 | 3 | SB540 | SB540 | rails-board D11,D21,D31 | 5 A 40 V Schottky catch diode, upright |
 | 22 | 20 | UF4007 | UF4007 | driver-board D1-D4 | flyback, 1 A 1000 V ultrafast, mounted upright |
-| 14 | 12 | 5x20 fuse clips | 01110501Z | driver-board F1; core-power-board F1-F5; rails-board F1; rails-board F2 | Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017); core-power-board: Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine,Littelfuse 111 clips x2; 5x20 slow-blow, value per the rails load (<= 10 A); rails-board: Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay; rails-board: Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A) |
+| 27 | 24 | 5x20 fuse clip (2 per fuse) | 01110501Z | driver-board F1; core-power-board F1-F5; rails-board F1; rails-board F2 | Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017); core-power-board: Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine,Littelfuse 111 clips x2; 5x20 slow-blow, value per the rails load (<= 10 A); rails-board: Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay; rails-board: Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A) |
 | 17 | 15 | PTC 100 mA | MF-R010 | node-board F2-F6 | Bourns radial PTC, 0.1 A hold |
 | 3 | 2 | PTC 5 A hold | MF-RG500-0 | rgb-board F1 | Bourns, 16 V; verify hold vs strips (D-065) |
 | 4 | 3 | PTC 750 mA | MF-R075 | node-board F1 | Bourns radial PTC, 0.75 A hold |
@@ -114,6 +114,21 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 4 | 3 | R-78E5.0-1.0 | R-78E5.0-1.0 | node-board U7 | RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint) |
 | 3 | 2 | SN74HCT241N | SN74HCT241N | rgb-board U1 | TI; HCT so 3.3 V inputs read high at 5 V; socket optional |
 | 1 | 8 | Servo header 1x3 | PREC040SAAN-RC | rgb-board J4-J7 | cut from a 40-pin 2.54 mm strip (Buy = 40-pin strips) |
+
+## Fuses (5×20 mm glass, slow-blow, D-017)
+
+One line per fuse position. Values marked TBD are chosen per machine; the 48 V positions need a fuse with a
+stated DC rating. Buy includes a spare of each.
+
+| Buy | Need | Where | Value |
+|---|---|---|---|
+| 6 | 5 | driver-board F1 | TBD: per the coils on that driver |
+| 2 | 1 | core-power-board F1 (COIL IN) | TBD: per the 48 V supply and coil load |
+| 4 | 2 | core-power-board F2, F3 (coil OUT 1, 2) | TBD: per the drivers on each output |
+| 2 | 1 | core-power-board F4 (LOGIC IN) | TBD: per the 48 -> 12 V module input |
+| 2 | 1 | core-power-board F5 (RAILS 12 V) | <= 10 A, per the rails load |
+| 2 | 1 | rails-board F1 (48 V IN) | 3.15 A |
+| 2 | 1 | rails-board F2 (12 V OUT) | <= 5 A, per the driver board on it |
 
 ## Off-board
 

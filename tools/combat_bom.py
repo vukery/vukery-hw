@@ -27,6 +27,19 @@ PARTIAL = {
     ('switch-board', 'R1'): 1, ('switch-board', 'R2'): 1,
 }
 PENDING = []
+# parts a board's BOM lists once per position but that come in more than one piece
+PIECES = {'01110501Z': (2, '5x20 fuse clip (2 per fuse)')}
+# the 5x20 glass fuses themselves (D-017: slow-blow, 250 V; the 48 V positions need a stated DC
+# rating): where, board, fuses per board, value
+FUSES = [
+    ('driver-board F1', 'driver-board', 1, 'TBD: per the coils on that driver'),
+    ('core-power-board F1 (COIL IN)', 'core-power-board', 1, 'TBD: per the 48 V supply and coil load'),
+    ('core-power-board F2, F3 (coil OUT 1, 2)', 'core-power-board', 2, 'TBD: per the drivers on each output'),
+    ('core-power-board F4 (LOGIC IN)', 'core-power-board', 1, 'TBD: per the 48 -> 12 V module input'),
+    ('core-power-board F5 (RAILS 12 V)', 'core-power-board', 1, '<= 10 A, per the rails load'),
+    ('rails-board F1 (48 V IN)', 'rails-board', 1, '3.15 A'),
+    ('rails-board F2 (12 V OUT)', 'rails-board', 1, '<= 5 A, per the driver board on it'),
+]
 OFF_BOARD = [
     ('ESP32-S3 DevKitC-1 N16R8', 3, '2 nodes + 1 spare; sockets 25.4 mm apart (measure)'),
     ('Jumper shunt, 2.54 mm', 6, 'HEAD and END jumpers on the nodes'),
@@ -85,6 +98,10 @@ for board, n in BOARDS.items():
             ln['ref'] = 'strip'
         ln['where'].append('%s %s' % (board, row['Refs']))
 
+for key, (k, name) in PIECES.items():
+    if key in lines:
+        lines[key]['need'] *= k
+        lines[key]['value'] = name
 rows = sorted(lines.values(), key=lambda l: (l['ref'][0], l['value']))
 for l in rows:
     if l['ref'] == 'strip':
@@ -108,6 +125,13 @@ for l in rows:
 if PENDING:
     md += ['', '## Not designed yet (added here as each board is generated)', '', '| Board | For COMBAT | Main parts |', '|---|---|---|']
     md += ['| %s | %d | %s |' % p for p in PENDING]
+md += ['', '## Fuses (5×20 mm glass, slow-blow, D-017)', '',
+       'One line per fuse position. Values marked TBD are chosen per machine; the 48 V positions need a fuse with a',
+       'stated DC rating. Buy includes a spare of each.', '',
+       '| Buy | Need | Where | Value |', '|---|---|---|---|']
+for where, board, per, value in FUSES:
+    nb = BOARDS[board]['build'] + BOARDS[board]['spare']
+    md.append('| %d | %d | %s | %s |' % (per * nb + max(1, per), per * nb, where, value))
 md += ['', '## Off-board', '', '| Item | Qty | Note |', '|---|---|---|']
 md += ['| %s | %d | %s |' % o for o in OFF_BOARD]
 md += ['', 'Partly fitted: the switch board\'s opto terminal J3 and R1/R2 are counted on 1 board only (verify',
