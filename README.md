@@ -1,6 +1,7 @@
 # vukery-hw
 
 Open, low-cost pinball controller hardware for [vukery](https://github.com/vukery/vukery). MIT.
+The focus is affordability and builder happiness.
 
 An ESP32-S3 **node board** sits in the machine and talks to small **component boards** over
 ordinary network patch cables: one cable carries one group of 4 signals (or 7 switches). Nodes
@@ -53,5 +54,5 @@ never overwritten: bump `REV` in `gen.py` for the next one, and add it to `CHANG
 
 ## Licence
 
-MIT, like the rest of vukery. Written from scratch; ideas learned from OPP, CobraPin and FAST
-Pinball, no design files copied.
+MIT, like the rest of vukery. Inspired by and building around great ideas from FAST Pinball, OPP,
+CobraPin and the homebrew community. Written from scratch: no design files copied.
