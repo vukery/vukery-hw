@@ -1,0 +1,18 @@
+notes/
+
+# local files
+claude.txt
+.DS_Store
+__pycache__/
+
+# KiCad: per-user state, locks, backups, caches
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+fp-info-cache
+\#auto_saved_files#
+
+# build outputs: fab/ is the same as review/<board>-gerbers.zip; logs are rewritten each build
+hw/*/fab/
+hw/*/review/*.log

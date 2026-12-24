@@ -1,0 +1,277 @@
+"""kigen: small helpers to generate vukery-hw KiCad projects from Python (MIT).
+
+Run with KiCad's bundled Python (it has pcbnew):
+  /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3
+
+Shared by every board, so they all get the same outline, holes, rules and silkscreen style
+(D-068: node 75 × 75 mm, component boards 75 × 50 mm (D-075), one M3 hole pattern).
+"""
+import json, os, re, uuid
+
+KICAD = '/Applications/KiCad/KiCad.app/Contents'
+SYMLIB = KICAD + '/SharedSupport/symbols/'
+FPLIB = KICAD + '/SharedSupport/footprints/'
+
+# ---------------------------------------------------------------- shared mechanics (D-068)
+HOLE_INSET = 4.0          # hole centres 4 mm in from each edge: 67 × 42 mm on a 75 × 50 board (D-075)
+HOLE_FP = ('MountingHole', 'MountingHole_3.2mm_M3')   # NPTH, courtyard r = 3.5 mm (7 mm keep-out)
+ORIGIN = (100.0, 100.0)   # board top-left in KiCad coordinates (mm); y grows toward the front edge
+
+# JLCPCB 2-layer standard capabilities, with margin
+RULES = dict(clearance=0.2, track=0.3, via_d=0.6, via_drill=0.3, edge=0.4, min_track=0.15)
+
+
+def uid():
+    return str(uuid.uuid4())
+
+
+# ---------------------------------------------------------------- schematic
+def _skip_strings_block(text, start):
+    """Return the balanced (...) block starting at index start, skipping strings."""
+    depth, i, n = 0, start, len(text)
+    while i < n:
+        c = text[i]
+        if c == '"':
+            i += 1
+            while text[i] != '"':
+                i += 2 if text[i] == '\\' else 1
+        elif c == '(':
+            depth += 1
+        elif c == ')':
+            depth -= 1
+            if depth == 0:
+                return text[start:i + 1]
+        i += 1
+    raise ValueError('unbalanced')
+
+
+def lib_symbol(lib, name):
+    """The library symbol `name` from `lib`, renamed to lib:name for a schematic's lib_symbols,
+    plus its pins as {number: (x, y, angle)} in symbol coordinates (y up)."""
+    text = open(SYMLIB + lib + '.kicad_sym').read()
+    i = text.index('\t(symbol "%s"\n' % name) + 1
+    blk = _skip_strings_block(text, i)
+    if '(extends' in blk:
+        raise ValueError('extends not supported: ' + name)
+    blk = blk.replace('(symbol "%s"' % name, '(symbol "%s:%s"' % (lib, name), 1)
+    pins = {}
+    for m in re.finditer(r'\(pin \w+ \w+\s*\(at ([-\d.]+) ([-\d.]+) (\d+)\).*?\(number "([^"]+)"', blk, re.S):
+        pins[m.group(4)] = (float(m.group(1)), float(m.group(2)), int(m.group(3)))
+    return blk, pins
+
+
+class Schematic:
+    def __init__(self, project, title, rev, comment=''):
+        self.project, self.title, self.rev, self.comment = project, title, rev, comment
+        self.root = uid()
+        self.libs, self.items = {}, []
+
+    def symbol(self, lib, name, ref, value, footprint, x, y, fields=None, label_pins=None, in_bom=True,
+               on_board=True, nc_pins=()):
+        """Place a symbol; label_pins maps pin number -> net label placed on that pin.
+        Returns the symbol's uuid (the PCB footprint's path)."""
+        key = lib + ':' + name
+        if key not in self.libs:
+            self.libs[key] = lib_symbol(lib, name)
+        blk, pins = self.libs[key]
+        g = 1.27  # snap to the 50 mil connection grid
+        x, y = round(x / g) * g, round(y / g) * g
+        u = uid()
+        props = [('Reference', ref, False, (x, y - 16)), ('Value', value, False, (x, y + 16)),
+                 ('Footprint', footprint, True, (x, y)), ('Datasheet', '~', True, (x, y))]
+        for k, v in (fields or {}).items():
+            props.append((k, v, True, (x, y)))
+        s = ['(symbol (lib_id "%s") (at %.2f %.2f 0) (unit 1) (exclude_from_sim no) (in_bom yes) '
+             '(on_board yes) (dnp no) (uuid "%s")' % (key, x, y, u)]
+        if not in_bom:
+            s[0] = s[0].replace('(in_bom yes)', '(in_bom no)')
+        if not on_board:
+            s[0] = s[0].replace('(on_board yes)', '(on_board no)')
+        for k, v, hide, (px, py) in props:
+            s.append('  (property "%s" "%s" (at %.2f %.2f 0) (effects (font (size 1.27 1.27))%s))'
+                     % (k, v, px, py, ' (hide yes)' if hide else ''))
+        for num in pins:
+            s.append('  (pin "%s" (uuid "%s"))' % (num, uid()))
+        s.append('  (instances (project "%s" (path "/%s" (reference "%s") (unit 1))))' % (self.project, self.root, ref))
+        s.append(')')
+        self.items.append('\n'.join(s))
+        for num, net in (label_pins or {}).items():
+            px, py, ang = pins[num]
+            lx, ly = x + px, y - py
+            # the label points away from the symbol body
+            la = {0: 180, 180: 0, 90: 270, 270: 90}[ang]
+            just = 'right' if la == 180 else 'left'
+            self.items.append('(label "%s" (at %.2f %.2f %d) (fields_autoplaced yes) '
+                              '(effects (font (size 1.27 1.27)) (justify %s bottom)) (uuid "%s"))'
+                              % (net, lx, ly, la, just, uid()))
+        for num in nc_pins:
+            px, py, _ = pins[num]
+            self.items.append('(no_connect (at %.2f %.2f) (uuid "%s"))' % (x + px, y - py, uid()))
+        return u
+
+    def power_flag(self, net, x, y, n):
+        """A PWR_FLAG on `net`, so ERC knows the net is driven (it comes in on a connector)."""
+        return self.symbol('power', 'PWR_FLAG', '#FLG%02d' % n, 'PWR_FLAG', '', x, y,
+                           label_pins={'1': net}, in_bom=False, on_board=False)
+
+    def text(self, t, x, y, size=1.27):
+        self.items.append('(text "%s" (exclude_from_sim no) (at %.2f %.2f 0) (effects (font (size %.2f %.2f)) (justify left bottom)) (uuid "%s"))'
+                          % (t.replace('"', '\\"'), x, y, size, size, uid()))
+
+    def save(self, path):
+        out = ['(kicad_sch (version 20250114) (generator "kigen") (generator_version "10.0")',
+               '(uuid "%s")' % self.root, '(paper "A4")',
+               '(title_block (title "%s") (rev "%s") (company "vukery-hw · MIT licence") (comment 1 "%s"))'
+               % (self.title, self.rev, self.comment),
+               '(lib_symbols']
+        out += [blk for blk, _ in self.libs.values()]
+        out.append(')')
+        out += self.items
+        out.append('(sheet_instances (path "/" (page "1")))')
+        out.append('(embedded_fonts no)')
+        out.append(')')
+        open(path, 'w').write('\n'.join(out) + '\n')
+
+
+# ---------------------------------------------------------------- project file
+def lib_tables(folder, sym_libs, fp_libs):
+    """Project library tables pointing at KiCad's bundled libraries, so kicad-cli and other
+    machines resolve them without a global setup."""
+    open(os.path.join(folder, 'sym-lib-table'), 'w').write('(sym_lib_table (version 7)\n' + ''.join(
+        '  (lib (name "%s") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/%s.kicad_sym") (options "") (descr ""))\n' % (l, l)
+        for l in sym_libs) + ')\n')
+    open(os.path.join(folder, 'fp-lib-table'), 'w').write('(fp_lib_table (version 7)\n' + ''.join(
+        '  (lib (name "%s") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/%s.pretty") (options "") (descr ""))\n' % (l, l)
+        for l in fp_libs) + ')\n')
+
+
+def project_file(path, name):
+    pro = {
+        "board": {"design_settings": {
+            "defaults": {"silk_text_size_h": 1.0, "silk_text_size_v": 1.0, "silk_text_thickness": 0.15,
+                         "silk_line_width": 0.15},
+            "rules": {"min_clearance": RULES['clearance'], "min_track_width": RULES['min_track'],
+                      "min_via_diameter": 0.5, "min_through_hole_diameter": 0.3,
+                      "min_hole_to_hole": 0.5, "min_copper_edge_clearance": RULES['edge'],
+                      "min_silk_clearance": 0.0, "min_text_height": 0.8, "min_text_thickness": 0.15}}},
+        "net_settings": {"classes": [{
+            "name": "Default", "clearance": RULES['clearance'], "track_width": RULES['track'],
+            "via_diameter": RULES['via_d'], "via_drill": RULES['via_drill'],
+            "diff_pair_gap": 0.25, "diff_pair_via_gap": 0.25, "diff_pair_width": 0.2,
+            "microvia_diameter": 0.3, "microvia_drill": 0.1, "wire_width": 6, "bus_width": 12,
+            "line_style": 0, "priority": 2147483647,
+            "pcb_color": "rgba(0, 0, 0, 0.000)", "schematic_color": "rgba(0, 0, 0, 0.000)"}],
+            "meta": {"version": 4}},
+        "meta": {"filename": name + ".kicad_pro", "version": 3},
+    }
+    json.dump(pro, open(path, 'w'), indent=2)
+
+
+# ---------------------------------------------------------------- board
+def board_helpers(pcbnew):
+    """Return helper functions bound to the pcbnew module."""
+    mm = pcbnew.FromMM
+
+    def V(x, y):
+        return pcbnew.VECTOR2I(mm(x), mm(y))
+
+    def new_board(w, d, sch_name):
+        b = pcbnew.BOARD()
+        ds = b.GetDesignSettings()
+        ds.SetCopperLayerCount(2)
+        ox, oy = ORIGIN
+        r = 1.0  # corner radius
+        def seg(a, c):
+            s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_SEGMENT); s.SetLayer(pcbnew.Edge_Cuts)
+            s.SetStart(V(*a)); s.SetEnd(V(*c)); s.SetWidth(mm(0.1)); b.Add(s)
+        def arc(c, st, ang):
+            s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_ARC); s.SetLayer(pcbnew.Edge_Cuts)
+            s.SetCenter(V(*c)); s.SetStart(V(*st)); s.SetArcAngleAndEnd(pcbnew.EDA_ANGLE(ang, pcbnew.DEGREES_T), True)
+            s.SetWidth(mm(0.1)); b.Add(s)
+        x0, y0, x1, y1 = ox, oy, ox + w, oy + d
+        seg((x0 + r, y0), (x1 - r, y0)); seg((x1, y0 + r), (x1, y1 - r))
+        seg((x1 - r, y1), (x0 + r, y1)); seg((x0, y1 - r), (x0, y0 + r))
+        arc((x1 - r, y0 + r), (x1 - r, y0), 90); arc((x1 - r, y1 - r), (x1, y1 - r), 90)
+        arc((x0 + r, y1 - r), (x0 + r, y1), 90); arc((x0 + r, y0 + r), (x0, y0 + r), 90)
+        return b
+
+    def nets(b, names):
+        out = {}
+        for n in names:
+            ni = pcbnew.NETINFO_ITEM(b, n); b.Add(ni); out[n] = ni
+        return out
+
+    def place(b, lib, name, ref, value, x, y, rot=0, path=None, sch_file=None, pad_nets=None, netmap=None, fields=None):
+        fp = pcbnew.FootprintLoad(FPLIB + lib + '.pretty', name)
+        fp.SetFPID(pcbnew.LIB_ID(lib, name))
+        fp.SetReference(ref); fp.SetValue(value)
+        for k, v in (fields or {}).items():
+            fp.SetField(k, v)
+            fp.GetField(k).SetVisible(False)
+        b.Add(fp)
+        fp.SetOrientationDegrees(rot)
+        fp.SetPosition(V(x, y))
+        if path:
+            fp.SetPath(pcbnew.KIID_PATH('/' + path))
+            if sch_file:
+                fp.SetSheetfile(sch_file); fp.SetSheetname('')
+        for p in fp.Pads():
+            if pad_nets and p.GetNumber() in pad_nets:
+                p.SetNet(netmap[pad_nets[p.GetNumber()]])
+        return fp
+
+    def holes(b, w, d, sch_paths=None, sch_file=None):
+        ox, oy = ORIGIN
+        pts = [(ox + HOLE_INSET, oy + HOLE_INSET), (ox + w - HOLE_INSET, oy + HOLE_INSET),
+               (ox + HOLE_INSET, oy + d - HOLE_INSET), (ox + w - HOLE_INSET, oy + d - HOLE_INSET)]
+        for i, (x, y) in enumerate(pts):
+            fp = place(b, *HOLE_FP, 'H%d' % (i + 1), 'M3', x, y,
+                       path=(sch_paths[i] if sch_paths else None), sch_file=sch_file)
+            fp.Reference().SetVisible(False)
+        return pts
+
+    def pad_xy(fp, num):
+        for p in fp.Pads():
+            if p.GetNumber() == num:
+                q = p.GetPosition(); return pcbnew.ToMM(q.x), pcbnew.ToMM(q.y)
+        raise KeyError(num)
+
+    def track(b, net, pts, layer, width=RULES['track'], locked=False):
+        for a, c in zip(pts, pts[1:]):
+            t = pcbnew.PCB_TRACK(b); t.SetStart(V(*a)); t.SetEnd(V(*c)); t.SetWidth(mm(width))
+            t.SetLayer(layer); t.SetNet(net); t.SetLocked(locked); b.Add(t)
+
+    def via(b, net, x, y):
+        v = pcbnew.PCB_VIA(b); v.SetPosition(V(x, y)); v.SetDrill(mm(RULES['via_drill']))
+        v.SetWidth(mm(RULES['via_d'])); v.SetNet(net); b.Add(v)
+
+    def text(b, t, x, y, size=1.0, layer=None, bold=False, just='center', thick=None):
+        tx = pcbnew.PCB_TEXT(b); tx.SetText(t); tx.SetLayer(pcbnew.F_SilkS if layer is None else layer)
+        tx.SetTextSize(V(size, size)); tx.SetTextThickness(mm(thick or max(0.15, size * (0.2 if bold else 0.15))))
+        tx.SetPosition(V(x, y))
+        if layer == pcbnew.B_SilkS:
+            tx.SetMirrored(True)
+        tx.SetHorizJustify({'left': pcbnew.GR_TEXT_H_ALIGN_LEFT, 'right': pcbnew.GR_TEXT_H_ALIGN_RIGHT}.get(just, pcbnew.GR_TEXT_H_ALIGN_CENTER))
+        b.Add(tx); return tx
+
+    def rect(b, x0, y0, x1, y1, layer=None, width=0.15, fill=False):
+        s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_RECT); s.SetLayer(pcbnew.F_SilkS if layer is None else layer)
+        s.SetStart(V(x0, y0)); s.SetEnd(V(x1, y1)); s.SetWidth(mm(width)); s.SetFilled(fill); b.Add(s)
+
+    def pour(b, net, w, d, layers=(None, None), inset=0.0):
+        ox, oy = ORIGIN
+        zs = []
+        for layer in (pcbnew.F_Cu, pcbnew.B_Cu):
+            z = pcbnew.ZONE(b); z.SetLayer(layer); z.SetNet(net)
+            ol = z.Outline(); ol.NewOutline()
+            for x, y in [(ox + inset, oy + inset), (ox + w - inset, oy + inset), (ox + w - inset, oy + d - inset), (ox + inset, oy + d - inset)]:
+                ol.Append(mm(x), mm(y))
+            z.SetLocalClearance(mm(0.3)); z.SetMinThickness(mm(0.25))
+            z.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL)
+            z.SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)
+            b.Add(z); zs.append(z)
+        pcbnew.ZONE_FILLER(b).Fill(b.Zones())
+        return zs
+
+    return dict(V=V, new_board=new_board, nets=nets, place=place, holes=holes, pad_xy=pad_xy,
+                track=track, via=via, text=text, rect=rect, pour=pour)
