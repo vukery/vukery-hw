@@ -16,6 +16,8 @@ OUT = os.path.join(ROOT, 'bom')
 BOARDS = {
     'switch-board': dict(build=6, spare=1, pcbs=10),
     'rgb-board': dict(build=1, spare=1, pcbs=5),
+    'driver-board': dict(build=4, spare=1, pcbs=5),
+    'node-board': dict(build=2, spare=1, pcbs=5),
 }
 # fitted on only some boards: ref -> how many boards get it (default: every board)
 PARTIAL = {
@@ -23,11 +25,12 @@ PARTIAL = {
     ('switch-board', 'R1'): 1, ('switch-board', 'R2'): 1,
 }
 PENDING = [
-    ('Node board', 2, 'ESP32-S3 DevKitC-1 N16R8 ×2 (+1 spare), CD4021B ×4, 48→12 V and 12→5 V bucks, CAN (D-073)'),
-    ('Driver board', 4, 'IRL540NS ×4 per board, 5×20 fuse, XT60 IN/OUT (D-032, D-034, D-064)'),
-    ('Power board', 1, 'two inputs, two banks, 12 V stage bay, bays A–C (D-070 to D-072)'),
+    ('Power board', 0, 'deferred (D-081): the machine keeps its existing supplies'),
 ]
 OFF_BOARD = [
+    ('ESP32-S3 DevKitC-1 N16R8', 3, '2 nodes + 1 spare; sockets 25.4 mm apart (measure)'),
+    ('Jumper shunt, 2.54 mm', 6, 'HEAD and END jumpers on the nodes'),
+    ('XT30 lead, male to bare end (12 V to nodes)', 2, 'from the machine 12 V supply, 18–20 AWG'),
     ('Patch cable, blue (switch)', 6, 'Cat5e/6, straight, length to suit'),
     ('Patch cable, red (driver)', 4, 'Cat5e/6, straight'),
     ('Patch cable, purple (RGB)', 1, 'Cat5e/6, straight'),
@@ -89,7 +92,7 @@ with open(os.path.join(OUT, 'combat-bom.csv'), 'w', newline='') as f:
         w.writerow([l['mpn'], l['value'], l['footprint'], l['need'], buy(l['need'], l['ref']), '; '.join(l['where']), l['note']])
 
 md = ['# COMBAT short-run BOM (generated: `python3 tools/combat_bom.py`, do not edit by hand)', '',
-      'Through-hole, hand-soldered. Board counts: 2 nodes, 4 drivers, 6 switch, 1 RGB, 1 power. MPNs are',
+      'Through-hole, hand-soldered. Board counts: 2 nodes, 4 drivers, 6 switch, 1 RGB (power board deferred). MPNs are',
       'examples: **verify** stock and price before ordering. Regenerate after any board changes.', '',
       '## Bare boards (JLCPCB, 2 layers, 1.6 mm, black mask, white silk, no assembly)', '',
       '| Board | For COMBAT | Spare | Order | Fab files |', '|---|---|---|---|---|']
