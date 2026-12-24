@@ -3,3 +3,10 @@ sdkconfig
 sdkconfig.old
 managed_components/
 test/build/
+prox/ch32fun/
+prox/prox.elf
+prox/prox.bin
+prox/prox_ext.bin
+prox/prox.hex
+prox/prox.lst
+prox/prox.map

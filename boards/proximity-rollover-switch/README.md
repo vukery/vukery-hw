@@ -3,8 +3,9 @@
 An accessory board that senses the steel ball **through the playfield**: screwed under ½" plywood,
 no hole or notch, it reports a ball rolling over it like a closed rollover switch. One per rollover.
 
-Status: **spec only, not designed yet.** Rev A is a test batch: it proves the reach through 13 mm of
-ply before any are fitted to a game.
+Status: **rev A designed, not yet ordered.** The board passes ERC and DRC. Rev A is a test batch:
+it proves the reach through 13 mm of ply before any are fitted to a game. Firmware:
+[firmware/prox](../../firmware/prox/) (tested on a computer, not yet run on a board).
 
 | Item | Value |
 |---|---|
@@ -14,7 +15,8 @@ ply before any are fitted to a game.
 | Build | `tools/build.sh proximity-rollover-switch` (needs Freerouting) |
 | Power | 12 V on **XT30** IN and OUT, wired straight through so one feed chains every rollover |
 | Output | 2 wires to a switch board: SW (pulled low = ball) and GND |
-| Flashing | USB-C, no programmer |
+| Flashing | USB-C, no programmer: `python3 tools/prox_flash.py` |
+| Ordering | `out/` has the JLC parts list (`*-jlc-bom.csv`) and placement file (`*-jlc-cpl.csv`); check part rotations in JLC's preview |
 
 ## How it senses
 
