@@ -1,3 +1,9 @@
+# vukery-hw parts catalog (MIT). One entry per part the boards use, keyed like the board BOMs
+# (MPN, or Value when there is no MPN). Each candidate is something that drops in: same footprint,
+# pinout and ratings. dropin: yes = checked and used for pricing; check = looks right, verify before
+# use; no = kept so nobody re-tries it. Vendor part numbers: lcsc (Cxxxx), digikey (xxx-ND).
+# A kit replaces one BOM unit with several parts:  kit: [{mpn, lcsc, digikey, qty}, ...]
+# Edit by hand; tools/parts.py seed only adds new entries. Prices live in parts/prices/.
 01110501Z:
   need: 5x20 fuse clips — Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine,Littelfuse 111 clips x2;
     5x20 slow-blow, value per the rails load (<= 10 A)
@@ -610,6 +616,19 @@ CD74HCT241E:
     mfr: null
     lcsc: C1548382
     digikey: 296-2144-5-ND
+    dropin: 'yes'
+    note: as designed
+DS01-254-S-01BE:
+  need: DIP x1 (BENCH) — Same Sky 1-way DIP slide switch, or any 1-way 2.54 mm DIP slide on 7.62 mm rows; ON = bench
+    mode
+  footprint: SW_DIP_SPSTx01_Slide_9.78x4.72mm_W7.62mm_P2.54mm
+  boards:
+  - driver-board
+  candidates:
+  - mpn: DS01-254-S-01BE
+    mfr: null
+    lcsc: C5672519
+    digikey: null
     dropin: 'yes'
     note: as designed
 EEU-FR1A220:

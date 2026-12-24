@@ -52,11 +52,11 @@ Left out for now (designed, not in this order): core-power-board, rails-board. T
 | 20 | 6 | 100k | MFR-12FTF52-100K | node-board R41,R43 | Yageo 1/6 W metal film, upright |
 | 30 | 20 | 10R | MFR-12FTF52-10R | driver-board R1-R4 | Yageo 1/6 W, upright |
 | 20 | 10 | 10k | MFR-25FBF52-10K | rgb-board R5,R7-R10 | Yageo 1/4 W, mounted upright |
-| 60 | 47 | 10k | MFR-12FTF52-10K | driver-board R5-R8; node-board R34,R45,R48,R49,R116,R126,R136,R146,R156 | Yageo 1/6 W, upright; node-board: Yageo 1/6 W metal film, upright |
+| 60 | 50 | 10k | MFR-12FTF52-10K | driver-board R5-R8; node-board R34,R45,R48,R49,R53,R116,R126,R136,R146,R156 | Yageo 1/6 W, upright; node-board: Yageo 1/6 W metal film, upright |
 | 10 | 3 | 120 | MFR-12FTF52-120R | node-board R47 | Yageo 1/6 W metal film, upright |
 | 10 | 3 | 18k | MFR-12FTF52-18K | node-board R46 | Yageo 1/6 W metal film, upright |
 | 10 | 4 | 1k | MFR-25FBF52-1K | switch-board R1,R2; rgb-board R6 | only for a bare opto emitter; a wire link for opto boards (D-073); rgb-board: Yageo 1/4 W, mounted upright |
-| 60 | 47 | 1k | MFR-12FTF52-1K | driver-board R9-R12; node-board R40,R44,R51,R52,R115,R125,R135,R145,R155 | Yageo 1/6 W, upright; node-board: Yageo 1/6 W metal film, upright |
+| 60 | 50 | 1k | MFR-12FTF52-1K | driver-board R9-R12; node-board R40,R44,R51,R52,R54,R115,R125,R135,R145,R155 | Yageo 1/6 W, upright; node-board: Yageo 1/6 W metal film, upright |
 | 20 | 12 | 2.2k | MFR-12FTF52-2K2 | node-board R30,R31,R42,R50 | Yageo 1/6 W metal film, upright |
 | 10 | 5 | 22k | MFR-25FBF52-22K | driver-board R13 | Yageo 1/4 W: 0.1 W at 48 V |
 | 10 | 3 | 3.3k | MFR-12FTF52-3K3 | node-board R35 | Yageo 1/6 W metal film, upright |
@@ -66,6 +66,7 @@ Left out for now (designed, not in this order): core-power-board, rails-board. T
 | 9 | 8 | 4x10k bussed | 4605X-101-103LF | driver-board RN1; node-board RN13 | Bourns SIP-5, pin 1 common |
 | 27 | 24 | 4x10k isolated | 4608X-102-103LF | node-board RN5-RN12 | Bourns SIP-8, 4 isolated |
 | 14 | 12 | 7x4.7k bussed | 4609X-101-472LF | node-board RN1-RN4 | Bourns SIP-8, pin 1 common |
+| 6 | 5 | DIP x1 (BENCH) | DS01-254-S-01BE | driver-board SW1 | Same Sky 1-way DIP slide switch, or any 1-way 2.54 mm DIP slide on 7.62 mm rows; ON = bench mode |
 | 4 | 3 | DIP x4 (node number) | KH-BM2.54-4P | node-board SW1 | Kinghel 4-way DIP (LCSC C962226), or any 4-way 2.54 mm DIP switch |
 | 14 | 12 | CD4021BE | CD4021BE(XBLW) | node-board U1-U4 | XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V |
 | 4 | 3 | CD4538BE | TC4538BP(N,F) | node-board U5 | Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only) |

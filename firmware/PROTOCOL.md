@@ -20,13 +20,27 @@ Status: **draft, v0**. Nothing is frozen until a node has driven real coils.
    `FAULT F_HOST_LOST`. It stays off until the host reconfigures it (`ARM`).
 4. **The hardware watchdog follows the firmware.** The node toggles GPIO 0 (the CD4538 watchdog)
    only from the same 1 kHz tick that runs the coil limits, and only while the node is armed and
-   the host is heard. If that tick stops, or the host goes quiet, EN drops in hardware within
+   the host is heard (or bench mode is running, rule 7). If that tick stops, or the host goes quiet, EN drops in hardware within
    about 50 ms, which removes gate-driver power from every driver board.
 5. **A rule's coil always releases.** When a rule's switch opens, the coil it holds turns off on
    the next tick, whatever else is pending. A rule fires again only after its channel's
    `rest_ms` has passed since it last turned off.
 6. **The enable loop is reported, not trusted.** The node reads the loop on GPIO 2 and reports
    changes (`STATUS`); it never re-enables anything because the loop closed.
+7. **Bench mode needs a physical switch.** A driver board's **BENCH** switch grounds pin 6 of the
+   universal jacks of the node it is plugged into, which reads it on GPIO 38. Each node follows
+   only its own jacks. Bench mode runs a profile the host saved
+   earlier (`BENCH_SAVE`): its ports, coil limits, switch settings and rules, so flippers, slings
+   and pops work with no host connected. Every limit in rule 2 still applies.
+   - It starts only after the switch has read on for 500 ms, and stops within 20 ms of it going
+     off. Switching on during a host game ends that game (`FAULT F_BENCH_ON`); with no profile
+     saved, the node just stays off (`F_BENCH_EMPTY`).
+   - While the switch is on the host may only look (`HELLO`, `SWITCH_DUMP`) and turn things off
+     (`DISABLE`, `DISARM`); everything else is refused (`NAK E_BENCH`). `DISARM` stops bench mode
+     until the switch is turned off and on again.
+   - Switching off returns the node to its power-on state: everything off and unconfigured until
+     the host sets it up and arms it again.
+   - The enable loop and the watchdog still gate EN in hardware.
 
 ## USB link (host ↔ head)
 
@@ -65,6 +79,8 @@ Status: **draft, v0**. Nothing is frozen until a node has driven real coils.
 | 0x41 | `SERVO` | u8 port, u8 signal, u16 pulse_us | 500–2500 µs, 50 Hz. |
 | 0x50 | `SWITCH_DUMP` | — | Node answers `SWITCHES`. |
 | 0x60 | `REBOOT` | u8 mode | 0 normal, 1 into the USB bootloader (for flashing). Refused while armed. |
+| 0x61 | `BENCH_SAVE` | — | Save the current configuration as the bench profile, kept across power cycles. Refused while armed (writing flash stalls the control loop). |
+| 0x62 | `BENCH_CLEAR` | — | Forget the bench profile. Refused while armed. |
 
 **Rule kinds** (all run on the node every tick, so they never wait on USB or CAN):
 
@@ -85,9 +101,9 @@ Configuration, coil and rule commands are answered with `ACK` or `NAK`. `HEARTBE
 | 0x81 | `SWITCH` | u8 sw, u8 state (1 = closed), u32 node_ms |
 | 0x82 | `SWITCHES` | u32 bitmap (bit n = switch n closed) |
 | 0x83 | `ACK` | — (seq echoed in byte 2) |
-| 0x84 | `NAK` | u8 code: 1 bad body, 2 unknown type, 3 `E_UNCONFIGURED`, 4 not armed, 5 busy, 6 `E_WRONG_BOARD` |
-| 0x85 | `FAULT` | u8 code, u8 ch: 1 `F_HOST_LOST`, 2 `F_CLIPPED`, 3 `F_LOOP_OPEN` |
-| 0x86 | `STATUS` | u8 flags (bit 0 armed, 1 host heard, 2 loop closed), u32 node_ms |
+| 0x84 | `NAK` | u8 code: 1 bad body, 2 unknown type, 3 `E_UNCONFIGURED`, 4 not armed, 5 busy, 6 `E_WRONG_BOARD`, 7 `E_BENCH` (the BENCH switch is on) |
+| 0x85 | `FAULT` | u8 code, u8 ch: 1 `F_HOST_LOST`, 2 `F_CLIPPED`, 3 `F_LOOP_OPEN`, 4 `F_BENCH_ON`, 5 `F_BENCH_EMPTY` |
+| 0x86 | `STATUS` | u8 flags (bit 0 armed, 1 host heard, 2 loop closed, 3 BENCH switch on, 4 bench mode running, 5 bench profile saved), u32 node_ms |
 
 ## CAN chain (head ↔ other nodes)
 

@@ -67,7 +67,7 @@ GP_P = {1: ('4', '5', '6', '7'), 2: ('15', '16', '17', '18'), 3: ('8', '9', '10'
         5: ('43', '44', '45', '46')}
 J1_GPIO = ['3V3', '3V3', 'RST', '4', '5', '6', '7', '15', '16', '17', '18', '8', '3', '46', '9', '10', '11', '12', '13', '14', '5V', 'GND']
 J3_GPIO = ['GND', '43', '44', '1', '2', '42', '41', '40', '39', '38', '37', '36', '35', '0', '45', '48', '47', '21', '20', '19', 'GND', 'GND']
-GPIO_NET = {'3': 'ID', '1': 'DATA', '2': 'LOOPL', '42': 'CAN_TX', '41': 'CAN_RX', '40': 'CLK', '39': 'LOAD', '0': 'WD', '47': 'LED'}
+GPIO_NET = {'3': 'ID', '1': 'DATA', '2': 'LOOPL', '38': 'BENCH_IN', '42': 'CAN_TX', '41': 'CAN_RX', '40': 'CLK', '39': 'LOAD', '0': 'WD', '47': 'LED'}
 for n, pins in GP_P.items():
     for i, g in enumerate(pins, 1):
         GPIO_NET[g] = 'P%d_%d' % (n, i)
@@ -88,7 +88,7 @@ J1_NETS, J1_NC = header_nets(J1_GPIO)
 J3_NETS, J3_NC = header_nets(J3_GPIO)
 SW_NETS = lambda k: {**{str(i): 'SW%d_%d' % (k, i) for i in range(1, 8)}, '8': 'GND'}
 UNI_NETS = lambda n: {'1': 'J%d_1' % n, '3': 'J%d_2' % n, '4': 'J%d_3' % n, '7': 'J%d_4' % n,
-                      '2': 'GND', '5': 'GND', '6': 'GND', '8': 'EN%d' % n}
+                      '2': 'GND', '5': 'GND', '6': 'BENCH', '8': 'EN%d' % n}
 CHAIN_NETS = {'1': 'CANH', '2': 'CANL', '3': 'LOOP_OUT', '6': 'LOOP_RET', '7': 'GND', '8': 'GND'}
 SR_D = ['7', '6', '5', '4', '13', '14', '15', '1']     # 4021 pins for D0..D7
 def SR_NETS(k):
@@ -187,6 +187,9 @@ sym('Device', 'LED', 'D4', LEDG, 70, 320, {'1': 'GND', '2': 'LPWR'})
 sym('Device', 'R', 'R51', RES('1k', '1K'), 80, 320, {'1': 'LED', '2': 'LRUN'})
 sym('Device', 'LED', 'D5', LEDA, 90, 320, {'1': 'GND', '2': 'LRUN'})
 sym('Device', 'R', 'R52', RES('1k', '1K'), 100, 320, {'1': 'EN_OK', '2': 'LEN'})
+# bench mode: pin 6 of every universal jack; a driver board's BENCH switch grounds it
+sym('Device', 'R', 'R53', RES('10k', '10K'), 130, 320, {'1': '+3V3', '2': 'BENCH'})
+sym('Device', 'R', 'R54', RES('1k', '1K'), 140, 320, {'1': 'BENCH', '2': 'BENCH_IN'})
 sym('Device', 'LED', 'D6', LEDG, 110, 320, {'1': 'GND', '2': 'LEN'})
 hp = [s.symbol('Mechanical', 'MountingHole', 'H%d' % (i + 1), 'M3', ':'.join(kigen.HOLE_FP), 30 + i * 15, 350, in_bom=False) for i in range(4)]
 for i, net in enumerate(['+12V_IN', 'GND', '+3V3', '+12V']):
@@ -291,6 +294,8 @@ for n in range(1, 6):
     box('R%d' % (100 + 10 * n + 6), x0 + 9.9, yt + 2.5)
     box('Q%d' % n, x0 + 0.3, yt + 5.0)
     box('F%d' % (1 + n), x0 + 6.2, yt + 5.0)
+# BENCH pull-up and series resistor: front-right corner, beside P5 (pin 6 of every universal jack)
+box('R53', 90.8, yt); box('R54', 90.8, yt + 2.5)
 
 for fp in fps.values():
     for p in fp.Pads():
@@ -326,7 +331,7 @@ def back_text(lines, w, size):
 back_text(['vukery-hw · NODE BOARD · rev %s · MIT' % REV, '12 V IN · NO POWER ON THE CHAIN'], 34.0, 1.0)
 
 h['edge_keepout'](b, W, D)
-kigen.autoroute(pcbnew, b, HERE, NAME)
+kigen.autoroute(pcbnew, b, HERE, NAME, passes=100)   # dense: the default 40 passes leave one net
 h['pour'](b, N('GND'), W, D)
 pcbnew.SaveBoard(os.path.join(HERE, NAME + '.kicad_pcb'), b)
 print('wrote', NAME)

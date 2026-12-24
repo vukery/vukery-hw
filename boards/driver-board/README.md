@@ -13,7 +13,7 @@ voltage is on POWER IN (48 V maximum). Build: `tools/build.sh driver-board` (nee
 
 ## Circuit
 
-- **RJ45:** pins 1/3/4/7 = SIG 1–4, 2/5/6 = GND, 8 = EN. The node ground joins the power ground
+- **RJ45:** pins 1/3/4/7 = SIG 1–4, 2/5 = GND, 6 = BENCH, 8 = EN. The node ground joins the power ground
   here, because the gate drivers reference the MOSFET sources.
 - **Gate drivers U1, U2 (MIC4427, DIP-8; TC4427ACPA fits):** powered from EN, so with EN off they
   are unpowered. Inputs pulled down by RN1 (4 × 10 kΩ).
@@ -23,6 +23,10 @@ voltage is on POWER IN (48 V maximum). Build: `tools/build.sh driver-board` (nee
 - **Power:** XT60 IN (male) and OUT (female) wired straight through; 5×20 mm fuse clips (F1) feed
   the 4 channels; red HV light after the fuse (out = no power or fuse blown).
 - **Terminals (J4, front):** pairs **+ 1, + 2, + 3, + 4**.
+- **BENCH switch (SW1, top-left by the RJ45):** ON grounds RJ45 pin 6, and the node this board
+  is plugged into runs its saved bench profile with no host: flippers, slings and pops for
+  testing a playfield, still with every coil limit (firmware/PROTOCOL.md, rule 7). Other nodes
+  need their own switch on. Off for normal play.
 
 ## Check on the bench
 

@@ -2297,6 +2297,10 @@
 		(uuid "1acc9ed6-6723-4330-bfc9-c2be91fd1660")
 	)
 	(no_connect
+		(at 49.53 54.61)
+		(uuid "35dd7428-f249-4c82-a15a-3cef974458d8")
+	)
+	(no_connect
 		(at 123.19 49.53)
 		(uuid "9d352bfb-e16b-48f9-a1a9-a75b95192d2d")
 	)
@@ -2440,16 +2444,6 @@
 		)
 		(uuid "26213f9e-2683-48a8-ab85-680bc5be954d")
 	)
-	(label "EN"
-		(at 49.53 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "35dd7428-f249-4c82-a15a-3cef974458d8")
-	)
 	(label "OUT3"
 		(at 209.55 43.18 90)
 		(effects
@@ -2550,8 +2544,8 @@
 		)
 		(uuid "5a2a014c-4230-49f0-afec-01fca5e4a5d4")
 	)
-	(label "SIG4"
-		(at 49.53 52.07 0)
+	(label "EN"
+		(at 49.53 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2980,8 +2974,8 @@
 		)
 		(uuid "cf0e7f8c-3f8a-48e7-a38e-275550c199c5")
 	)
-	(label "GND"
-		(at 49.53 54.61 0)
+	(label "SIG4"
+		(at 49.53 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -18,6 +18,8 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/queue.h"
 #include "freertos/task.h"
+#include "nvs.h"
+#include "nvs_flash.h"
 #include "soc/rtc_cntl_reg.h"
 #include "vk_frame.h"
 #include "vk_node.h"
@@ -29,6 +31,7 @@
 #define PIN_LOAD GPIO_NUM_39     /* inverted by a 2N3904: GPIO high = CD4021 P/S low (shift) */
 #define PIN_CLK GPIO_NUM_40      /* inverted: GPIO high -> low = CD4021 clock rising edge */
 #define PIN_RUN GPIO_NUM_47
+#define PIN_BENCH GPIO_NUM_38    /* pin 6 of P1-P5: low = a driver board's BENCH switch is on */
 #define ADC_BOARD_ID ADC_CHANNEL_2   /* GPIO 3 on ADC1 */
 
 static const gpio_num_t PORT_PIN[VK_PORTS][4] = {
@@ -191,6 +194,33 @@ static void hw_reboot(void *ctx, int into_bootloader)
     reboot_mode = into_bootloader;
 }
 
+/* ------------------------------------------------------------------ bench profile in flash */
+static void hw_save_profile(void *ctx, const uint8_t *p, int len)
+{
+    (void)ctx;
+    nvs_handle_t h;
+    if (nvs_open("vukery", NVS_READWRITE, &h) != ESP_OK)
+        return;
+    if (len > 0)
+        nvs_set_blob(h, "bench", p, (size_t)len);
+    else
+        nvs_erase_key(h, "bench");
+    nvs_commit(h);
+    nvs_close(h);
+}
+
+static void load_profile(void)
+{
+    static uint8_t p[VK_PROFILE_MAX];
+    size_t len = sizeof p;
+    nvs_handle_t h;
+    if (nvs_open("vukery", NVS_READONLY, &h) != ESP_OK)
+        return;
+    if (nvs_get_blob(h, "bench", p, &len) == ESP_OK)
+        vk_node_set_profile(&node, p, (int)len);   /* ignored if it doesn't check out */
+    nvs_close(h);
+}
+
 static void usb_task(void *arg)
 {
     (void)arg;
@@ -226,11 +256,12 @@ static void control_task(void *arg)
             if (vk_frame_parse(item.buf, item.n, &m) == 0)
                 vk_node_handle(&node, &m);
         }
-        vk_node_tick(&node, scan(NULL), gpio_get_level(PIN_LOOP));
+        vk_node_tick(&node, scan(NULL), gpio_get_level(PIN_LOOP), gpio_get_level(PIN_BENCH) == 0);
         apply_outputs();
         gpio_set_level(PIN_WATCHDOG, node.wd_level);
 
-        /* RUN: solid when armed, 2 Hz when the host is heard, 0.5 Hz when waiting; a 15 ms dark
+        /* RUN: solid when armed, 2 Hz when the host is heard, 0.5 Hz when waiting, long-on short-off in
+         * bench mode; a 15 ms dark
          * blip on top for frames received, at most every 100 ms, so traffic is visible */
         static uint32_t seen, blip_until, next_blip;
         uint32_t t = node.ms;
@@ -241,7 +272,8 @@ static void control_task(void *arg)
                 next_blip = t + 100;
             }
         }
-        int run = node.armed ? 1 : node.host_heard ? (t / 250) & 1 : (t / 1000) & 1;
+        int run = node.bench ? (t % 1000) < 800           /* bench mode: long on, short off */
+                  : node.armed ? 1 : node.host_heard ? (t / 250) & 1 : (t / 1000) & 1;
         gpio_set_level(PIN_RUN, t < blip_until ? !run : run);
 
         if (reboot_mode >= 0 && !node.armed) {
@@ -286,6 +318,9 @@ void app_main(void)
     gpio_set_direction(PIN_DATA, GPIO_MODE_INPUT);
     gpio_reset_pin(PIN_LOOP);
     gpio_set_direction(PIN_LOOP, GPIO_MODE_INPUT);
+    gpio_reset_pin(PIN_BENCH);                /* pulled up on the board (10 k) and here */
+    gpio_set_direction(PIN_BENCH, GPIO_MODE_INPUT);
+    gpio_set_pull_mode(PIN_BENCH, GPIO_PULLUP_ONLY);
 
     uint8_t dip = 0;
     scan(&dip);
@@ -297,8 +332,13 @@ void app_main(void)
         fw[2] = (uint8_t)c;
     }
     vk_node_io_t io = {.send = hw_send, .port_kind = hw_port_kind, .driver_cfg = hw_driver_cfg,
-                       .reboot = hw_reboot};
+                       .reboot = hw_reboot, .save_profile = hw_save_profile};
     vk_node_init(&node, dip, read_board_id(), fw, &io);
+    if (nvs_flash_init() != ESP_OK) {         /* a damaged store is wiped: the profile is saved again */
+        nvs_flash_erase();
+        nvs_flash_init();
+    }
+    load_profile();
 
     usb_serial_jtag_driver_config_t uc = USB_SERIAL_JTAG_DRIVER_CONFIG_DEFAULT();
     usb_serial_jtag_driver_install(&uc);

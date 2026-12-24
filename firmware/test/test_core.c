@@ -31,7 +31,7 @@ static void msg(vk_node_t *n, uint8_t type, uint8_t seq, const uint8_t *body, ui
     vk_msg_t m = {0, type, seq, len, body};
     vk_node_handle(n, &m);
 }
-static void ticks(vk_node_t *n, int k, uint32_t raw) { while (k--) vk_node_tick(n, raw, true); }
+static void ticks(vk_node_t *n, int k, uint32_t raw) { while (k--) vk_node_tick(n, raw, true, false); }
 static void heartbeat(vk_node_t *n) { uint8_t b[2] = {0, 0}; msg(n, VK_HEARTBEAT, 0, b, 2); }
 
 /* a node with P1 as a driver port and channel 0 configured: 40 ms max pulse, hold <= 64 for <= 1 s */
@@ -48,7 +48,7 @@ static void setup(vk_node_t *n)
     heartbeat(n);
     static const uint8_t arm[2] = {3, 1};             /* node 3, board id 1 */
     msg(n, VK_ARM, 3, arm, 2);
-    vk_node_tick(n, 0, true);                          /* first scan (all open) and the loop closed */
+    vk_node_tick(n, 0, true, false);                          /* first scan (all open) and the loop closed */
     nsent = 0;
 }
 
@@ -251,9 +251,9 @@ static void test_loop(void)
     vk_node_t n;
     setup(&n);
     nsent = 0;
-    vk_node_tick(&n, 0, false);                        /* opens */
+    vk_node_tick(&n, 0, false, false);                        /* opens */
     CHECK(count_type(VK_FAULT) == 1 && count_type(VK_STATUS) == 1);
-    vk_node_tick(&n, 0, true);                         /* closes: reported, nothing re-enabled by it */
+    vk_node_tick(&n, 0, true, false);                         /* closes: reported, nothing re-enabled by it */
     CHECK(count_type(VK_STATUS) == 2);
 }
 
@@ -267,7 +267,7 @@ static void test_switches(void)
     nsent = 0;
     heartbeat(&n);
     ticks(&n, 1, 1u << 6);
-    vk_node_tick(&n, 0, true);                         /* a 1 ms glitch: ignored */
+    vk_node_tick(&n, 0, true, false);                         /* a 1 ms glitch: ignored */
     ticks(&n, 5, 0);
     CHECK(count_type(VK_MSG_SWITCH) == 0);
     ticks(&n, 3, 1u << 6);
@@ -363,6 +363,103 @@ static void test_stuck_on(void)
     CHECK(vk_coil_out(&n.coils, 0) == 0);
 }
 
+/* ---------------------------------------------------------------- rule 7: bench mode */
+static void bench_ticks(vk_node_t *n, int k, uint32_t raw, bool bench) { while (k--) vk_node_tick(n, raw, true, bench); }
+
+static void test_bench(void)
+{
+    vk_node_t n;
+    setup(&n);
+    uint8_t r[8] = {0, VK_RULE_PULSE_HOLD, 4, 0, 30, 255, 40, VK_NO_SWITCH};
+    msg(&n, VK_RULE_SET, 60, r, 8);
+
+    /* no profile saved: the switch turns everything off and nothing fires */
+    bench_ticks(&n, VK_BENCH_ON_MS, 0, true);
+    CHECK(n.bench_in && !n.bench && !n.armed && count_type(VK_FAULT) == 2);   /* BENCH_ON, BENCH_EMPTY */
+    bench_ticks(&n, 100, 1u << 4, true);
+    CHECK(vk_coil_out(&n.coils, 0) == 0);
+    uint8_t arm[2] = {3, 1};
+    heartbeat(&n);
+    msg(&n, VK_ARM, 61, arm, 2);                       /* the host can't arm while the switch is on */
+    CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_BENCH);
+    msg(&n, VK_BENCH_SAVE, 62, NULL, 0);               /* nor save a profile */
+    CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_BENCH);
+    bench_ticks(&n, VK_BENCH_OFF_MS, 0, false);
+    CHECK(!n.bench_in && !n.coils.cfg[0].configured); /* off: back to the power-on state */
+
+    /* save a profile from a host configuration, then run it with no host at all */
+    setup(&n);
+    msg(&n, VK_RULE_SET, 63, r, 8);
+    uint8_t saved[VK_PROFILE_MAX];
+    int saved_len = 0;
+    msg(&n, VK_BENCH_SAVE, 64, NULL, 0);               /* refused while armed: a flash write stalls the loop */
+    CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_BUSY && n.profile_len == 0);
+    msg(&n, VK_DISARM, 64, NULL, 0);
+    msg(&n, VK_BENCH_SAVE, 64, NULL, 0);
+    CHECK(last()->type == VK_ACK && n.profile_len > 0);
+    memcpy(saved, n.profile, n.profile_len);
+    saved_len = n.profile_len;
+
+    static const uint8_t fw[3] = {0, 1, 0};           /* power cycle: a fresh node with the saved profile */
+    vk_node_io_t io = {.send = cap_send};
+    vk_node_init(&n, 3, 1, fw, &io);
+    CHECK(vk_node_set_profile(&n, saved, saved_len) == 0);
+    bench_ticks(&n, VK_BENCH_ON_MS - 1, 0, true);
+    CHECK(!n.bench);                                   /* not until the switch has been on 500 ms */
+    bench_ticks(&n, 1, 0, true);
+    CHECK(n.bench && n.armed && n.coils.cfg[0].configured && n.rules.r[0].kind == VK_RULE_PULSE_HOLD);
+
+    int edges = 0;                                     /* no heartbeat ever: still armed, watchdog runs */
+    uint8_t lvl = n.wd_level;
+    for (int i = 0; i < 1000; i++) { bench_ticks(&n, 1, 0, true); edges += n.wd_level != lvl; lvl = n.wd_level; }
+    CHECK(n.armed && edges == 1000);
+
+    bench_ticks(&n, 3, 1u << 4, true);                 /* the flipper works, with its limits */
+    CHECK(vk_coil_out(&n.coils, 0) == 255);
+    bench_ticks(&n, 100, 1u << 4, true);
+    CHECK(vk_coil_out(&n.coils, 0) == 40);
+
+    uint8_t p[3] = {0, 40, 255};                       /* host commands that fire are refused */
+    msg(&n, VK_PULSE, 65, p, 3);
+    CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_BENCH);
+
+    bench_ticks(&n, VK_BENCH_OFF_MS - 1, 1u << 4, false);   /* switch off: everything off within 20 ms */
+    CHECK(n.bench);
+    bench_ticks(&n, 1, 1u << 4, false);
+    CHECK(!n.bench && !n.armed && vk_coil_out(&n.coils, 0) == 0 && !n.coils.cfg[0].configured);
+    edges = 0;
+    for (int i = 0; i < 100; i++) { bench_ticks(&n, 1, 0, false); edges += n.wd_level != lvl; lvl = n.wd_level; }
+    CHECK(edges == 0);
+
+    /* the host's DISARM stops bench mode until the switch is cycled */
+    bench_ticks(&n, VK_BENCH_ON_MS, 0, true);
+    CHECK(n.bench && n.armed);
+    msg(&n, VK_DISARM, 66, NULL, 0);
+    CHECK(!n.armed && !n.bench);
+    bench_ticks(&n, 1000, 1u << 4, true);
+    CHECK(!n.armed && vk_coil_out(&n.coils, 0) == 0);
+
+    /* a host-armed game: the switch wins, everything is reconfigured from the profile */
+    setup(&n);
+    vk_node_set_profile(&n, saved, saved_len);
+    uint8_t e[6] = {0, 10, 255, 32, 0, 0};
+    msg(&n, VK_ENABLE, 67, e, 6);
+    heartbeat(&n);
+    bench_ticks(&n, 20, 0, true);
+    CHECK(vk_coil_out(&n.coils, 0) == 32);             /* a 20 ms blip of the switch does nothing */
+    heartbeat(&n);
+    bench_ticks(&n, 5, 0, false);
+    heartbeat(&n);
+    nsent = 0;
+    bench_ticks(&n, VK_BENCH_ON_MS, 0, true);
+    CHECK(n.bench && count_type(VK_FAULT) == 1 && vk_coil_out(&n.coils, 0) == 0);   /* the host's hold dropped */
+
+    /* a corrupt profile is never loaded */
+    saved[10] ^= 1;
+    CHECK(vk_node_set_profile(&n, saved, saved_len) == -1);
+    CHECK(vk_node_set_profile(&n, saved, 10) == -1);
+}
+
 /* ---------------------------------------------------------------- misc */
 static void test_misc(void)
 {
@@ -394,6 +491,7 @@ int main(void)
     test_hw_refuses();
     test_arm_identity();
     test_stuck_on();
+    test_bench();
     test_misc();
     printf("%d checks, %d failed\n", checks, fails);
     return fails != 0;

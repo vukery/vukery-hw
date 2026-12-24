@@ -36,8 +36,9 @@ HDR = (('Connector_PinHeader_2.54mm', 'PinHeader_1x03_P2.54mm_Vertical'), 'Servo
 PADS = (('Connector_Wire', 'SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm'), 'JST-SM 3-pin pigtail',
         'JST-SM 3P pigtail', 'the mating half of the strip plug; solder to pads')
 
-# universal jack pinout (ESP32_HATS.md): 1/3/4/7 = SIG1-4, 2/5/6 = GND, 8 = EN
-RJ_NETS = {'1': 'SIG1', '2': 'GND', '3': 'SIG2', '4': 'SIG3', '5': 'GND', '6': 'GND', '7': 'SIG4', '8': 'EN'}
+# universal jack pinout: 1/3/4/7 = SIG1-4, 2/5 = GND, 6 = BENCH (left open here), 8 = EN
+RJ_NETS = {'1': 'SIG1', '2': 'GND', '3': 'SIG2', '4': 'SIG3', '5': 'GND', '7': 'SIG4', '8': 'EN'}
+RJ_NC6 = kigen.nc_net('Connector', '8P8C', 'J1', '6')
 # '241 half b (OEb active high) does the work; half a is disabled (OEa high) with inputs grounded
 BUF_NETS = {'19': 'EN', '20': '+5VF', '10': 'GND', '1': '+5VF', '2': 'GND', '4': 'GND', '6': 'GND', '8': 'GND',
             '17': 'SIG1', '15': 'SIG2', '13': 'SIG3', '11': 'SIG4',
@@ -51,7 +52,7 @@ F = lambda part: {'MPN': part[2], 'Note': part[3]}
 # ------------------------------------------------------------------ schematic
 s = kigen.Schematic(NAME, 'vukery-hw RGB board', REV, '4 LED chains or servos, outputs wait for EN (D-060, D-065)')
 sy = {}
-sy['J1'] = s.symbol('Connector', '8P8C', 'J1', RJ[1], ':'.join(RJ[0]), 40, 60, fields=F(RJ), label_pins=RJ_NETS)
+sy['J1'] = s.symbol('Connector', '8P8C', 'J1', RJ[1], ':'.join(RJ[0]), 40, 60, fields=F(RJ), label_pins=RJ_NETS, nc_pins=['6'])
 sy['J2'] = s.symbol('Connector_Generic', 'Conn_01x02', 'J2', XIN[1], ':'.join(XIN[0]), 40, 110, fields=F(XIN), label_pins={'1': 'GND', '2': '+5V'})
 sy['J3'] = s.symbol('Connector_Generic', 'Conn_01x02', 'J3', XOUT[1], ':'.join(XOUT[0]), 40, 130, fields=F(XOUT), label_pins={'1': 'GND', '2': '+5V'})
 sy['F1'] = s.symbol('Device', 'Polyfuse', 'F1', PTC[1], ':'.join(PTC[0]), 80, 110, fields=F(PTC), label_pins={'1': '+5VF', '2': '+5V'})
@@ -84,7 +85,7 @@ kigen.lib_tables(HERE, ['Connector', 'Connector_Generic', 'Mechanical', 'Device'
 h = kigen.board_helpers(pcbnew)
 b = h['new_board'](W, D, SCH)
 names = ['GND', '+5V', '+5VF', 'EN', 'LED_A'] + ['SIG%d' % k for k in range(1, 5)] + ['Y%d' % k for k in range(1, 5)] + ['OUT%d' % k for k in range(1, 5)]
-nets = h['nets'](b, ['/' + n for n in names] + list(NC_NETS.values()))
+nets = h['nets'](b, ['/' + n for n in names] + list(NC_NETS.values()) + [RJ_NC6])
 N = lambda n: nets['/' + n]
 h['holes'](b, W, D, hp, SCH)
 fps = {}
@@ -106,8 +107,10 @@ T = lambda net, pts, layer, w=kigen.RULES['track']: h['track'](b, N(net), [A(*p)
 # back edge: RJ45 (left), XT30 IN and OUT (right). OUT is turned 180 so the + pads sit side by side.
 put('J1', RJ, 22.0, 14.2, 180, RJ_NETS)
 for pad in fps['J1'].Pads():
-    if pad.GetNumber() in ('2', '5', '6'):
+    if pad.GetNumber() in ('2', '5'):
         pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+    if pad.GetNumber() == '6':
+        pad.SetNet(nets[RJ_NC6])     # BENCH: never grounded here, or this board would turn bench mode on
 put('J2', XIN, 46.0, 4.0, 0, {'1': 'GND', '2': '+5V'})
 put('J3', XOUT, 63.0, 4.0, 180, {'1': 'GND', '2': '+5V'})
 for ref in ('J2', 'J3'):

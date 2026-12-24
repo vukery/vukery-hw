@@ -11,7 +11,8 @@ pigtail) **or** a hobby servo (3-pin header), never both. Build: `tools/build.sh
 
 ## Circuit
 
-- **RJ45 (universal jack):** pins 1/3/4/7 = SIG 1–4, 2/5/6 = GND, 8 = EN.
+- **RJ45 (universal jack):** pins 1/3/4/7 = SIG 1–4, 2/5 = GND, 8 = EN. Pin 6 (BENCH) is left
+  open: grounding it would start bench mode.
 - **Buffer U1, SN74HCT241N:** the half with the active-high enable drives the channels, enabled
   by EN, so outputs stay off until the node's watchdog turns EN on. HCT, so 3.3 V reads high at
   5 V. The other half is disabled with its inputs grounded.

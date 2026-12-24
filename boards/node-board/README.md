@@ -19,7 +19,7 @@ for rev B.
 | Jacks | Pins |
 |---|---|
 | **S1–S4** (back edge), switches | 1–7 = switches 1–7, 8 = GND |
-| **P1–P5** (front edge), universal | 1/3/4/7 = SIG 1–4, 2/5/6 = GND, 8 = EN |
+| **P1–P5** (front edge), universal | 1/3/4/7 = SIG 1–4, 2/5 = GND, 6 = BENCH, 8 = EN |
 | **CHAIN IN** (back left), **CHAIN OUT** (left edge) | 1/2 = CAN-H/L, 3 = loop out, 6 = loop return, 7/8 = GND, 4/5 = open |
 
 P5 uses GPIO 43–46: outputs only (RGB or driver boards, never inputs).
@@ -35,6 +35,10 @@ P5 uses GPIO 43–46: outputs only (RGB or driver boards, never inputs).
   2N3904s, **so they are inverted** (firmware drives them active-high). DATA comes back through
   10 k / 3.3 k with a BAT85 clamp to 3.3 V.
 - **Universal pins:** 330 Ω in series with every signal.
+- **BENCH (pin 6 of P1–P5, all five joined):** 10 kΩ pull-up to 3.3 V and 1 kΩ into GPIO 38. A
+  driver board's BENCH switch grounds it to start bench mode (firmware/PROTOCOL.md, rule 7). A
+  switch board plugged into a universal jack by mistake would turn it on whenever its switch 6
+  closes: one more case for the wrong-jack list below.
 - **EN (pin 8 of P1–P5):** a BC327 high-side switch and a 100 mA PTC per jack, ~4.8 V. All five
   turn on together only while the watchdog is satisfied.
 - **Watchdog:** a CD4538 one-shot (~47 ms) retriggered by edges on GPIO 0. Stopped, stuck high or
@@ -54,7 +58,8 @@ P5 uses GPIO 43–46: outputs only (RGB or driver boards, never inputs).
 | 3 | board ID (ADC, 10 k / 10 k) | 47 | RUN light |
 | 4–7 | P1 | 15–18 | P2 |
 | 8–11 | P3 | 12–14, 21 | P4 |
-| 43–46 | P5 (outputs only) | 38, 48 | spare |
+| 43–46 | P5 (outputs only) | 38 | BENCH (pin 6 of P1–P5) |
+| | | 48 | spare |
 
 ## Check before ordering
 
