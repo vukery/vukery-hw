@@ -1,97 +1,57 @@
 MPN,Value,Footprint,Need,Buy,Used on,Note
-LLS1K103MELC,10000uF 80V,CP_Radial_D35.0mm_P10.00mm_SnapIn,2,3,"core-power-board C1,C2",Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits
-UHE2A102MHD,1000uF 100V,CP_Radial_D18.0mm_P7.50mm,1,2,core-power-board C3,"any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
 K104K15X7RF5TL2,100nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,33,40,"rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14","any 100 nF 50 V ceramic, 2.5 mm pitch"
 EEU-FR1E101,100uF 25V,CP_Radial_D6.3mm_P2.50mm,3,10,node-board C1,"any 100 uF 25 V electrolytic, 6.3 mm"
-EEU-FR1E100,10uF 25V,CP_Radial_D5.0mm_P2.00mm,6,20,driver-board C1; core-power-board C5,"any 10 uF 25 V electrolytic, 2 mm pitch"
-EEU-FS1J221,220uF 63V low ESR,CP_Radial_D12.5mm_P5.00mm,1,2,rails-board C41,"Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A"
+EEU-FR1E100,10uF 25V,CP_Radial_D5.0mm_P2.00mm,5,10,driver-board C1,"any 10 uF 25 V electrolytic, 2 mm pitch"
 EEU-FR1A220,22uF 10V,CP_Radial_D5.0mm_P2.00mm,3,10,node-board C2,"any 22 uF 10 V electrolytic, 5 mm"
 K474K15X7RF53H5,470nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,3,10,node-board C3,"watchdog timing, X7R 2.5 mm pitch"
-UHE1E471MPD,470uF 25V,CP_Radial_D10.0mm_P5.00mm,1,2,core-power-board C4,"any 470 uF 25 V, 10 mm, 5 mm pitch"
-EEU-FR1E471,470uF 25V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C11,C21,C31","Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A"
-EEU-FR1V471,470uF 35V low ESR,CP_Radial_D12.5mm_P5.00mm,1,2,rails-board C42,"Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm"
 EEU-FR1A681,680uF 10V,CP_Radial_D8.0mm_P3.50mm,2,3,rgb-board C1,"Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch"
-UHE1C681MPD,680uF 16V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C12,C22,C32","Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
-1.5KE68A,1.5KE68A,D_DO-201AD_P12.70mm_Horizontal,2,3,"core-power-board D1,D2","58 V stand-off TVS, 1500 W, unidirectional"
-1N4744A,1N4744A,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,1,2,core-power-board D5,"15 V zener, gate-source clamp, upright"
 1N5819,1N5819,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,3,4,node-board D1,"reverse-polarity block, upright"
 BAT85,BAT85,D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp,3,4,node-board D3,"DATA clamp to 3.3 V, upright"
 WP710A10YD,LED amber 3 mm,LED_D3.0mm,23,26,driver-board D5-D8; node-board D5,Kingbright or any 3 mm amber
-WP710A10GD,LED green 3 mm,LED_D3.0mm,14,16,"rgb-board D1; node-board D4,D6; core-power-board D9; rails-board D12,D22,D32,D42,D52",Kingbright or any 3 mm green
-WP710A10ID,LED red 3 mm,LED_D3.0mm,11,13,"driver-board D9; core-power-board D6-D8,D10,D11; rails-board D2",Kingbright or any 3 mm red
-P6KE16A,P6KE16A,D_DO-15_P5.08mm_Vertical_AnodeUp,2,3,core-power-board D3; rails-board D3,"13.6 V stand-off TVS, 600 W, upright"
+WP710A10GD,LED green 3 mm,LED_D3.0mm,8,9,"rgb-board D1; node-board D4,D6",Kingbright or any 3 mm green
+WP710A10ID,LED red 3 mm (HV),LED_D3.0mm,5,6,driver-board D9,Kingbright or any 3 mm red
 P6KE18CA,P6KE18CA,D_DO-15_P3.81mm_Vertical_AnodeUp,3,4,node-board D2,18 V TVS: a 48 V lead clamps and trips the PTC
-P6KE56A,P6KE56A,D_DO-15_P5.08mm_Vertical_AnodeUp,1,2,rails-board D1,"47.8 V stand-off TVS, 600 W, upright"
-SB5100,SB5100,D_DO-201AD_P12.70mm_Horizontal,2,3,core-power-board D4; rails-board D41,"5 A 100 V Schottky: catches the coil bus when Q1 opens; rails-board: 5 A 100 V Schottky catch diode, upright"
-SB540,SB540,D_DO-201AD_P5.08mm_Vertical_AnodeUp,3,4,"rails-board D11,D21,D31","5 A 40 V Schottky catch diode, upright"
 UF4007,UF4007,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,20,22,driver-board D1-D4,"flyback, 1 A 1000 V ultrafast, mounted upright"
-01110501Z,5x20 fuse clip (2 per fuse),Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal,24,27,driver-board F1; core-power-board F1-F5; rails-board F1; rails-board F2,"Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017); core-power-board: Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine,Littelfuse 111 clips x2; 5x20 slow-blow, value per the rails load (<= 10 A); rails-board: Littelfuse 111 clips x2; 5x20 slow-blow 3.15 A for the 24 V bay; rails-board: Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A)"
+01110501Z,5x20 fuse clip (2 per fuse),Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal,10,11,driver-board F1,"Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017)"
 MF-R010,PTC 100 mA,C_Disc_D7.5mm_W2.5mm_P5.00mm,15,17,node-board F2-F6,"Bourns radial PTC, 0.1 A hold"
 MF-RG500-0,PTC 5 A hold,Fuse_Bourns_MF-RG500,2,3,rgb-board F1,"Bourns, 16 V; verify hold vs strips (D-065)"
 MF-R075,PTC 750 mA,C_Disc_D7.5mm_W2.5mm_P5.00mm,3,4,node-board F1,"Bourns radial PTC, 0.75 A hold"
-576802B03900G,TO-220 clip heatsink,Heatsink_AAVID_576802B03900G,3,4,rails-board HS1-HS3,"Boyd/Aavid 5768 plug-in, 27 C/W; solder tab to GND (the regulator tab is GND)"
-531002B02500G,TO-220 heatsink 13.4 C/W,Heatsink_AAVID_Extruded_531002B02500G_34.9x12.7mm_H25.4mm,1,2,rails-board HS4,"Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3 screw; no insulator needed (the tab is GND)"
 "MKDS 1,5/11-5,08",11-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal",7,8,switch-board J2,"Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11)"
 PPTC221LFBN-RC,1x22 female header,PinSocket_1x22_P2.54mm_Vertical,6,7,"node-board J1,J3","Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall"
-1715721,2-way 5.08 mm terminal,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",5,6,"core-power-board J11-J13; rails-board J2,J5","Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm; rails-board: Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm, rated >= 8 A"
-"MKDS 3/ 2-5,08","2-way 5.08 mm terminal, 24 A",TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,2,3,"core-power-board J1,J2","Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent"
-"MKDS 3/ 3-5,08","3-way 5.08 mm terminal, 24 A",TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal,1,2,core-power-board J3,Phoenix MKDS 3; the machine ground point
-"MKDS 1,5/ 4-5,08",4-way 5.08 mm terminal,"TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",1,2,core-power-board J4,"Phoenix or any 5.08 mm, rated >= 13 A"
 "MKDS 1,5/ 6-5,08","6-way 5.08 mm screw terminal (opto 12 V in/out, emitters)","TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,2,switch-board J3,"Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos"
 1715789,8-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",5,6,driver-board J4,"Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A"
 JST-SM 3P pigtail,JST-SM 3-pin pigtail,SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm,8,9,rgb-board J8-J11,the mating half of the strip plug; solder to pads
 54602-908LF,RJ45 8P8C,RJ45_Amphenol_54602-x08_Horizontal,47,52,"switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25","Amphenol or equivalent, unshielded"
-XT30UPB-F,XT30 female (5 V OUT),AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,6,7,rgb-board J3; core-power-board J8-J10; rails-board J3,"Amass, vertical PCB; core-power-board: Amass vertical PCB; rails-board: Amass vertical PCB; matches the RGB board XT30 IN"
+XT30UPB-F,XT30 female (5 V OUT),AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,2,3,rgb-board J3,"Amass, vertical PCB"
 XT30UPB-M,XT30 male (5 V IN),AMASS_XT30UPB-M_1x02_P5.0mm_Vertical,5,6,rgb-board J2; node-board J2,"Amass, vertical PCB; node-board: Amass vertical PCB"
-XT60PW-F,XT60 female (OUT),AMASS_XT60-F_1x02_P7.20mm_Vertical,11,13,"driver-board J3; core-power-board J5-J7; rails-board J4,J6,J7",Amass vertical PCB; verify the part matches the footprint
-XT60PW-M,XT60 male (12 V IN),AMASS_XT60-M_1x02_P7.20mm_Vertical,6,7,driver-board J2; rails-board J1,Amass vertical PCB; verify the part matches the footprint; rails-board: Amass vertical PCB; a male-female XT60 lead from the core board RAILS output
-PH1-02-UA,jumper,PinHeader_1x02_P2.54mm_Vertical,10,11,node-board JP1-JP3; core-power-board JP1,2-pin header + shunt
-2200LL-221-H-RC,220uH 4.4A,L_Toroid_Horizontal_D28.0mm_P25.10mm_Bourns_2200,1,2,rails-board L4,"Bourns 2200 series toroid, 220 uH, 4.4 A, 63 mOhm; verify lead pitch; nylon M3 screw + washer through the centre"
-2000-330-H-RC,33uH 3.5A,L_Toroid_Horizontal_D17.3mm_P15.24mm_Bourns_2000,3,4,rails-board L1-L3,"Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm"
-TME 1212S,TME 1212S,Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT,1,2,core-power-board PS1,"Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout"
+XT60PW-F,XT60 female (POWER OUT),AMASS_XT60-F_1x02_P7.20mm_Vertical,5,6,driver-board J3,Amass vertical PCB; verify the part matches the footprint
+XT60PW-M,XT60 male (POWER IN),AMASS_XT60-M_1x02_P7.20mm_Vertical,5,6,driver-board J2,Amass vertical PCB; verify the part matches the footprint
+PH1-02-UA,jumper,PinHeader_1x02_P2.54mm_Vertical,9,10,node-board JP1-JP3,2-pin header + shunt
 2N3904,2N3904,TO-92_Inline,9,10,node-board Q6-Q8,"NPN, TO-92 E-B-C"
 BC327-40,BC327,TO-92_Inline,15,17,node-board Q1-Q5,"PNP 800 mA, TO-92 C-B-E"
-IRFB4110PBF,IRFB4110,TO-220-3_Vertical,1,2,core-power-board Q1,"Infineon 100 V 3.7 mOhm N-MOSFET, high side"
 IRL540NPBF,IRL540N,TO-220-3_Vertical,20,22,driver-board Q1-Q4,"Infineon 100 V logic-level, TO-220 (D-032)"
-MFR-25FBF52-1K5,1.5k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,2,10,"rails-board R13,R33","Yageo 1 % 1/4 W metal film, upright"
 MFR-12FTF52-100K,100k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,6,20,"node-board R41,R43","Yageo 1/6 W metal film, upright"
 MFR-12FTF52-10R,10R,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,20,30,driver-board R1-R4,"Yageo 1/6 W, upright"
-MFR-25FBF52-10K,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,12,20,"rgb-board R5,R7-R10; core-power-board R7; rails-board R43","Yageo 1/4 W, mounted upright; core-power-board: Yageo 1/4 W, upright; rails-board: Yageo 1 % 1/4 W metal film, upright"
+MFR-25FBF52-10K,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,10,20,"rgb-board R5,R7-R10","Yageo 1/4 W, mounted upright"
 MFR-12FTF52-10K,10k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,47,60,"driver-board R5-R8; node-board R34,R45,R48,R49,R116,R126,R136,R146,R156","Yageo 1/6 W, upright; node-board: Yageo 1/6 W metal film, upright"
-MO-2W-10K,10k 2W,R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical,2,10,"core-power-board R3,R8","2 W metal oxide, upright"
 MFR-12FTF52-120R,120,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,3,10,node-board R47,"Yageo 1/6 W metal film, upright"
-MFR-25FBF52-18K7,18.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,1,10,rails-board R41,"Yageo 1 % 1/4 W metal film, upright"
 MFR-12FTF52-18K,18k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,3,10,node-board R46,"Yageo 1/6 W metal film, upright"
-MFR-25FBF52-1K,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,9,20,"switch-board R1,R2; rgb-board R6; core-power-board R5; rails-board R12,R22,R32,R42","only for a bare opto emitter; a wire link for opto boards (D-073); rgb-board: Yageo 1/4 W, mounted upright; core-power-board: Yageo 1/4 W, upright; rails-board: Yageo 1 % 1/4 W metal film, upright"
+MFR-25FBF52-1K,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,4,10,"switch-board R1,R2; rgb-board R6","only for a bare opto emitter; a wire link for opto boards (D-073); rgb-board: Yageo 1/4 W, mounted upright"
 MFR-12FTF52-1K,1k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,47,60,"driver-board R9-R12; node-board R40,R44,R51,R52,R115,R125,R135,R145,R155","Yageo 1/6 W, upright; node-board: Yageo 1/6 W metal film, upright"
 MFR-12FTF52-2K2,2.2k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,12,20,"node-board R30,R31,R42,R50","Yageo 1/6 W metal film, upright"
-MFR-25FBF52-2K2,2.2k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,2,10,core-power-board R9; rails-board R23,"Yageo 1/4 W, upright; rails-board: Yageo 1 % 1/4 W metal film, upright"
-MFR-25FBF52-22K,22k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,10,20,"driver-board R13; core-power-board R2,R4,R10,R11; rails-board R1","Yageo 1/4 W: 0.1 W at 48 V; core-power-board: Yageo 1/4 W, upright: 0.1 W at 48 V; rails-board: Yageo 1 % 1/4 W metal film, upright"
-MFR-25FBF52-3K09,3.09k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,2,10,"rails-board R11,R31","Yageo 1 % 1/4 W metal film, upright"
+MFR-25FBF52-22K,22k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,5,10,driver-board R13,Yageo 1/4 W: 0.1 W at 48 V
 MFR-12FTF52-3K3,3.3k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,3,10,node-board R35,"Yageo 1/6 W metal film, upright"
 MFR-12FTF52-330R,330,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,60,70,"node-board R111-R114,R121-R124,R131-R134,R141-R144,R151-R154","Yageo 1/6 W metal film, upright"
 MFR-25FBF52-330R,330R,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,8,20,rgb-board R1-R4,"Yageo 1/4 W, mounted upright"
-MFR-25FBF52-4K12,4.12k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,1,10,rails-board R21,"Yageo 1 % 1/4 W metal film, upright"
 MFR-12FTF52-4K7,4.7k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,6,20,"node-board R32,R33","Yageo 1/6 W metal film, upright"
-MFR-25FBF52-4K7,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,1,10,rails-board R53,"Yageo 1 % 1/4 W metal film, upright"
-MO-2W-4K7,4.7k 2W,R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical,1,10,core-power-board R1,"bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min"
 4605X-101-103LF,4x10k bussed,R_Array_SIP5,8,9,driver-board RN1; node-board RN13,"Bourns SIP-5, pin 1 common"
 4608X-102-103LF,4x10k isolated,R_Array_SIP8,24,27,node-board RN5-RN12,"Bourns SIP-8, 4 isolated"
 4609X-101-472LF,7x4.7k bussed,R_Array_SIP8,12,14,node-board RN1-RN4,"Bourns SIP-8, pin 1 common"
-MF-R110,PTC 1.1 A,C_Disc_D9.0mm_W2.5mm_P5.00mm,4,5,core-power-board RT1-RT4,"Bourns radial PTC, 1.1 A hold, 30 V"
-MF-R400,PTC 4 A hold,C_Disc_D11.0mm_W5.0mm_P5.00mm,4,5,rails-board RT1-RT4,"Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint"
 78B04ST,DIP x4 (node number),SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm,3,4,node-board SW1,CTS or any 4-way 2.54 mm DIP switch
-SL12 15004,NTC 15R 4A,RV_Disc_D12mm_W5mm_P7.5mm,1,2,core-power-board TH2,Ametherm SL12 inrush limiter (logic); verify lead pitch
-SL15 2R512,NTC 2.5R 12A,RV_Disc_D15.5mm_W5mm_P7.5mm,1,2,core-power-board TH1,Ametherm SL15 inrush limiter (coil bank); verify lead pitch
-5010,test point,TestPoint_Keystone_5010-5014_Multipurpose,6,7,"rails-board TP1,TP3-TP7",Keystone 5010 red (5011 black for GND)
-5011,test point GND,TestPoint_Keystone_5010-5014_Multipurpose,1,2,rails-board TP2,Keystone 5011 black
 CD4021BE,CD4021BE,DIP-16_W7.62mm,12,14,node-board U1-U4,"TI 8-stage shift register, runs at 12 V"
 CD14538BE,CD4538BE,DIP-16_W7.62mm,3,4,node-board U5,TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)
-LM2576HVT-ADJ/NOPB,LM2576HVT-ADJ,TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical,1,2,rails-board U4,"TI LM2576HV, 60 V in, 3 A buck, 52 kHz; keep the 48 V supply <= 52 V"
-LM2596T-ADJ/NOPB,LM2596T-ADJ,TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical,3,4,rails-board U1-U3,"TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form"
 MCP2562-E/P,MCP2562-E/P,DIP-8_W7.62mm,3,4,node-board U6,"Microchip CAN transceiver, 3.3 V logic side"
 MIC4427YN,MIC4427YN,DIP-8_W7.62mm,10,11,"driver-board U1,U2",Microchip dual non-inverting gate driver; TC4427ACPA fits too
-LTV-817-C,PC817C,DIP-4_W7.62mm,2,3,"core-power-board U1,U2","Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too"
 R-78E5.0-1.0,R-78E5.0-1.0,Converter_DCDC_RECOM_R-78E-0.5_THT,3,4,node-board U7,"RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)"
 CD74HCT241E,SN74HCT241N,DIP-20_W7.62mm,2,3,rgb-board U1,TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional
 PREC040SAAN-RC,Servo header 1x3,PinHeader_1x03_P2.54mm_Vertical,8,1,rgb-board J4-J7,cut from a 40-pin 2.54 mm strip (Buy = 40-pin strips)

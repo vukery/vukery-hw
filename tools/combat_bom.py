@@ -18,6 +18,10 @@ BOARDS = {
     'rgb-board': dict(build=1, spare=1, pcbs=5),
     'driver-board': dict(build=4, spare=1, pcbs=5),
     'node-board': dict(build=2, spare=1, pcbs=5),
+}
+# designed but left out of this order for now (user, 2026-12-24): the power filter boards. Their
+# parts, fuses and leads are not counted; move a board back into BOARDS to include it again.
+DEFERRED = {
     'core-power-board': dict(build=1, spare=0, pcbs=5),
     'rails-board': dict(build=1, spare=0, pcbs=5),
 }
@@ -43,11 +47,11 @@ FUSES = [
 OFF_BOARD = [
     ('ESP32-S3 DevKitC-1 N16R8', 3, '2 nodes + 1 spare; sockets 25.4 mm apart (measure)'),
     ('Jumper shunt, 2.54 mm', 6, 'HEAD and END jumpers on the nodes'),
-    ('XT30 lead, male–female (12 V to nodes)', 2, 'core power board NODE 1–2 to each node, 18–20 AWG'),
+    ('XT30 lead, male–female (12 V to nodes)', 2, '12 V to each node, 18–20 AWG'),
     ('48 → 12 V DC-DC module', 1, 'only if the machine has no 12 V supply: >= 60 W, 48 V in (e.g. Mean Well DDR-60G-12)'),
-    ('XT60 lead, male–female (12 V to the rails board)', 1, 'core power board RAILS to rails board 12 V IN, 14 AWG'),
-    ('Nylon M3 screw, nut and washers', 1, 'clamps the rails board 24 V toroid through its centre hole'),
-    ('Snap-in can clamp or tie', 2, 'the 35 × 52 mm coil-bank cans: a cable tie through the board or a clamp'),
+    ('XT60 lead, male–female (12 V to the rails board)', 1, 'core power board RAILS to rails board 12 V IN, 14 AWG', 'rails-board'),
+    ('Nylon M3 screw, nut and washers', 1, 'clamps the rails board 24 V toroid through its centre hole', 'rails-board'),
+    ('Snap-in can clamp or tie', 2, 'the 35 × 52 mm coil-bank cans: a cable tie through the board or a clamp', 'core-power-board'),
     ('Patch cable, blue (switch)', 6, 'Cat5e/6, straight, length to suit'),
     ('Patch cable, red (driver)', 4, 'Cat5e/6, straight'),
     ('Patch cable, purple (RGB)', 1, 'Cat5e/6, straight'),
@@ -125,12 +129,15 @@ with open(os.path.join(OUT, 'combat-bom.csv'), 'w', newline='') as f:
         w.writerow([l['mpn'], l['value'], l['footprint'], l['need'], buy(l['need'], l['ref'], l['footprint']), '; '.join(l['where']), l['note']])
 
 md = ['# COMBAT short-run BOM (generated: `python3 tools/combat_bom.py`, do not edit by hand)', '',
-      'Through-hole, hand-soldered. Board counts: 2 nodes, 4 drivers, 6 switch, 1 RGB, 1 core power, 1 rails. MPNs are',
+      'Through-hole, hand-soldered. Board counts: 2 nodes, 4 drivers, 6 switch, 1 RGB. MPNs are',
       'examples: **verify** stock and price before ordering. Regenerate after any board changes.', '',
       '## Bare boards (JLCPCB, 2 layers, 1.6 mm, black mask, white silk, no assembly)', '',
       '| Board | For COMBAT | Spare | Order | Fab files |', '|---|---|---|---|---|']
 for board, n in BOARDS.items():
     md.append('| %s | %d | %d | %d | `production/%s/` once released |' % (board, n['build'], n['spare'], n['pcbs'], board))
+if DEFERRED:
+    md += ['', 'Left out for now (designed, not in this order): ' + ', '.join(DEFERRED) +
+           '. Their parts, fuses and leads are not counted.']
 md += ['', '## Parts for the boards above', '', '| Buy | Need | Part | MPN (example) | Used on | Note |', '|---|---|---|---|---|---|']
 for l in rows:
     md.append('| %d | %d | %s | %s | %s | %s |' % (buy(l['need'], l['ref'], l['footprint']), l['need'], l['value'], l['mpn'], '; '.join(l['where']), l['note']))
@@ -142,10 +149,12 @@ md += ['', '## Fuses (5×20 mm glass, slow-blow, D-017)', '',
        'stated DC rating. Buy includes a spare of each.', '',
        '| Buy | Need | Where | Value |', '|---|---|---|---|']
 for where, board, per, value in FUSES:
+    if board not in BOARDS:
+        continue
     nb = BOARDS[board]['build'] + BOARDS[board]['spare']
     md.append('| %d | %d | %s | %s |' % (per * nb + max(1, per), per * nb, where, value))
 md += ['', '## Off-board', '', '| Item | Qty | Note |', '|---|---|---|']
-md += ['| %s | %d | %s |' % o for o in OFF_BOARD]
+md += ['| %s | %d | %s |' % o[:3] for o in OFF_BOARD if len(o) < 4 or o[3] in BOARDS]
 md += ['', 'Partly fitted: the switch board\'s opto terminal J3 and R1/R2 are counted on 1 board only (verify',
        'whether COMBAT has optos). The RGB board\'s strip pigtails must mate with COMBAT\'s existing chain plugs',
        '(**verify** they are JST-SM 3-pin).', '']
