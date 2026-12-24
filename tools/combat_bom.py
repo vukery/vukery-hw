@@ -70,11 +70,23 @@ def expand(refs):
     return out
 
 
-def buy(need, ref):
+def cheap(ref, footprint):
+    """Pennies each: plain resistors, ceramic caps and small electrolytics. Not PTCs (RT), NTCs or
+    the big electrolytics, which cost dollars each."""
+    if ref.startswith(('RT', 'RV', 'RN', 'CN')):
+        return False
+    if ref[0] == 'R':
+        return footprint.startswith(('R_Axial', 'R_Array'))
+    if ref[0] == 'C':
+        return footprint.startswith('C_Disc') or footprint.startswith(('CP_Radial_D5.0', 'CP_Radial_D6.3'))
+    return False
+
+
+def buy(need, ref, footprint=''):
     """Quantity to order: cheap passives in tens with spares, everything else +10% (at least +1)."""
     if ref == 'strip':
         return int(math.ceil(need * 3 / 40.0))          # 3-pin headers cut from 40-pin strips
-    if ref[0] in 'RC' and not ref.startswith('CN'):
+    if cheap(ref, footprint):
         return max(10, int(math.ceil((need + 5) / 10.0)) * 10)
     return need + max(1, int(math.ceil(need * 0.1)))
 
@@ -110,7 +122,7 @@ with open(os.path.join(OUT, 'combat-bom.csv'), 'w', newline='') as f:
     w = csv.writer(f)
     w.writerow(['MPN', 'Value', 'Footprint', 'Need', 'Buy', 'Used on', 'Note'])
     for l in rows:
-        w.writerow([l['mpn'], l['value'], l['footprint'], l['need'], buy(l['need'], l['ref']), '; '.join(l['where']), l['note']])
+        w.writerow([l['mpn'], l['value'], l['footprint'], l['need'], buy(l['need'], l['ref'], l['footprint']), '; '.join(l['where']), l['note']])
 
 md = ['# COMBAT short-run BOM (generated: `python3 tools/combat_bom.py`, do not edit by hand)', '',
       'Through-hole, hand-soldered. Board counts: 2 nodes, 4 drivers, 6 switch, 1 RGB, 1 core power, 1 rails. MPNs are',
@@ -121,7 +133,7 @@ for board, n in BOARDS.items():
     md.append('| %s | %d | %d | %d | `production/%s/` once released |' % (board, n['build'], n['spare'], n['pcbs'], board))
 md += ['', '## Parts for the boards above', '', '| Buy | Need | Part | MPN (example) | Used on | Note |', '|---|---|---|---|---|---|']
 for l in rows:
-    md.append('| %d | %d | %s | %s | %s | %s |' % (buy(l['need'], l['ref']), l['need'], l['value'], l['mpn'], '; '.join(l['where']), l['note']))
+    md.append('| %d | %d | %s | %s | %s | %s |' % (buy(l['need'], l['ref'], l['footprint']), l['need'], l['value'], l['mpn'], '; '.join(l['where']), l['note']))
 if PENDING:
     md += ['', '## Not designed yet (added here as each board is generated)', '', '| Board | For COMBAT | Main parts |', '|---|---|---|']
     md += ['| %s | %d | %s |' % p for p in PENDING]

@@ -18,19 +18,19 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 
 | Buy | Need | Part | MPN (example) | Used on | Note |
 |---|---|---|---|---|---|
-| 10 | 2 | 10000uF 80V | LLS1K103MELC | core-power-board C1,C2 | Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits |
-| 10 | 1 | 1000uF 100V | UHE2A102MHD | core-power-board C3 | any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch |
+| 3 | 2 | 10000uF 80V | LLS1K103MELC | core-power-board C1,C2 | Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits |
+| 2 | 1 | 1000uF 100V | UHE2A102MHD | core-power-board C3 | any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch |
 | 40 | 33 | 100nF | K104K15X7RF5TL2 | rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14 | any 100 nF 50 V ceramic, 2.5 mm pitch |
 | 10 | 3 | 100uF 25V | EEU-FR1E101 | node-board C1 | any 100 uF 25 V electrolytic, 6.3 mm |
 | 20 | 6 | 10uF 25V | EEU-FR1E100 | driver-board C1; core-power-board C5 | any 10 uF 25 V electrolytic, 2 mm pitch |
-| 10 | 1 | 220uF 63V low ESR | EEU-FS1J221 | rails-board C41 | Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A |
+| 2 | 1 | 220uF 63V low ESR | EEU-FS1J221 | rails-board C41 | Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A |
 | 10 | 3 | 22uF 10V | EEU-FR1A220 | node-board C2 | any 22 uF 10 V electrolytic, 5 mm |
 | 10 | 3 | 470nF | K474K15X7RF53H5 | node-board C3 | watchdog timing, X7R 2.5 mm pitch |
-| 10 | 1 | 470uF 25V | UHE1E471MPD | core-power-board C4 | any 470 uF 25 V, 10 mm, 5 mm pitch |
-| 10 | 3 | 470uF 25V low ESR | EEU-FR1E471 | rails-board C11,C21,C31 | Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A |
-| 10 | 1 | 470uF 35V low ESR | EEU-FR1V471 | rails-board C42 | Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm |
-| 10 | 2 | 680uF 10V | EEU-FR1A681 | rgb-board C1 | Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch |
-| 10 | 3 | 680uF 16V low ESR | EEU-FR1C681 | rails-board C12,C22,C32 | Panasonic FR or any low-ESR 680 uF 16 V, 10 mm |
+| 2 | 1 | 470uF 25V | UHE1E471MPD | core-power-board C4 | any 470 uF 25 V, 10 mm, 5 mm pitch |
+| 4 | 3 | 470uF 25V low ESR | EEU-FR1E471 | rails-board C11,C21,C31 | Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A |
+| 2 | 1 | 470uF 35V low ESR | EEU-FR1V471 | rails-board C42 | Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm |
+| 3 | 2 | 680uF 10V | EEU-FR1A681 | rgb-board C1 | Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch |
+| 4 | 3 | 680uF 16V low ESR | EEU-FR1C681 | rails-board C12,C22,C32 | Panasonic FR or any low-ESR 680 uF 16 V, 10 mm |
 | 3 | 2 | 1.5KE68A | 1.5KE68A | core-power-board D1,D2 | 58 V stand-off TVS, 1500 W, unidirectional |
 | 2 | 1 | 1N4744A | 1N4744A | core-power-board D5 | 15 V zener, gate-source clamp, upright |
 | 4 | 3 | 1N5819 | 1N5819 | node-board D1 | reverse-polarity block, upright |
@@ -94,11 +94,11 @@ examples: **verify** stock and price before ordering. Regenerate after any board
 | 20 | 6 | 4.7k | MFR-12FTF52-4K7 | node-board R32,R33 | Yageo 1/6 W metal film, upright |
 | 10 | 1 | 4.7k | MFR-25FBF52-4K7 | rails-board R53 | Yageo 1 % 1/4 W metal film, upright |
 | 10 | 1 | 4.7k 2W | MO-2W-4K7 | core-power-board R1 | bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min |
-| 20 | 8 | 4x10k bussed | 4605X-101-103LF | driver-board RN1; node-board RN13 | Bourns SIP-5, pin 1 common |
-| 30 | 24 | 4x10k isolated | 4608X-102-103LF | node-board RN5-RN12 | Bourns SIP-8, 4 isolated |
-| 20 | 12 | 7x4.7k bussed | 4609X-101-472LF | node-board RN1-RN4 | Bourns SIP-8, pin 1 common |
-| 10 | 4 | PTC 1.1 A | MF-R110 | core-power-board RT1-RT4 | Bourns radial PTC, 1.1 A hold, 30 V |
-| 10 | 4 | PTC 4 A hold | MF-R400 | rails-board RT1-RT4 | Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint |
+| 9 | 8 | 4x10k bussed | 4605X-101-103LF | driver-board RN1; node-board RN13 | Bourns SIP-5, pin 1 common |
+| 27 | 24 | 4x10k isolated | 4608X-102-103LF | node-board RN5-RN12 | Bourns SIP-8, 4 isolated |
+| 14 | 12 | 7x4.7k bussed | 4609X-101-472LF | node-board RN1-RN4 | Bourns SIP-8, pin 1 common |
+| 5 | 4 | PTC 1.1 A | MF-R110 | core-power-board RT1-RT4 | Bourns radial PTC, 1.1 A hold, 30 V |
+| 5 | 4 | PTC 4 A hold | MF-R400 | rails-board RT1-RT4 | Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint |
 | 4 | 3 | DIP x4 (node number) | 78B04ST | node-board SW1 | CTS or any 4-way 2.54 mm DIP switch |
 | 2 | 1 | NTC 15R 4A | SL12 15004 | core-power-board TH2 | Ametherm SL12 inrush limiter (logic); verify lead pitch |
 | 2 | 1 | NTC 2.5R 12A | SL15 2R512 | core-power-board TH1 | Ametherm SL15 inrush limiter (coil bank); verify lead pitch |

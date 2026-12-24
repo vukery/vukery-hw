@@ -1,17 +1,17 @@
 MPN,Value,Footprint,Need,Buy,Used on,Note
-LLS1K103MELC,10000uF 80V,CP_Radial_D35.0mm_P10.00mm_SnapIn,2,10,"core-power-board C1,C2",Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits
-UHE2A102MHD,1000uF 100V,CP_Radial_D18.0mm_P7.50mm,1,10,core-power-board C3,"any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
+LLS1K103MELC,10000uF 80V,CP_Radial_D35.0mm_P10.00mm_SnapIn,2,3,"core-power-board C1,C2",Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits
+UHE2A102MHD,1000uF 100V,CP_Radial_D18.0mm_P7.50mm,1,2,core-power-board C3,"any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
 K104K15X7RF5TL2,100nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,33,40,"rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14","any 100 nF 50 V ceramic, 2.5 mm pitch"
 EEU-FR1E101,100uF 25V,CP_Radial_D6.3mm_P2.50mm,3,10,node-board C1,"any 100 uF 25 V electrolytic, 6.3 mm"
 EEU-FR1E100,10uF 25V,CP_Radial_D5.0mm_P2.00mm,6,20,driver-board C1; core-power-board C5,"any 10 uF 25 V electrolytic, 2 mm pitch"
-EEU-FS1J221,220uF 63V low ESR,CP_Radial_D12.5mm_P5.00mm,1,10,rails-board C41,"Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A"
+EEU-FS1J221,220uF 63V low ESR,CP_Radial_D12.5mm_P5.00mm,1,2,rails-board C41,"Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A"
 EEU-FR1A220,22uF 10V,CP_Radial_D5.0mm_P2.00mm,3,10,node-board C2,"any 22 uF 10 V electrolytic, 5 mm"
 K474K15X7RF53H5,470nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,3,10,node-board C3,"watchdog timing, X7R 2.5 mm pitch"
-UHE1E471MPD,470uF 25V,CP_Radial_D10.0mm_P5.00mm,1,10,core-power-board C4,"any 470 uF 25 V, 10 mm, 5 mm pitch"
-EEU-FR1E471,470uF 25V low ESR,CP_Radial_D10.0mm_P5.00mm,3,10,"rails-board C11,C21,C31","Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A"
-EEU-FR1V471,470uF 35V low ESR,CP_Radial_D12.5mm_P5.00mm,1,10,rails-board C42,"Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm"
-EEU-FR1A681,680uF 10V,CP_Radial_D8.0mm_P3.50mm,2,10,rgb-board C1,"Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch"
-EEU-FR1C681,680uF 16V low ESR,CP_Radial_D10.0mm_P5.00mm,3,10,"rails-board C12,C22,C32","Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
+UHE1E471MPD,470uF 25V,CP_Radial_D10.0mm_P5.00mm,1,2,core-power-board C4,"any 470 uF 25 V, 10 mm, 5 mm pitch"
+EEU-FR1E471,470uF 25V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C11,C21,C31","Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A"
+EEU-FR1V471,470uF 35V low ESR,CP_Radial_D12.5mm_P5.00mm,1,2,rails-board C42,"Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm"
+EEU-FR1A681,680uF 10V,CP_Radial_D8.0mm_P3.50mm,2,3,rgb-board C1,"Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch"
+EEU-FR1C681,680uF 16V low ESR,CP_Radial_D10.0mm_P5.00mm,3,4,"rails-board C12,C22,C32","Panasonic FR or any low-ESR 680 uF 16 V, 10 mm"
 1.5KE68A,1.5KE68A,D_DO-201AD_P12.70mm_Horizontal,2,3,"core-power-board D1,D2","58 V stand-off TVS, 1500 W, unidirectional"
 1N4744A,1N4744A,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,1,2,core-power-board D5,"15 V zener, gate-source clamp, upright"
 1N5819,1N5819,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,3,4,node-board D1,"reverse-polarity block, upright"
@@ -75,11 +75,11 @@ MFR-25FBF52-4K12,4.12k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,1,10,rails
 MFR-12FTF52-4K7,4.7k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,6,20,"node-board R32,R33","Yageo 1/6 W metal film, upright"
 MFR-25FBF52-4K7,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,1,10,rails-board R53,"Yageo 1 % 1/4 W metal film, upright"
 MO-2W-4K7,4.7k 2W,R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical,1,10,core-power-board R1,"bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min"
-4605X-101-103LF,4x10k bussed,R_Array_SIP5,8,20,driver-board RN1; node-board RN13,"Bourns SIP-5, pin 1 common"
-4608X-102-103LF,4x10k isolated,R_Array_SIP8,24,30,node-board RN5-RN12,"Bourns SIP-8, 4 isolated"
-4609X-101-472LF,7x4.7k bussed,R_Array_SIP8,12,20,node-board RN1-RN4,"Bourns SIP-8, pin 1 common"
-MF-R110,PTC 1.1 A,C_Disc_D9.0mm_W2.5mm_P5.00mm,4,10,core-power-board RT1-RT4,"Bourns radial PTC, 1.1 A hold, 30 V"
-MF-R400,PTC 4 A hold,C_Disc_D11.0mm_W5.0mm_P5.00mm,4,10,rails-board RT1-RT4,"Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint"
+4605X-101-103LF,4x10k bussed,R_Array_SIP5,8,9,driver-board RN1; node-board RN13,"Bourns SIP-5, pin 1 common"
+4608X-102-103LF,4x10k isolated,R_Array_SIP8,24,27,node-board RN5-RN12,"Bourns SIP-8, 4 isolated"
+4609X-101-472LF,7x4.7k bussed,R_Array_SIP8,12,14,node-board RN1-RN4,"Bourns SIP-8, pin 1 common"
+MF-R110,PTC 1.1 A,C_Disc_D9.0mm_W2.5mm_P5.00mm,4,5,core-power-board RT1-RT4,"Bourns radial PTC, 1.1 A hold, 30 V"
+MF-R400,PTC 4 A hold,C_Disc_D11.0mm_W5.0mm_P5.00mm,4,5,rails-board RT1-RT4,"Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint"
 78B04ST,DIP x4 (node number),SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm,3,4,node-board SW1,CTS or any 4-way 2.54 mm DIP switch
 SL12 15004,NTC 15R 4A,RV_Disc_D12mm_W5mm_P7.5mm,1,2,core-power-board TH2,Ametherm SL12 inrush limiter (logic); verify lead pitch
 SL15 2R512,NTC 2.5R 12A,RV_Disc_D15.5mm_W5mm_P7.5mm,1,2,core-power-board TH1,Ametherm SL15 inrush limiter (coil bank); verify lead pitch
