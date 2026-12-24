@@ -5330,7 +5330,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 90.17 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5341,7 +5341,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 90.17 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5530,7 +5530,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1E100"
+		(property "MPN" "GR106M025D11RR0VH4FP0"
 			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5541,7 +5541,7 @@
 				)
 			)
 		)
-		(property "Note" "any 10 uF 25 V electrolytic, 2 mm pitch"
+		(property "Note" "CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch"
 			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6592,7 +6592,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 270.51 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6603,7 +6603,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 270.51 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7667,7 +7667,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-4K7"
+		(property "MPN" "MO2WS-4K7±5%-TT63"
 			(at 209.55 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7767,7 +7767,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 90.17 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7778,7 +7778,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 90.17 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8411,7 +8411,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 240.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8422,7 +8422,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 240.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8614,7 +8614,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 119.38 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8625,7 +8625,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 119.38 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8914,7 +8914,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-10K"
+		(property "MPN" "MOR02SJ0103A10"
 			(at 59.69 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8925,7 +8925,7 @@
 				)
 			)
 		)
-		(property "Note" "2 W metal oxide, upright"
+		(property "Note" "UNI-ROYAL 2 W metal oxide (or any 2 W), upright"
 			(at 59.69 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9014,7 +9014,7 @@
 				)
 			)
 		)
-		(property "MPN" "SB5100"
+		(property "MPN" "SB5100_AY_10001"
 			(at 30.48 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9025,7 +9025,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A 100 V Schottky: catches the coil bus when Q1 opens"
+		(property "Note" "PANJIT SB5100 (or MDD SR5100), 5 A 100 V Schottky: catches the coil bus when Q1 opens"
 			(at 30.48 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9114,7 +9114,7 @@
 				)
 			)
 		)
-		(property "MPN" "UHE2A102MHD"
+		(property "MPN" "ERS1KM102M35OT"
 			(at 270.51 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9125,7 +9125,7 @@
 				)
 			)
 		)
-		(property "Note" "any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
+		(property "Note" "AISHI 18 x 35 105 C (LCSC C724666), or any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
 			(at 270.51 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9314,7 +9314,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 59.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9325,7 +9325,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 59.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9414,7 +9414,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-10K"
+		(property "MPN" "MOR02SJ0103A10"
 			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9425,7 +9425,7 @@
 				)
 			)
 		)
-		(property "Note" "2 W metal oxide, upright"
+		(property "Note" "UNI-ROYAL 2 W metal oxide (or any 2 W), upright"
 			(at 30.48 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9586,7 +9586,7 @@
 				)
 			)
 		)
-		(property "MPN" "LLS1K103MELC"
+		(property "MPN" "ESMH800VNN103MA50U"
 			(at 149.86 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9597,7 +9597,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits"
+		(property "Note" "Chemi-Con ESMH 35 x 50 mm snap-in (D-083); Nichicon LLS1K103MELC or Rubycon 80USG10000MEFCSN35X50 also fit"
 			(at 149.86 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10386,7 +10386,7 @@
 				)
 			)
 		)
-		(property "MPN" "LLS1K103MELC"
+		(property "MPN" "ESMH800VNN103MA50U"
 			(at 180.34 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10397,7 +10397,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits"
+		(property "Note" "Chemi-Con ESMH 35 x 50 mm snap-in (D-083); Nichicon LLS1K103MELC or Rubycon 80USG10000MEFCSN35X50 also fit"
 			(at 180.34 30.48 0)
 			(hide yes)
 			(show_name no)

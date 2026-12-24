@@ -573,7 +573,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-10K"
+		(property "MPN" "MOR02SJ0103A10"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -584,7 +584,7 @@
 				)
 			)
 		)
-		(property "Note" "2 W metal oxide, upright"
+		(property "Note" "UNI-ROYAL 2 W metal oxide (or any 2 W), upright"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2790,7 +2790,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2801,7 +2801,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5325,7 +5325,7 @@
 				)
 			)
 		)
-		(property "MPN" "SB5100"
+		(property "MPN" "SB5100_AY_10001"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5336,7 +5336,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A 100 V Schottky: catches the coil bus when Q1 opens"
+		(property "Note" "PANJIT SB5100 (or MDD SR5100), 5 A 100 V Schottky: catches the coil bus when Q1 opens"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5642,7 +5642,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5653,7 +5653,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5996,7 +5996,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-4K7"
+		(property "MPN" "MO2WS-4K7±5%-TT63"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7581,7 +7581,7 @@
 				)
 			)
 		)
-		(property "MPN" "UHE2A102MHD"
+		(property "MPN" "ERS1KM102M35OT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7592,7 +7592,7 @@
 				)
 			)
 		)
-		(property "Note" "any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
+		(property "Note" "AISHI 18 x 35 105 C (LCSC C724666), or any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10981,7 +10981,7 @@
 				)
 			)
 		)
-		(property "MPN" "LLS1K103MELC"
+		(property "MPN" "ESMH800VNN103MA50U"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10992,7 +10992,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits"
+		(property "Note" "Chemi-Con ESMH 35 x 50 mm snap-in (D-083); Nichicon LLS1K103MELC or Rubycon 80USG10000MEFCSN35X50 also fit"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18316,7 +18316,7 @@
 				)
 			)
 		)
-		(property "MPN" "MO-2W-10K"
+		(property "MPN" "MOR02SJ0103A10"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18327,7 +18327,7 @@
 				)
 			)
 		)
-		(property "Note" "2 W metal oxide, upright"
+		(property "Note" "UNI-ROYAL 2 W metal oxide (or any 2 W), upright"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19690,7 +19690,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19701,7 +19701,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20323,7 +20323,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20334,7 +20334,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21190,7 +21190,7 @@
 				)
 			)
 		)
-		(property "MPN" "LLS1K103MELC"
+		(property "MPN" "ESMH800VNN103MA50U"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21201,7 +21201,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits"
+		(property "Note" "Chemi-Con ESMH 35 x 50 mm snap-in (D-083); Nichicon LLS1K103MELC or Rubycon 80USG10000MEFCSN35X50 also fit"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -27768,7 +27768,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -27779,7 +27779,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -28306,7 +28306,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -28317,7 +28317,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -30001,7 +30001,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1E100"
+		(property "MPN" "GR106M025D11RR0VH4FP0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -30012,7 +30012,7 @@
 				)
 			)
 		)
-		(property "Note" "any 10 uF 25 V electrolytic, 2 mm pitch"
+		(property "Note" "CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)

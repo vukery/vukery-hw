@@ -1,25 +1,25 @@
 MPN,Value,Footprint,Need,Buy,Used on,Note
-K104K15X7RF5TL2,100nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,33,40,"rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14","any 100 nF 50 V ceramic, 2.5 mm pitch"
+178MU0006,100nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,33,40,"rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14","KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 EEU-FR1E101,100uF 25V,CP_Radial_D6.3mm_P2.50mm,3,10,node-board C1,"any 100 uF 25 V electrolytic, 6.3 mm"
-EEU-FR1E100,10uF 25V,CP_Radial_D5.0mm_P2.00mm,5,10,driver-board C1,"any 10 uF 25 V electrolytic, 2 mm pitch"
-EEU-FR1A220,22uF 10V,CP_Radial_D5.0mm_P2.00mm,3,10,node-board C2,"any 22 uF 10 V electrolytic, 5 mm"
-K474K15X7RF53H5,470nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,3,10,node-board C3,"watchdog timing, X7R 2.5 mm pitch"
+GR106M025D11RR0VH4FP0,10uF 25V,CP_Radial_D5.0mm_P2.00mm,5,10,driver-board C1,"CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch"
+KM226M025D11RR0VH2FP0,22uF 25V,CP_Radial_D5.0mm_P2.00mm,3,10,node-board C2,"CX 22 uF 25 V 5 x 11 (LCSC C44583), or any 22 uF >= 10 V, 5 mm, 2 mm pitch"
+FG18X7R1H474KRT00,470nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,3,10,node-board C3,"TDK 470 nF 50 V X7R, 2.5 mm pitch; watchdog timing"
 EEU-FR1A681,680uF 10V,CP_Radial_D8.0mm_P3.50mm,2,3,rgb-board C1,"Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch"
 1N5819,1N5819,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,3,4,node-board D1,"reverse-polarity block, upright"
-BAT85,BAT85,D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp,3,4,node-board D3,"DATA clamp to 3.3 V, upright"
-WP710A10YD,LED amber 3 mm,LED_D3.0mm,23,26,driver-board D5-D8; node-board D5,Kingbright or any 3 mm amber
-WP710A10GD,LED green 3 mm,LED_D3.0mm,8,9,"rgb-board D1; node-board D4,D6",Kingbright or any 3 mm green
-WP710A10ID,LED red 3 mm (HV),LED_D3.0mm,5,6,driver-board D9,Kingbright or any 3 mm red
+BAT85S-TAP,BAT85,D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp,3,4,node-board D3,"Vishay BAT85S; DATA clamp to 3.3 V, upright"
+LTL-4251,LED amber 3 mm,LED_D3.0mm,23,26,driver-board D5-D8; node-board D5,"Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
+204-10SYGD/S530-E2,LED green 3 mm,LED_D3.0mm,8,9,"rgb-board D1; node-board D4,D6","Everlight green diffused 3 mm, or any 3 mm green"
+204-10SDRD/S530-A3-L,LED red 3 mm (HV),LED_D3.0mm,5,6,driver-board D9,"Everlight red diffused 3 mm, or any 3 mm red"
 P6KE18CA,P6KE18CA,D_DO-15_P3.81mm_Vertical_AnodeUp,3,4,node-board D2,18 V TVS: a 48 V lead clamps and trips the PTC
 UF4007,UF4007,D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp,20,22,driver-board D1-D4,"flyback, 1 A 1000 V ultrafast, mounted upright"
 01110501Z,5x20 fuse clip (2 per fuse),Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal,10,11,driver-board F1,"Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017)"
 MF-R010,PTC 100 mA,C_Disc_D7.5mm_W2.5mm_P5.00mm,15,17,node-board F2-F6,"Bourns radial PTC, 0.1 A hold"
 MF-RG500-0,PTC 5 A hold,Fuse_Bourns_MF-RG500,2,3,rgb-board F1,"Bourns, 16 V; verify hold vs strips (D-065)"
 MF-R075,PTC 750 mA,C_Disc_D7.5mm_W2.5mm_P5.00mm,3,4,node-board F1,"Bourns radial PTC, 0.75 A hold"
-"MKDS 1,5/11-5,08",11-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal",7,8,switch-board J2,"Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11)"
-PPTC221LFBN-RC,1x22 female header,PinSocket_1x22_P2.54mm_Vertical,6,7,"node-board J1,J3","Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall"
-"MKDS 1,5/ 6-5,08","6-way 5.08 mm screw terminal (opto 12 V in/out, emitters)","TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,2,switch-board J3,"Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos"
-1715789,8-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",5,6,driver-board J4,"Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A"
+KF128-5.08-11P-KIT,11-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal",7,8,switch-board J2,"three KF128-5.08-3P + one KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474953 + C474952), or any 5.08 mm 11-way"
+HC-PM254-8.5H-1x22PZ,1x22 female header,PinSocket_1x22_P2.54mm_Vertical,6,7,"node-board J1,J3","Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket ~8.5 mm tall"
+KF128-5.08-6P-KIT,"6-way 5.08 mm screw terminal (opto 12 V in/out, emitters)","TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,2,switch-board J3,"two KF128-5.08-3P interlocking screw blocks (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos"
+KF128-5.08-8P-KIT,8-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",5,6,driver-board J4,"four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A"
 JST-SM 3P pigtail,JST-SM 3-pin pigtail,SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm,8,9,rgb-board J8-J11,the mating half of the strip plug; solder to pads
 54602-908LF,RJ45 8P8C,RJ45_Amphenol_54602-x08_Horizontal,47,52,"switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25","Amphenol or equivalent, unshielded"
 XT30UPB-F,XT30 female (5 V OUT),AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,2,3,rgb-board J3,"Amass, vertical PCB"
@@ -47,11 +47,11 @@ MFR-12FTF52-4K7,4.7k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,6,20,"node-b
 4605X-101-103LF,4x10k bussed,R_Array_SIP5,8,9,driver-board RN1; node-board RN13,"Bourns SIP-5, pin 1 common"
 4608X-102-103LF,4x10k isolated,R_Array_SIP8,24,27,node-board RN5-RN12,"Bourns SIP-8, 4 isolated"
 4609X-101-472LF,7x4.7k bussed,R_Array_SIP8,12,14,node-board RN1-RN4,"Bourns SIP-8, pin 1 common"
-78B04ST,DIP x4 (node number),SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm,3,4,node-board SW1,CTS or any 4-way 2.54 mm DIP switch
-CD4021BE,CD4021BE,DIP-16_W7.62mm,12,14,node-board U1-U4,"TI 8-stage shift register, runs at 12 V"
-CD14538BE,CD4538BE,DIP-16_W7.62mm,3,4,node-board U5,TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)
+KH-BM2.54-4P,DIP x4 (node number),SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm,3,4,node-board SW1,"Kinghel 4-way DIP (LCSC C962226), or any 4-way 2.54 mm DIP switch"
+CD4021BE(XBLW),CD4021BE,DIP-16_W7.62mm,12,14,node-board U1-U4,"XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V"
+"TC4538BP(N,F)",CD4538BE,DIP-16_W7.62mm,3,4,node-board U5,"Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only)"
+K7805-1000R3,K7805-1000R3,Converter_DCDC_RECOM_R-78E-0.5_THT,3,4,node-board U7,"K7805-1000R3 5 V 1 A SIP-3 buck (Mornsun, JETEKPS LCSC C5378004) or RECOM R-78E5.0-1.0: same pinout"
 MCP2562-E/P,MCP2562-E/P,DIP-8_W7.62mm,3,4,node-board U6,"Microchip CAN transceiver, 3.3 V logic side"
 MIC4427YN,MIC4427YN,DIP-8_W7.62mm,10,11,"driver-board U1,U2",Microchip dual non-inverting gate driver; TC4427ACPA fits too
-R-78E5.0-1.0,R-78E5.0-1.0,Converter_DCDC_RECOM_R-78E-0.5_THT,3,4,node-board U7,"RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)"
 CD74HCT241E,SN74HCT241N,DIP-20_W7.62mm,2,3,rgb-board U1,TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional
 PREC040SAAN-RC,Servo header 1x3,PinHeader_1x03_P2.54mm_Vertical,8,1,rgb-board J4-J7,cut from a 40-pin 2.54 mm strip (Buy = 40-pin strips)

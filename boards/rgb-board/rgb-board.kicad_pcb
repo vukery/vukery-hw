@@ -150,7 +150,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -161,7 +161,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1005,7 +1005,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1016,7 +1016,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)

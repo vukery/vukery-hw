@@ -259,7 +259,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/11-5,08"
+		(property "MPN" "KF128-5.08-11P-KIT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -270,7 +270,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11)"
+		(property "Note" "three KF128-5.08-3P + one KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474953 + C474952), or any 5.08 mm 11-way"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1810,7 +1810,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 6-5,08"
+		(property "MPN" "KF128-5.08-6P-KIT"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1821,7 +1821,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos"
+		(property "Note" "two KF128-5.08-3P interlocking screw blocks (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)

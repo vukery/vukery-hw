@@ -10955,7 +10955,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD14538BE"
+		(property "MPN" "TC4538BP(N,F)"
 			(at 59.69 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10966,7 +10966,7 @@
 				)
 			)
 		)
-		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
+		(property "Note" "Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only)"
 			(at 59.69 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10999,31 +10999,31 @@
 			(uuid "e0f3eab4-1989-462a-9e49-83d9c5ddabd8")
 		)
 		(pin "9"
-			(uuid "854275b4-5581-4d58-9ecf-3d13dd5d1b58")
+			(uuid "8acf5c83-c5f2-46cc-ae34-bceae1f64714")
 		)
 		(pin "10"
-			(uuid "e1674f5e-0a38-4fa1-b30e-ec71fb2a1b86")
+			(uuid "8ec78936-45fc-4340-98a8-f1468be0bb70")
 		)
 		(pin "11"
-			(uuid "dd77edc2-f583-41b4-9380-f63f47571548")
+			(uuid "d1c396f8-d34c-4134-b487-c07bef02acbe")
 		)
 		(pin "12"
-			(uuid "a94718f1-2669-493a-b1e9-42c329b3348e")
+			(uuid "e037bd25-32a4-423d-bcd6-e595cc0ba962")
 		)
 		(pin "13"
-			(uuid "167b296e-3942-4a7c-a963-c6d7911a61b4")
+			(uuid "ad49e3ff-18c2-4947-8abc-45c92c3a83c7")
 		)
 		(pin "14"
-			(uuid "655744a9-178d-4312-91ad-fde7d2c4239d")
+			(uuid "53a86356-b338-4bd7-911b-33eb4e13a6ef")
 		)
 		(pin "15"
-			(uuid "6082b419-6c76-4d1f-92c9-af7814433396")
+			(uuid "dba3b9a0-a5e6-4091-a715-08d61cf0b316")
 		)
 		(pin "8"
-			(uuid "4f1a1ed7-4d7b-4f17-ad0a-8a766d6a9364")
+			(uuid "48aa14e6-ec37-4bed-9011-c47f35b2e9e3")
 		)
 		(pin "16"
-			(uuid "22189337-2f45-48ee-b052-b98ce67be550")
+			(uuid "f02b4abd-ecd6-495c-a3c9-f7b4c62d1a0e")
 		)
 		(instances
 			(project "node-board"
@@ -11490,7 +11490,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPTC221LFBN-RC"
+		(property "MPN" "HC-PM254-8.5H-1x22PZ"
 			(at 39.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11501,7 +11501,7 @@
 				)
 			)
 		)
-		(property "Note" "Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall"
+		(property "Note" "Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket ~8.5 mm tall"
 			(at 39.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11843,7 +11843,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD14538BE"
+		(property "MPN" "TC4538BP(N,F)"
 			(at 139.7 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -11854,7 +11854,7 @@
 				)
 			)
 		)
-		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
+		(property "Note" "Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only)"
 			(at 139.7 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -11872,46 +11872,46 @@
 			(uuid "fe4251b3-8f93-4063-95a6-63d259021b41")
 		)
 		(pin "1"
-			(uuid "a7927125-cdfd-4560-b35b-22d54ecfc758")
+			(uuid "209a516c-9ff4-4429-9d82-e65b51398ac5")
 		)
 		(pin "2"
-			(uuid "1321c369-84a5-4917-a108-f3a80e24cacd")
+			(uuid "a9e135b7-2d98-473a-ab6d-7e18b15f6a81")
 		)
 		(pin "3"
-			(uuid "736943e2-53ef-47d5-a805-61c119288b2b")
+			(uuid "6eef816b-baa6-4c79-be56-cca308c3c5de")
 		)
 		(pin "4"
-			(uuid "3a9a1c02-a9c1-4546-b913-26040383147b")
+			(uuid "05b937b6-0f36-4feb-9b91-9b16ff0f8baf")
 		)
 		(pin "5"
-			(uuid "7177ed78-2de1-4ce9-bcfb-1a646848041b")
+			(uuid "fcbe5e55-4281-4e1b-81b3-a1ddfdac9305")
 		)
 		(pin "6"
-			(uuid "2901cecd-1e57-4c5e-a4c4-63861a3d4e67")
+			(uuid "ddb158f8-3bce-4c67-af76-38fb35fe4bcd")
 		)
 		(pin "7"
-			(uuid "07114acf-5fc6-4216-8b68-9399d6ff9e16")
+			(uuid "8a7fb168-7c3d-4628-a4bb-c1101124dc88")
 		)
 		(pin "9"
-			(uuid "08cc9863-3e75-451e-957e-7e2cb2f8f2bc")
+			(uuid "70c61126-764a-43ff-a40c-30c974521791")
 		)
 		(pin "10"
-			(uuid "83c43c59-0654-48cf-9a38-ea7cccc6cb2e")
+			(uuid "9458d839-b1f1-475e-a390-ea4ad2bef6e7")
 		)
 		(pin "11"
-			(uuid "ab48a9eb-0e7f-4ecd-8d23-05589042156a")
+			(uuid "978347c0-58ff-42a0-8832-ca19ba09be1f")
 		)
 		(pin "12"
-			(uuid "02cae55a-5a55-4a49-aebd-542782df2ace")
+			(uuid "85e8b17e-bce9-4b5f-be99-3a057a6fd93d")
 		)
 		(pin "13"
-			(uuid "4e1a39c5-f57e-468a-bb4d-3a37f9eee329")
+			(uuid "55aa7bb8-cf1d-43ea-a0a2-7a25d50c9c17")
 		)
 		(pin "14"
-			(uuid "107a3700-1002-4d53-bf71-c7705ca16577")
+			(uuid "0047538e-a88b-461c-bfd9-f0e2b12039e9")
 		)
 		(pin "15"
-			(uuid "d3a89ad0-aa56-42b5-a471-27ace44f9999")
+			(uuid "21611772-608f-463f-bc46-bae82b5cd7eb")
 		)
 		(instances
 			(project "node-board"
@@ -11985,7 +11985,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 439.42 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11996,7 +11996,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 439.42 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12403,7 +12403,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 160.02 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -12414,7 +12414,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 160.02 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -14735,7 +14735,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 570.23 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14746,7 +14746,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 570.23 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14835,7 +14835,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 110.49 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -14846,7 +14846,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 110.49 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -15238,7 +15238,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD14538BE"
+		(property "MPN" "TC4538BP(N,F)"
 			(at 100.33 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -15249,7 +15249,7 @@
 				)
 			)
 		)
-		(property "Note" "TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)"
+		(property "Note" "Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only)"
 			(at 100.33 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -15282,31 +15282,31 @@
 			(uuid "1006af24-0f05-4c77-b00b-8babcde9bbe2")
 		)
 		(pin "1"
-			(uuid "1893b9ef-1557-4700-94ec-0f4533e95b8b")
+			(uuid "ea0c0863-de37-47e3-889f-906dfe51fae1")
 		)
 		(pin "2"
-			(uuid "c2046309-12fd-42aa-8e37-a92c6781e894")
+			(uuid "1d0f50f3-7b25-4239-b46e-65c444d4b0f9")
 		)
 		(pin "3"
-			(uuid "21a543db-80f1-404b-a478-553a5ffc6cbc")
+			(uuid "d6c55ed1-d402-4d8e-a5fe-0671a5775bf0")
 		)
 		(pin "4"
-			(uuid "1e253434-4923-4ed1-964e-83cc355b88a8")
+			(uuid "9f129ef4-56c8-4820-ba11-adf59566590c")
 		)
 		(pin "5"
-			(uuid "0a20e1ea-0db3-4d31-bc2e-46d63f563bd4")
+			(uuid "1921b0f0-961f-481d-8a50-91f476d321bd")
 		)
 		(pin "6"
-			(uuid "fa7034b3-fad9-461a-b063-6678977895d6")
+			(uuid "bd94a256-5c11-4a35-97ec-cadb038683de")
 		)
 		(pin "7"
-			(uuid "b7611056-e766-4223-97f6-cc34e5d3e191")
+			(uuid "55106336-c44a-4f77-b9d4-473afe167247")
 		)
 		(pin "8"
-			(uuid "68600ad9-18d3-43bd-8f5d-a9e28270b01e")
+			(uuid "21893807-b1f8-4c28-b32f-58d50bc3d94e")
 		)
 		(pin "16"
-			(uuid "2353144b-a813-48fb-ae63-ee05e92aede3")
+			(uuid "3cb47dd8-beab-4bae-bae6-52df1b121e23")
 		)
 		(instances
 			(project "node-board"
@@ -15480,7 +15480,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 90.17 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -15491,7 +15491,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 90.17 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -16817,7 +16817,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 160.02 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -16828,7 +16828,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 160.02 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -17017,7 +17017,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4021BE"
+		(property "MPN" "CD4021BE(XBLW)"
 			(at 549.91 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -17028,7 +17028,7 @@
 				)
 			)
 		)
-		(property "Note" "TI 8-stage shift register, runs at 12 V"
+		(property "Note" "XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V"
 			(at 549.91 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -18145,7 +18145,7 @@
 				)
 			)
 		)
-		(property "MPN" "78B04ST"
+		(property "MPN" "KH-BM2.54-4P"
 			(at 229.87 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -18156,7 +18156,7 @@
 				)
 			)
 		)
-		(property "Note" "CTS or any 4-way 2.54 mm DIP switch"
+		(property "Note" "Kinghel 4-way DIP (LCSC C962226), or any 4-way 2.54 mm DIP switch"
 			(at 229.87 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -18263,7 +18263,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 69.85 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -18274,7 +18274,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 69.85 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -19156,7 +19156,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4021BE"
+		(property "MPN" "CD4021BE(XBLW)"
 			(at 679.45 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -19167,7 +19167,7 @@
 				)
 			)
 		)
-		(property "Note" "TI 8-stage shift register, runs at 12 V"
+		(property "Note" "XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V"
 			(at 679.45 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -19492,7 +19492,7 @@
 				)
 			)
 		)
-		(property "Value" "R-78E5.0-1.0"
+		(property "Value" "K7805-1000R3"
 			(at 134.62 145.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19534,7 +19534,7 @@
 				)
 			)
 		)
-		(property "MPN" "R-78E5.0-1.0"
+		(property "MPN" "K7805-1000R3"
 			(at 134.62 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -19545,7 +19545,7 @@
 				)
 			)
 		)
-		(property "Note" "RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)"
+		(property "Note" "K7805-1000R3 5 V 1 A SIP-3 buck (Mornsun, JETEKPS LCSC C5378004) or RECOM R-78E5.0-1.0: same pinout"
 			(at 134.62 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -19637,7 +19637,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 170.18 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -19648,7 +19648,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 170.18 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -21279,7 +21279,7 @@
 				)
 			)
 		)
-		(property "MPN" "K474K15X7RF53H5"
+		(property "MPN" "FG18X7R1H474KRT00"
 			(at 49.53 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -21290,7 +21290,7 @@
 				)
 			)
 		)
-		(property "Note" "watchdog timing, X7R 2.5 mm pitch"
+		(property "Note" "TDK 470 nF 50 V X7R, 2.5 mm pitch; watchdog timing"
 			(at 49.53 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -21815,7 +21815,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 699.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -21826,7 +21826,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 699.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -22433,7 +22433,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAT85"
+		(property "MPN" "BAT85S-TAP"
 			(at 340.36 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -22444,7 +22444,7 @@
 				)
 			)
 		)
-		(property "Note" "DATA clamp to 3.3 V, upright"
+		(property "Note" "Vishay BAT85S; DATA clamp to 3.3 V, upright"
 			(at 340.36 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -22733,7 +22733,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4021BE"
+		(property "MPN" "CD4021BE(XBLW)"
 			(at 420.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -22744,7 +22744,7 @@
 				)
 			)
 		)
-		(property "Note" "TI 8-stage shift register, runs at 12 V"
+		(property "Note" "XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V"
 			(at 420.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -22833,7 +22833,7 @@
 				)
 			)
 		)
-		(property "Value" "22uF 10V"
+		(property "Value" "22uF 25V"
 			(at 154.94 155.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22875,7 +22875,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1A220"
+		(property "MPN" "KM226M025D11RR0VH2FP0"
 			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -22886,7 +22886,7 @@
 				)
 			)
 		)
-		(property "Note" "any 22 uF 10 V electrolytic, 5 mm"
+		(property "Note" "CX 22 uF 25 V 5 x 11 (LCSC C44583), or any 22 uF >= 10 V, 5 mm, 2 mm pitch"
 			(at 154.94 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -23093,7 +23093,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 309.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -23104,7 +23104,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 309.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -23638,7 +23638,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPTC221LFBN-RC"
+		(property "MPN" "HC-PM254-8.5H-1x22PZ"
 			(at 69.85 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -23649,7 +23649,7 @@
 				)
 			)
 		)
-		(property "Note" "Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall"
+		(property "Note" "Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket ~8.5 mm tall"
 			(at 69.85 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -23898,7 +23898,7 @@
 				)
 			)
 		)
-		(property "MPN" "CD4021BE"
+		(property "MPN" "CD4021BE(XBLW)"
 			(at 289.56 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -23909,7 +23909,7 @@
 				)
 			)
 		)
-		(property "Note" "TI 8-stage shift register, runs at 12 V"
+		(property "Note" "XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V"
 			(at 289.56 59.69 0)
 			(hide yes)
 			(show_name no)

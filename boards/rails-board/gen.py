@@ -52,20 +52,20 @@ L220 = (('Inductor_THT', 'L_Toroid_Horizontal_D28.0mm_P25.10mm_Bourns_2200'), '2
         'Bourns 2200 series toroid, 220 uH, 4.4 A, 63 mOhm; verify lead pitch; nylon M3 screw + washer through the centre')
 CIN = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '470uF 25V low ESR', 'EEU-FR1E471',
        'Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A')
-COUT = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '680uF 16V low ESR', 'UHE1C681MPD',
-        'Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch')
+COUT = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '680uF 25V low ESR', 'ERF1EM681G16OT',
+        'AISHI ERF 680 uF 25 V 10 x 16 (LCSC C106522), Nichicon UHE1C681MPD, or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch')
 CIN24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '220uF 63V low ESR', 'EEU-FS1J221',
          'Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A')
 COUT24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '470uF 35V low ESR', 'EEU-FR1V471',
           'Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm')
-SB40 = (('Diode_THT', 'D_DO-201AD_P5.08mm_Vertical_AnodeUp'), 'SB540', 'SB540', '5 A 40 V Schottky catch diode, upright')
-SB100 = (('Diode_THT', 'D_DO-201AD_P5.08mm_Vertical_AnodeUp'), 'SB5100', 'SB5100', '5 A 100 V Schottky catch diode, upright')
+SB40 = (('Diode_THT', 'D_DO-201AD_P5.08mm_Vertical_AnodeUp'), 'SB540', 'SB540_AY_10001', 'PANJIT SB540 (or MDD SR540), 5 A 40 V Schottky catch diode, upright')
+SB100 = (('Diode_THT', 'D_DO-201AD_P5.08mm_Vertical_AnodeUp'), 'SB5100', 'SB5100_AY_10001', 'PANJIT SB5100 (or MDD SR5100), 5 A 100 V Schottky catch diode, upright')
 TVS48 = (('Diode_THT', 'D_DO-15_P5.08mm_Vertical_AnodeUp'), 'P6KE56A', 'P6KE56A', '47.8 V stand-off TVS, 600 W, upright')
 TVS12 = (('Diode_THT', 'D_DO-15_P5.08mm_Vertical_AnodeUp'), 'P6KE16A', 'P6KE16A', '13.6 V stand-off TVS, 600 W, upright')
 R04 = ('Resistor_THT', 'R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical')
 RES = lambda v, mpn, note='Yageo 1 % 1/4 W metal film, upright': (R04, v, mpn, note)
-LEDG = (('LED_THT', 'LED_D3.0mm'), 'LED green 3 mm', 'WP710A10GD', 'Kingbright or any 3 mm green')
-LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm', 'WP710A10ID', 'Kingbright or any 3 mm red')
+LEDG = (('LED_THT', 'LED_D3.0mm'), 'LED green 3 mm', '204-10SYGD/S530-E2', 'Everlight green diffused 3 mm, or any 3 mm green')
+LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm', '204-10SDRD/S530-A3-L', 'Everlight red diffused 3 mm, or any 3 mm red')
 TP = (('TestPoint', 'TestPoint_Keystone_5010-5014_Multipurpose'), 'test point', '5010', 'Keystone 5010 red (5011 black for GND)')
 TPK = (TP[0], 'test point GND', '5011', 'Keystone 5011 black')
 

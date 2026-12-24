@@ -4638,7 +4638,7 @@
 				)
 			)
 		)
-		(property "Value" "680uF 16V low ESR"
+		(property "Value" "680uF 25V low ESR"
 			(at 185.42 102.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4680,7 +4680,7 @@
 				)
 			)
 		)
-		(property "MPN" "UHE1C681MPD"
+		(property "MPN" "ERF1EM681G16OT"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4691,7 +4691,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
+		(property "Note" "AISHI ERF 680 uF 25 V 10 x 16 (LCSC C106522), Nichicon UHE1C681MPD, or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5186,7 +5186,7 @@
 				)
 			)
 		)
-		(property "MPN" "SB540"
+		(property "MPN" "SB540_AY_10001"
 			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5197,7 +5197,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A 40 V Schottky catch diode, upright"
+		(property "Note" "PANJIT SB540 (or MDD SR540), 5 A 40 V Schottky catch diode, upright"
 			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5683,7 +5683,7 @@
 				)
 			)
 		)
-		(property "MPN" "SB5100"
+		(property "MPN" "SB5100_AY_10001"
 			(at 107.95 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5694,7 +5694,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A 100 V Schottky catch diode, upright"
+		(property "Note" "PANJIT SB5100 (or MDD SR5100), 5 A 100 V Schottky catch diode, upright"
 			(at 107.95 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8154,7 +8154,7 @@
 				)
 			)
 		)
-		(property "Value" "680uF 16V low ESR"
+		(property "Value" "680uF 25V low ESR"
 			(at 107.95 74.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8196,7 +8196,7 @@
 				)
 			)
 		)
-		(property "MPN" "UHE1C681MPD"
+		(property "MPN" "ERF1EM681G16OT"
 			(at 107.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8207,7 +8207,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
+		(property "Note" "AISHI ERF 680 uF 25 V 10 x 16 (LCSC C106522), Nichicon UHE1C681MPD, or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 107.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8296,7 +8296,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 237.49 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8307,7 +8307,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 237.49 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8496,7 +8496,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 264.16 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8507,7 +8507,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 264.16 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9468,7 +9468,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 160.02 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9479,7 +9479,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 160.02 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9835,7 +9835,7 @@
 				)
 			)
 		)
-		(property "Value" "680uF 16V low ESR"
+		(property "Value" "680uF 25V low ESR"
 			(at 264.16 130.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9877,7 +9877,7 @@
 				)
 			)
 		)
-		(property "MPN" "UHE1C681MPD"
+		(property "MPN" "ERF1EM681G16OT"
 			(at 264.16 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +9888,7 @@
 				)
 			)
 		)
-		(property "Note" "Nichicon UHE or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
+		(property "Note" "AISHI ERF 680 uF 25 V 10 x 16 (LCSC C106522), Nichicon UHE1C681MPD, or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch"
 			(at 264.16 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9977,7 +9977,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 107.95 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -9988,7 +9988,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 107.95 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -10177,7 +10177,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 160.02 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10188,7 +10188,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 160.02 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10452,7 +10452,7 @@
 				)
 			)
 		)
-		(property "MPN" "SB540"
+		(property "MPN" "SB540_AY_10001"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10463,7 +10463,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A 40 V Schottky catch diode, upright"
+		(property "Note" "PANJIT SB540 (or MDD SR540), 5 A 40 V Schottky catch diode, upright"
 			(at 212.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10652,7 +10652,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 82.55 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10663,7 +10663,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 82.55 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10852,7 +10852,7 @@
 				)
 			)
 		)
-		(property "MPN" "SB540"
+		(property "MPN" "SB540_AY_10001"
 			(at 134.62 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10863,7 +10863,7 @@
 				)
 			)
 		)
-		(property "Note" "5 A 40 V Schottky catch diode, upright"
+		(property "Note" "PANJIT SB540 (or MDD SR540), 5 A 40 V Schottky catch diode, upright"
 			(at 134.62 58.42 0)
 			(hide yes)
 			(show_name no)

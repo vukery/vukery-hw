@@ -18,27 +18,27 @@ Left out for now (designed, not in this order): core-power-board, rails-board. T
 
 | Buy | Need | Part | MPN (example) | Used on | Note |
 |---|---|---|---|---|---|
-| 40 | 33 | 100nF | K104K15X7RF5TL2 | rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14 | any 100 nF 50 V ceramic, 2.5 mm pitch |
+| 40 | 33 | 100nF | 178MU0006 | rgb-board C2; driver-board C2,C3; node-board C4-C6,C11-C14 | KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch |
 | 10 | 3 | 100uF 25V | EEU-FR1E101 | node-board C1 | any 100 uF 25 V electrolytic, 6.3 mm |
-| 10 | 5 | 10uF 25V | EEU-FR1E100 | driver-board C1 | any 10 uF 25 V electrolytic, 2 mm pitch |
-| 10 | 3 | 22uF 10V | EEU-FR1A220 | node-board C2 | any 22 uF 10 V electrolytic, 5 mm |
-| 10 | 3 | 470nF | K474K15X7RF53H5 | node-board C3 | watchdog timing, X7R 2.5 mm pitch |
+| 10 | 5 | 10uF 25V | GR106M025D11RR0VH4FP0 | driver-board C1 | CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch |
+| 10 | 3 | 22uF 25V | KM226M025D11RR0VH2FP0 | node-board C2 | CX 22 uF 25 V 5 x 11 (LCSC C44583), or any 22 uF >= 10 V, 5 mm, 2 mm pitch |
+| 10 | 3 | 470nF | FG18X7R1H474KRT00 | node-board C3 | TDK 470 nF 50 V X7R, 2.5 mm pitch; watchdog timing |
 | 3 | 2 | 680uF 10V | EEU-FR1A681 | rgb-board C1 | Panasonic FR or any low-ESR 8 mm, 3.5 mm pitch |
 | 4 | 3 | 1N5819 | 1N5819 | node-board D1 | reverse-polarity block, upright |
-| 4 | 3 | BAT85 | BAT85 | node-board D3 | DATA clamp to 3.3 V, upright |
-| 26 | 23 | LED amber 3 mm | WP710A10YD | driver-board D5-D8; node-board D5 | Kingbright or any 3 mm amber |
-| 9 | 8 | LED green 3 mm | WP710A10GD | rgb-board D1; node-board D4,D6 | Kingbright or any 3 mm green |
-| 6 | 5 | LED red 3 mm (HV) | WP710A10ID | driver-board D9 | Kingbright or any 3 mm red |
+| 4 | 3 | BAT85 | BAT85S-TAP | node-board D3 | Vishay BAT85S; DATA clamp to 3.3 V, upright |
+| 26 | 23 | LED amber 3 mm | LTL-4251 | driver-board D5-D8; node-board D5 | Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow |
+| 9 | 8 | LED green 3 mm | 204-10SYGD/S530-E2 | rgb-board D1; node-board D4,D6 | Everlight green diffused 3 mm, or any 3 mm green |
+| 6 | 5 | LED red 3 mm (HV) | 204-10SDRD/S530-A3-L | driver-board D9 | Everlight red diffused 3 mm, or any 3 mm red |
 | 4 | 3 | P6KE18CA | P6KE18CA | node-board D2 | 18 V TVS: a 48 V lead clamps and trips the PTC |
 | 22 | 20 | UF4007 | UF4007 | driver-board D1-D4 | flyback, 1 A 1000 V ultrafast, mounted upright |
 | 11 | 10 | 5x20 fuse clip (2 per fuse) | 01110501Z | driver-board F1 | Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017) |
 | 17 | 15 | PTC 100 mA | MF-R010 | node-board F2-F6 | Bourns radial PTC, 0.1 A hold |
 | 3 | 2 | PTC 5 A hold | MF-RG500-0 | rgb-board F1 | Bourns, 16 V; verify hold vs strips (D-065) |
 | 4 | 3 | PTC 750 mA | MF-R075 | node-board F1 | Bourns radial PTC, 0.75 A hold |
-| 8 | 7 | 11-way 5.08 mm screw terminal | MKDS 1,5/11-5,08 | switch-board J2 | Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11) |
-| 7 | 6 | 1x22 female header | PPTC221LFBN-RC | node-board J1,J3 | Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall |
-| 2 | 1 | 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) | MKDS 1,5/ 6-5,08 | switch-board J3 | Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos |
-| 6 | 5 | 8-way 5.08 mm screw terminal | 1715789 | driver-board J4 | Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A |
+| 8 | 7 | 11-way 5.08 mm screw terminal | KF128-5.08-11P-KIT | switch-board J2 | three KF128-5.08-3P + one KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474953 + C474952), or any 5.08 mm 11-way |
+| 7 | 6 | 1x22 female header | HC-PM254-8.5H-1x22PZ | node-board J1,J3 | Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket ~8.5 mm tall |
+| 2 | 1 | 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) | KF128-5.08-6P-KIT | switch-board J3 | two KF128-5.08-3P interlocking screw blocks (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos |
+| 6 | 5 | 8-way 5.08 mm screw terminal | KF128-5.08-8P-KIT | driver-board J4 | four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A |
 | 9 | 8 | JST-SM 3-pin pigtail | JST-SM 3P pigtail | rgb-board J8-J11 | the mating half of the strip plug; solder to pads |
 | 52 | 47 | RJ45 8P8C | 54602-908LF | switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25 | Amphenol or equivalent, unshielded |
 | 3 | 2 | XT30 female (5 V OUT) | XT30UPB-F | rgb-board J3 | Amass, vertical PCB |
@@ -66,12 +66,12 @@ Left out for now (designed, not in this order): core-power-board, rails-board. T
 | 9 | 8 | 4x10k bussed | 4605X-101-103LF | driver-board RN1; node-board RN13 | Bourns SIP-5, pin 1 common |
 | 27 | 24 | 4x10k isolated | 4608X-102-103LF | node-board RN5-RN12 | Bourns SIP-8, 4 isolated |
 | 14 | 12 | 7x4.7k bussed | 4609X-101-472LF | node-board RN1-RN4 | Bourns SIP-8, pin 1 common |
-| 4 | 3 | DIP x4 (node number) | 78B04ST | node-board SW1 | CTS or any 4-way 2.54 mm DIP switch |
-| 14 | 12 | CD4021BE | CD4021BE | node-board U1-U4 | TI 8-stage shift register, runs at 12 V |
-| 4 | 3 | CD4538BE | CD14538BE | node-board U5 | TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog) |
+| 4 | 3 | DIP x4 (node number) | KH-BM2.54-4P | node-board SW1 | Kinghel 4-way DIP (LCSC C962226), or any 4-way 2.54 mm DIP switch |
+| 14 | 12 | CD4021BE | CD4021BE(XBLW) | node-board U1-U4 | XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V |
+| 4 | 3 | CD4538BE | TC4538BP(N,F) | node-board U5 | Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only) |
+| 4 | 3 | K7805-1000R3 | K7805-1000R3 | node-board U7 | K7805-1000R3 5 V 1 A SIP-3 buck (Mornsun, JETEKPS LCSC C5378004) or RECOM R-78E5.0-1.0: same pinout |
 | 4 | 3 | MCP2562-E/P | MCP2562-E/P | node-board U6 | Microchip CAN transceiver, 3.3 V logic side |
 | 11 | 10 | MIC4427YN | MIC4427YN | driver-board U1,U2 | Microchip dual non-inverting gate driver; TC4427ACPA fits too |
-| 4 | 3 | R-78E5.0-1.0 | R-78E5.0-1.0 | node-board U7 | RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint) |
 | 3 | 2 | SN74HCT241N | CD74HCT241E | rgb-board U1 | TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional |
 | 1 | 8 | Servo header 1x3 | PREC040SAAN-RC | rgb-board J4-J7 | cut from a 40-pin 2.54 mm strip (Buy = 40-pin strips) |
 

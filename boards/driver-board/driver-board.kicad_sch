@@ -5376,7 +5376,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5387,7 +5387,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6020,7 +6020,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 175.26 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6031,7 +6031,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 175.26 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6670,7 +6670,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 175.26 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6681,7 +6681,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 175.26 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6770,7 +6770,7 @@
 				)
 			)
 		)
-		(property "MPN" "1715789"
+		(property "MPN" "KF128-5.08-8P-KIT"
 			(at 250.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6781,7 +6781,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A"
+		(property "Note" "four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A"
 			(at 250.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7138,7 +7138,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 85.09 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7149,7 +7149,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 85.09 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8013,7 +8013,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 224.79 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8024,7 +8024,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 224.79 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8334,7 +8334,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 199.39 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8345,7 +8345,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 199.39 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8534,7 +8534,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8545,7 +8545,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8634,7 +8634,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1E100"
+		(property "MPN" "GR106M025D11RR0VH4FP0"
 			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8645,7 +8645,7 @@
 				)
 			)
 		)
-		(property "Note" "any 10 uF 25 V electrolytic, 2 mm pitch"
+		(property "Note" "CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch"
 			(at 69.85 139.7 0)
 			(hide yes)
 			(show_name no)

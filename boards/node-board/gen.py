@@ -31,33 +31,33 @@ R04 = ('Resistor_THT', 'R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical')
 def RES(v, mpn_v):
     return (R04, v, 'MFR-12FTF52-' + mpn_v, 'Yageo 1/6 W metal film, upright')
 RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', '54602-908LF', 'Amphenol or equivalent, unshielded')
-SOCK = (('Connector_PinSocket_2.54mm', 'PinSocket_1x22_P2.54mm_Vertical'), '1x22 female header', 'PPTC221LFBN-RC',
-        'Sullins or any 2.54 mm 22-way socket, ~8.5 mm tall')
+SOCK = (('Connector_PinSocket_2.54mm', 'PinSocket_1x22_P2.54mm_Vertical'), '1x22 female header', 'HC-PM254-8.5H-1x22PZ',
+        'Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket ~8.5 mm tall')
 XT = (('Connector_AMASS', 'AMASS_XT30UPB-M_1x02_P5.0mm_Vertical'), 'XT30 male (12 V IN)', 'XT30UPB-M', 'Amass vertical PCB')
-SR = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4021BE', 'CD4021BE', 'TI 8-stage shift register, runs at 12 V')
-MONO = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4538BE', 'CD14538BE', 'TI CD14538BE (TI name for the 4538) or onsemi MC14538BCPG; dual monostable (watchdog)')
+SR = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4021BE', 'CD4021BE(XBLW)', 'XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V')
+MONO = (('Package_DIP', 'DIP-16_W7.62mm'), 'CD4538BE', 'TC4538BP(N,F)', 'Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part only)')
 CAN = (('Package_DIP', 'DIP-8_W7.62mm'), 'MCP2562-E/P', 'MCP2562-E/P', 'Microchip CAN transceiver, 3.3 V logic side')
-REG = (('Converter_DCDC', 'Converter_DCDC_RECOM_R-78E-0.5_THT'), 'R-78E5.0-1.0', 'R-78E5.0-1.0',
-       'RECOM 5 V 1 A SIP-3 buck, 7-28 V in (verify the 1.0 A part on this footprint)')
+REG = (('Converter_DCDC', 'Converter_DCDC_RECOM_R-78E-0.5_THT'), 'K7805-1000R3', 'K7805-1000R3',
+       'K7805-1000R3 5 V 1 A SIP-3 buck (Mornsun, JETEKPS LCSC C5378004) or RECOM R-78E5.0-1.0: same pinout')
 RNPU = (('Resistor_THT', 'R_Array_SIP8'), '7x4.7k bussed', '4609X-101-472LF', 'Bourns SIP-8, pin 1 common')
 RNSER = (('Resistor_THT', 'R_Array_SIP8'), '4x10k isolated', '4608X-102-103LF', 'Bourns SIP-8, 4 isolated')
 RNDIP = (('Resistor_THT', 'R_Array_SIP5'), '4x10k bussed', '4605X-101-103LF', 'Bourns SIP-5, pin 1 common')
-DIPSW = (('Button_Switch_THT', 'SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm'), 'DIP x4 (node number)', '78B04ST',
-         'CTS or any 4-way 2.54 mm DIP switch')
+DIPSW = (('Button_Switch_THT', 'SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm'), 'DIP x4 (node number)', 'KH-BM2.54-4P',
+         'Kinghel 4-way DIP (LCSC C962226), or any 4-way 2.54 mm DIP switch')
 PNP = (('Package_TO_SOT_THT', 'TO-92_Inline'), 'BC327', 'BC327-40', 'PNP 800 mA, TO-92 C-B-E')
 NPN = (('Package_TO_SOT_THT', 'TO-92_Inline'), '2N3904', '2N3904', 'NPN, TO-92 E-B-C')
 PTC_EN = (('Capacitor_THT', 'C_Disc_D7.5mm_W2.5mm_P5.00mm'), 'PTC 100 mA', 'MF-R010', 'Bourns radial PTC, 0.1 A hold')
 PTC_IN = (('Capacitor_THT', 'C_Disc_D7.5mm_W2.5mm_P5.00mm'), 'PTC 750 mA', 'MF-R075', 'Bourns radial PTC, 0.75 A hold')
 SCHOT = (('Diode_THT', 'D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp'), '1N5819', '1N5819', 'reverse-polarity block, upright')
 TVS = (('Diode_THT', 'D_DO-15_P3.81mm_Vertical_AnodeUp'), 'P6KE18CA', 'P6KE18CA', '18 V TVS: a 48 V lead clamps and trips the PTC')
-CLAMP = (('Diode_THT', 'D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp'), 'BAT85', 'BAT85', 'DATA clamp to 3.3 V, upright')
-C100 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '100nF', 'K104K15X7RF5TL2', 'any 100 nF 50 V ceramic, 2.5 mm pitch')
-C470 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '470nF', 'K474K15X7RF53H5', 'watchdog timing, X7R 2.5 mm pitch')
+CLAMP = (('Diode_THT', 'D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp'), 'BAT85', 'BAT85S-TAP', 'Vishay BAT85S; DATA clamp to 3.3 V, upright')
+C100 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '100nF', '178MU0006', 'KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch')
+C470 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '470nF', 'FG18X7R1H474KRT00', 'TDK 470 nF 50 V X7R, 2.5 mm pitch; watchdog timing')
 CBIG = (('Capacitor_THT', 'CP_Radial_D6.3mm_P2.50mm'), '100uF 25V', 'EEU-FR1E101', 'any 100 uF 25 V electrolytic, 6.3 mm')
-COUT = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '22uF 10V', 'EEU-FR1A220', 'any 22 uF 10 V electrolytic, 5 mm')
+COUT = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '22uF 25V', 'KM226M025D11RR0VH2FP0', 'CX 22 uF 25 V 5 x 11 (LCSC C44583), or any 22 uF >= 10 V, 5 mm, 2 mm pitch')
 JMP = (('Connector_PinHeader_2.54mm', 'PinHeader_1x02_P2.54mm_Vertical'), 'jumper', 'PH1-02-UA', '2-pin header + shunt')
-LEDG = (('LED_THT', 'LED_D3.0mm'), 'LED green 3 mm', 'WP710A10GD', 'Kingbright or any 3 mm green')
-LEDA = (('LED_THT', 'LED_D3.0mm'), 'LED amber 3 mm', 'WP710A10YD', 'Kingbright or any 3 mm amber')
+LEDG = (('LED_THT', 'LED_D3.0mm'), 'LED green 3 mm', '204-10SYGD/S530-E2', 'Everlight green diffused 3 mm, or any 3 mm green')
+LEDA = (('LED_THT', 'LED_D3.0mm'), 'LED amber 3 mm', 'LTL-4251', 'Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow')
 
 F = lambda part: {'MPN': part[2], 'Note': part[3]}
 

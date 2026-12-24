@@ -49,6 +49,54 @@ lcsc:
     - - 4000
       - 0.0473
     url: https://www.lcsc.com/product-detail/C10193.html
+  C106522:
+    mpn: ERF1EM681G16OT
+    mfr: AISHI
+    package: Through Hole,D10xL16mm
+    desc: 680uF 25V Aluminum Electrolytic Capacitors Through Hole,D10xL16mm 5000hrs@105℃
+    stock: 69865
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.0856
+    - - 50
+      - 0.068
+    - - 250
+      - 0.056
+    - - 500
+      - 0.0494
+    - - 2500
+      - 0.0441
+    - - 5000
+      - 0.0415
+    url: https://www.lcsc.com/product-detail/C106522.html
+  C106670:
+    mpn: ERS1JM221G16OT
+    mfr: AISHI
+    package: Through Hole,D10xL16mm
+    desc: 220uF 63V Aluminum Electrolytic Capacitors Through Hole,D10xL16mm 7000hrs@105℃
+    stock: 97025
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.0831
+    - - 50
+      - 0.0652
+    - - 250
+      - 0.0559
+    - - 500
+      - 0.0483
+    - - 2500
+      - 0.0457
+    - - 5000
+      - 0.0439
+    url: https://www.lcsc.com/product-detail/C106670.html
   C108769:
     mpn: XT30UPB-F30.G.Y
     mfr: Changzhou Amass Elec
@@ -1016,6 +1064,30 @@ lcsc:
     - - 900
       - 0.5422
     url: https://www.lcsc.com/product-detail/C2650.html
+  C282397:
+    mpn: SB5100_AY_10001
+    mfr: PANJIT
+    package: DO-201AD
+    desc: Diode 100V 5A Through Hole DO-201AD
+    stock: 1705
+    moq: 5
+    mult: 5
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 5
+      - 0.1743
+    - - 50
+      - 0.1385
+    - - 150
+      - 0.1231
+    - - 1250
+      - 0.104
+    - - 2500
+      - 0.0954
+    - - 5000
+      - 0.0903
+    url: https://www.lcsc.com/product-detail/C282397.html
   C2847314:
     mpn: 54602-908LF
     mfr: Amphenol
@@ -1084,6 +1156,78 @@ lcsc:
     - - 1000
       - 0.2472
     url: https://www.lcsc.com/product-detail/C2906765.html
+  C2960393:
+    mpn: 35V470uF CD288
+    mfr: HRK
+    package: Through Hole,D10xL17mm
+    desc: 470uF 35V Aluminum Electrolytic Capacitors Through Hole,D10xL17mm
+    stock: 8870
+    moq: 10
+    mult: 10
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 10
+      - 0.0666
+    - - 100
+      - 0.0543
+    - - 500
+      - 0.0423
+    - - 1000
+      - 0.0377
+    - - 5000
+      - 0.034
+    - - 10000
+      - 0.0321
+    url: https://www.lcsc.com/product-detail/C2960393.html
+  C3094:
+    mpn: SR540
+    mfr: MDD(Microdiode Semiconductor)
+    package: DO-201AD
+    desc: Diode 40V 5A Through Hole DO-201AD
+    stock: 30
+    moq: 5
+    mult: 5
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1581
+    - - 50
+      - 0.1311
+    - - 200
+      - 0.0971
+    - - 400
+      - 0.0869
+    - - 2400
+      - 0.0788
+    - - 5000
+      - 0.0748
+    url: https://www.lcsc.com/product-detail/C3094.html
+  C326011:
+    mpn: SLT050125T330MUB
+    mfr: Sunltech
+    package: Through Hole
+    desc: '4A 33uH ±20% 32mΩ Toroidal inductor Through Hole Fixed Inductors '
+    stock: 1870
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.2339
+    - - 50
+      - 0.1924
+    - - 250
+      - 0.1747
+    - - 500
+      - 0.1569
+    - - 2500
+      - 0.1451
+    - - 5000
+      - 0.138
+    url: https://www.lcsc.com/product-detail/C326011.html
   C32710636:
     mpn: CD4538BE(LX)
     mfr: lingxingic
@@ -1274,6 +1418,50 @@ lcsc:
     - - 1500
       - 0.0044
     url: https://www.lcsc.com/product-detail/C3496321.html
+  C36491:
+    mpn: SR5100
+    mfr: MDD(Microdiode Semiconductor)
+    package: DO-201AD
+    desc: Diode 100V 5A Through Hole DO-201AD
+    stock: 21380
+    moq: 5
+    mult: 5
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1329
+    - - 50
+      - 0.121
+    - - 150
+      - 0.1151
+    - - 1000
+      - 0.084
+    - - 2000
+      - 0.0805
+    - - 5000
+      - 0.0787
+    url: https://www.lcsc.com/product-detail/C36491.html
+  C3721533:
+    mpn: ESMH800VNN103MA50U
+    mfr: NCC
+    package: Through Hole,D35xL52mm
+    desc: ±20% 80V 10000uF 25mΩ@120Hz Through Hole,D35xL52mm Aluminum Electrolytic Capacitors RoHS
+    stock: 0
+    moq: 1
+    mult: 1
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 1
+      - 3.339
+    - - 200
+      - 1.2922
+    - - 500
+      - 1.2478
+    - - 1000
+      - 1.224
+    url: https://www.lcsc.com/product-detail/C3721533.html
   C3761330:
     mpn: SL12 15004
     mfr: Ametherm
@@ -1294,6 +1482,30 @@ lcsc:
     - - 1000
       - 0.1488
     url: https://www.lcsc.com/product-detail/C3761330.html
+  C391692:
+    mpn: SB540_AY_10001
+    mfr: PANJIT
+    package: DO-201AD
+    desc: Diode 40V 5A Through Hole DO-201AD
+    stock: 800
+    moq: 5
+    mult: 5
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.1835
+    - - 50
+      - 0.1463
+    - - 150
+      - 0.1303
+    - - 1250
+      - 0.1104
+    - - 2500
+      - 0.1015
+    - - 5000
+      - 0.0962
+    url: https://www.lcsc.com/product-detail/C391692.html
   C407875:
     mpn: EEUFR1A681
     mfr: PANASONIC
@@ -1338,6 +1550,31 @@ lcsc:
     - - 20000
       - 0.0213
     url: https://www.lcsc.com/product-detail/C409438.html
+  C41361396:
+    mpn: LM2596T-ADJ(XBLW)
+    mfr: XBLW
+    package: TO-220-5L
+    desc: 150kHz Step-down type Adjustable 3A 1.23V~37V TO-220-5L Voltage Regulators - DC DC Switching Regulators
+      RoHS
+    stock: 2165
+    moq: 5
+    mult: 5
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.3565
+    - - 50
+      - 0.2836
+    - - 150
+      - 0.2524
+    - - 500
+      - 0.2134
+    - - 2000
+      - 0.1961
+    - - 5000
+      - 0.1857
+    url: https://www.lcsc.com/product-detail/C41361396.html
   C41376161:
     mpn: HC-PM254-8.5H-1x22PZ
     mfr: Hong Cheng
@@ -1452,6 +1689,30 @@ lcsc:
     - - 1000
       - 0.4665
     url: https://www.lcsc.com/product-detail/C428722.html
+  C434576:
+    mpn: LM2576HVT-ADJ
+    mfr: HGSEMI
+    package: TO-220-5
+    desc: Buck Switching Regulator IC Adjustable 1.2V~57V 1 Output 3A TO-220-5
+    stock: 418
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.1811
+    - - 10
+      - 0.9677
+    - - 50
+      - 0.8503
+    - - 100
+      - 0.718
+    - - 500
+      - 0.6584
+    - - 1000
+      - 0.6319
+    url: https://www.lcsc.com/product-detail/C434576.html
   C4355043:
     mpn: PREC040SAAN-RC
     mfr: Sullins
@@ -1496,6 +1757,74 @@ lcsc:
     - - 5000
       - 0.1004
     url: https://www.lcsc.com/product-detail/C445425.html
+  C44583:
+    mpn: KM226M025D11RR0VH2FP0
+    mfr: Chengx
+    package: Through Hole,D5xL11mm
+    desc: 22uF 25V Aluminum Electrolytic Capacitors Through Hole,D5xL11mm 1000hrs@105℃
+    stock: 19600
+    moq: 50
+    mult: 50
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 50
+      - 0.0181
+    - - 500
+      - 0.015
+    - - 2000
+      - 0.0098
+    - - 5000
+      - 0.0088
+    - - 25000
+      - 0.0079
+    - - 50000
+      - 0.0074
+    url: https://www.lcsc.com/product-detail/C44583.html
+  C4663:
+    mpn: 35*12*25
+    mfr: XSD
+    package: '-'
+    desc: Heat Sinks 35×12×25mm
+    stock: 6907
+    moq: 1
+    mult: 1
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.3178
+    - - 10
+      - 0.2963
+    - - 174
+      - 0.2798
+    - - 1044
+      - 0.2682
+    url: https://www.lcsc.com/product-detail/C4663.html
+  C474031:
+    mpn: B1212S-1WR3
+    mfr: HI-LINK
+    package: SIP,11.5x6mm
+    desc: '12V 10.8V~13.2V SIP,11.5x6mm DC DC Converters '
+    stock: 1285
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 1.1032
+    - - 10
+      - 0.8915
+    - - 43
+      - 0.7427
+    - - 86
+      - 0.6385
+    - - 516
+      - 0.5756
+    - - 989
+      - 0.5426
+    url: https://www.lcsc.com/product-detail/C474031.html
   C474952:
     mpn: KF128-5.08-2P-AA
     mfr: Cixi Kefa Elec
@@ -1568,6 +1897,26 @@ lcsc:
     - - 1000
       - 0.2382
     url: https://www.lcsc.com/product-detail/C480516.html
+  C49304875:
+    mpn: 220uF63V10x20GF
+    mfr: Econd
+    package: Through Hole,D10xL20mm
+    desc: '63V ±20% 220uF 160mΩ Through Hole,D10xL20mm Aluminum Electrolytic Capacitors '
+    stock: 250
+    moq: 5
+    mult: 5
+    packing: Bag-packed
+    status: normal
+    breaks:
+    - - 5
+      - 0.051
+    - - 50
+      - 0.0499
+    - - 300
+      - 0.0491
+    - - 600
+      - 0.0484
+    url: https://www.lcsc.com/product-detail/C49304875.html
   C5114343:
     mpn: EEU-FR1E101B
     mfr: PANASONIC
@@ -1667,6 +2016,30 @@ lcsc:
     - - 900
       - 2.4141
     url: https://www.lcsc.com/product-detail/C527398.html
+  C53468207:
+    mpn: LM2596T-ADJ(HG)
+    mfr: HGSEMI
+    package: TO-220-5
+    desc: '150kHz Step-down type Adjustable 1.23V~37V 3A TO-220-5 Voltage Regulators - DC DC Switching Regulators '
+    stock: 860
+    moq: 1
+    mult: 1
+    packing: Tube-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.4897
+    - - 10
+      - 0.3855
+    - - 50
+      - 0.3408
+    - - 100
+      - 0.2846
+    - - 500
+      - 0.2598
+    - - 1000
+      - 0.2449
+    url: https://www.lcsc.com/product-detail/C53468207.html
   C5378004:
     mpn: K7805-1000R3
     mfr: JETEKPS
@@ -1835,6 +2208,54 @@ lcsc:
     - - 5000
       - 0.0722
     url: https://www.lcsc.com/product-detail/C6001420.html
+  C601835:
+    mpn: MO2WS-4K7±5%-TT63
+    mfr: VO
+    package: Through Hole,D4.5xL11mm
+    desc: '4.7kΩ 2W 400V Metal Oxide Film Resistor ±350ppm/℃ ±5% Through Hole,D4.5xL11mm Through Hole Resistors '
+    stock: 920
+    moq: 20
+    mult: 20
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 20
+      - 0.0305
+    - - 200
+      - 0.024
+    - - 1000
+      - 0.0185
+    - - 2000
+      - 0.0164
+    - - 10000
+      - 0.0145
+    - - 20000
+      - 0.0135
+    url: https://www.lcsc.com/product-detail/C601835.html
+  C61347:
+    mpn: MOR02SJ0103A10
+    mfr: UNI-ROYAL
+    package: Through Hole,D4.5xL11.5mm
+    desc: '10kΩ 2W 350V Metal Oxide Film Resistor ±5% Through Hole,D4.5xL11.5mm Through Hole Resistors '
+    stock: 1080
+    moq: 20
+    mult: 20
+    packing: Tape & Reel (TR)
+    status: normal
+    breaks:
+    - - 20
+      - 0.0318
+    - - 200
+      - 0.0248
+    - - 1000
+      - 0.0209
+    - - 2000
+      - 0.0186
+    - - 10000
+      - 0.0165
+    - - 20000
+      - 0.0154
+    url: https://www.lcsc.com/product-detail/C61347.html
   C6358405:
     mpn: PPTC221LFBN-RC
     mfr: Sullins
@@ -1927,6 +2348,30 @@ lcsc:
     - - 1000
       - 0.7991
     url: https://www.lcsc.com/product-detail/C7165039.html
+  C724666:
+    mpn: ERS1KM102M35OT
+    mfr: AISHI
+    package: Through Hole,D18xL35mm
+    desc: 1000uF 100V Aluminum Electrolytic Capacitors Through Hole,D18xL35mm
+    stock: 14156
+    moq: 1
+    mult: 1
+    packing: Box-packed
+    status: normal
+    breaks:
+    - - 1
+      - 0.7333
+    - - 10
+      - 0.6075
+    - - 30
+      - 0.5198
+    - - 200
+      - 0.4486
+    - - 400
+      - 0.4254
+    - - 1000
+      - 0.4122
+    url: https://www.lcsc.com/product-detail/C724666.html
   C840659:
     mpn: 4609X-101-472LF
     mfr: BOURNS
@@ -2366,6 +2811,8 @@ digikey:
     - - 2592
       - 2.39825
     url: https://www.digikey.com/en/products/detail/bourns-inc/2200LL-221-H-RC/725984
+  220uF63V10x20GF:
+    error: not found
   2223-DS01C-254-S-04BE-ND:
     pn: 2223-DS01C-254-S-04BE-ND
     mpn: DS01C-254-S-04BE
@@ -2396,7 +2843,55 @@ digikey:
     - - 5000
       - 0.38812
     url: https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/DS01C-254-S-04BE/11310871
+  2725-B1212S-1WR3-ND:
+    pn: 2725-B1212S-1WR3-ND
+    mpn: B1212S-1WR3
+    mfr: Mornsun America, LLC
+    desc: DC DC CONVERTER 12V 1W
+    stock: 2248
+    moq: 43
+    mult: 1
+    packing: Tube
+    status: Not For New Designs
+    breaks:
+    - - 43
+      - 1.64791
+    url: https://www.digikey.com/en/products/detail/mornsun-america-llc/B1212S-1WR3/13968708
+  296-2040-5-ND:
+    pn: 296-2040-5-ND
+    mpn: CD4021BE
+    mfr: Texas Instruments
+    desc: IC SR PUSH-PULL 8-BIT 16-PDIP
+    stock: 2979
+    moq: 1
+    mult: 1
+    packing: Tube
+    status: Active
+    breaks:
+    - - 1
+      - 1.79
+    - - 10
+      - 1.318
+    - - 25
+      - 1.1988
+    - - 100
+      - 1.068
+    - - 250
+      - 1.00552
+    - - 500
+      - 0.96792
+    - - 1000
+      - 0.93694
+    - - 2500
+      - 0.90425
+    - - 5000
+      - 0.88455
+    url: https://www.digikey.com/en/products/detail/texas-instruments/CD4021BE/67261
   2N3904:
+    error: not found
+  35*12*25:
+    error: not found
+  35V470uF CD288:
     error: not found
   445-181252-ND:
     pn: 445-181252-ND
@@ -2572,6 +3067,60 @@ digikey:
     - - 2500
       - 0.44632
     url: https://www.digikey.com/en/products/detail/amphenol-cs-fci/54602-908LF/1001360
+  565-EKYB101ELL102MM40S-ND:
+    pn: 565-EKYB101ELL102MM40S-ND
+    mpn: EKYB101ELL102MM40S
+    mfr: Chemi-Con
+    desc: CAP ALUM 1000UF 20% 100V RADIAL
+    stock: 191
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 3.27
+    - - 10
+      - 2.193
+    - - 50
+      - 1.7434
+    - - 250
+      - 1.45044
+    - - 500
+      - 1.3582
+    - - 1000
+      - 1.28158
+    - - 2500
+      - 1.19987
+    - - 5000
+      - 1.15013
+    url: https://www.digikey.com/en/products/detail/chemi-con/EKYB101ELL102MM40S/4843840
+  565-ESMH800VNN103MA50U-ND:
+    pn: 565-ESMH800VNN103MA50U-ND
+    mpn: ESMH800VNN103MA50U
+    mfr: Chemi-Con
+    desc: CAP ALUM 10000UF 20% 80V SNAP TH
+    stock: 305
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 7.61
+    - - 10
+      - 5.336
+    - - 50
+      - 4.397
+    - - 200
+      - 3.8556
+    - - 600
+      - 3.54865
+    - - 1000
+      - 3.434
+    - - 2600
+      - 3.25755
+    url: https://www.digikey.com/en/products/detail/chemi-con/ESMH800VNN103MA50U/13250752
   576802B03900G:
     pn: HS365-ND
     mpn: 576802B03900G
@@ -2632,6 +3181,20 @@ digikey:
     - - 5019
       - 1.66651
     url: https://www.digikey.com/en/products/detail/grayhill-inc/78B04ST/726242
+  B1212S-1WR3:
+    pn: 2725-B1212S-1WR3-ND
+    mpn: B1212S-1WR3
+    mfr: Mornsun America, LLC
+    desc: DC DC CONVERTER 12V 1W
+    stock: 2248
+    moq: 43
+    mult: 1
+    packing: Tube
+    status: Not For New Designs
+    breaks:
+    - - 43
+      - 1.64791
+    url: https://www.digikey.com/en/products/detail/mornsun-america-llc/B1212S-1WR3/13968708
   BAT85:
     error: not found
   BAT85S-TAPCT-ND:
@@ -2870,10 +3433,72 @@ digikey:
     url: https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1V471/2433575
   EEU-FS1J221:
     error: not found
+  ERF1EM681G16OT:
+    error: not found
+  ERS1JM221G16OT:
+    error: not found
+  ERS1KM102M35OT:
+    error: not found
+  ESMH800VNN103MA50U:
+    pn: 565-ESMH800VNN103MA50U-ND
+    mpn: ESMH800VNN103MA50U
+    mfr: Chemi-Con
+    desc: CAP ALUM 10000UF 20% 80V SNAP TH
+    stock: 305
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 7.61
+    - - 10
+      - 5.336
+    - - 50
+      - 4.397
+    - - 200
+      - 3.8556
+    - - 600
+      - 3.54865
+    - - 1000
+      - 3.434
+    - - 2600
+      - 3.25755
+    url: https://www.digikey.com/en/products/detail/chemi-con/ESMH800VNN103MA50U/13250752
   GR106M025D11RR0VH4FP0:
     error: not found
   HC-PM254-8.5H-1x22PZ:
     error: not found
+  HS115-ND:
+    pn: HS115-ND
+    mpn: 507302B00000G
+    mfr: Boyd Laconia, LLC
+    desc: HEATSINK TO-220 2.5W LOW PROFILE
+    stock: 39515
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 0.38
+    - - 10
+      - 0.338
+    - - 25
+      - 0.3216
+    - - 50
+      - 0.31
+    - - 100
+      - 0.2987
+    - - 250
+      - 0.28456
+    - - 500
+      - 0.27428
+    - - 1000
+      - 0.26437
+    - - 5000
+      - 0.24976
+    url: https://www.digikey.com/en/products/detail/boyd-laconia-llc/507302B00000G/5849
   IRFB4110PBF:
     pn: 448-IRFB4110PBF-ND
     mpn: IRFB4110PBF
@@ -2964,6 +3589,8 @@ digikey:
     error: not found
   KH-BM2.54-4P:
     error: not found
+  KM226M025D11RR0VH2FP0:
+    error: not found
   LLS1K103MELC:
     pn: 493-14392-ND
     mpn: LLS1K103MELC
@@ -2988,6 +3615,8 @@ digikey:
     - - 1000
       - 5.45135
     url: https://www.digikey.com/en/products/detail/nichicon/LLS1K103MELC/2548907
+  LM2576HVT-ADJ:
+    error: not found
   LM2576HVT-ADJ/NOPB:
     pn: LM2576HVT-ADJ/NOPB-ND
     mpn: LM2576HVT-ADJ/NOPB
@@ -3014,6 +3643,10 @@ digikey:
     - - 1035
       - 5.30845
     url: https://www.digikey.com/en/products/detail/texas-instruments/LM2576HVT-ADJ-NOPB/212635
+  LM2596T-ADJ(HG):
+    error: not found
+  LM2596T-ADJ(XBLW):
+    error: not found
   LM2596T-ADJ/NOPB:
     pn: LM2596T-ADJ/NOPB-ND
     mpn: LM2596T-ADJ/NOPB
@@ -3072,6 +3705,36 @@ digikey:
     - - 25000
       - 0.11495
     url: https://www.digikey.com/en/products/detail/liteon/LTV-817-C/3199511
+  M8852-ND:
+    pn: M8852-ND
+    mpn: 2107-V-RC
+    mfr: Bourns Inc.
+    desc: FIXED IND 33UH 5A 29 MOHM TH
+    stock: 10
+    moq: 1
+    mult: 1
+    packing: Bulk
+    status: Active
+    breaks:
+    - - 1
+      - 3.02
+    - - 10
+      - 2.479
+    - - 25
+      - 2.2936
+    - - 50
+      - 2.1626
+    - - 154
+      - 1.96578
+    - - 308
+      - 1.85364
+    - - 616
+      - 1.74807
+    - - 1078
+      - 1.66734
+    - - 2618
+      - 1.54713
+    url: https://www.digikey.com/en/products/detail/bourns-inc/2107-V-RC/775391
   MCP2562-E/P:
     pn: MCP2562-E/P-ND
     mpn: MCP2562-E/P
@@ -3854,6 +4517,10 @@ digikey:
     error: not found
   MO-2W-4K7:
     error: not found
+  MO2WS-4K7±5%-TT63:
+    error: not found
+  MOR02SJ0103A10:
+    error: not found
   P6KE16A:
     error: not found
   P6KE18CA:
@@ -3968,13 +4635,79 @@ digikey:
     url: https://www.digikey.com/en/products/detail/recom-power/R-78E5-0-1-0/4930585
   R-RJ45S08P-A004:
     error: not found
+  RSMF2JT10K0CT-ND:
+    pn: RSMF2JT10K0CT-ND
+    mpn: RSMF2JT10K0
+    mfr: Stackpole Electronics Inc
+    desc: RES 10K OHM 5% 2W AXIAL
+    stock: 13887
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.18
+    - - 10
+      - 0.113
+    - - 25
+      - 0.0948
+    - - 50
+      - 0.0836
+    - - 100
+      - 0.0739
+    - - 250
+      - 0.06332
+    - - 500
+      - 0.05672
+    - - 1000
+      - 0.05109
+    url: https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RSMF2JT10K0/1694898
+  RSMF2JT4K70CT-ND:
+    pn: RSMF2JT4K70CT-ND
+    mpn: RSMF2JT4K70
+    mfr: Stackpole Electronics Inc
+    desc: RES 4.7K OHM 5% 2W AXIAL
+    stock: 3057
+    moq: 1
+    mult: 1
+    packing: Cut Tape (CT)
+    status: Active
+    breaks:
+    - - 1
+      - 0.18
+    - - 10
+      - 0.113
+    - - 25
+      - 0.0948
+    - - 50
+      - 0.0836
+    - - 100
+      - 0.0739
+    - - 250
+      - 0.06332
+    - - 500
+      - 0.05672
+    - - 1000
+      - 0.05109
+    url: https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RSMF2JT4K70/1694956
   SB5100:
     error: not found
+  SB5100_AY_10001:
+    error: not found
   SB540:
+    error: not found
+  SB540_AY_10001:
     error: not found
   SL12 15004:
     error: not found
   SL15 2R512:
+    error: not found
+  SLT050125T330MUB:
+    error: not found
+  SR5100:
+    error: not found
+  SR540:
     error: not found
   TC4427ACPA-ND:
     pn: TC4427ACPA-ND

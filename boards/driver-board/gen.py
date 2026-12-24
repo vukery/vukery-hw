@@ -35,12 +35,12 @@ RGPD = (R04, '10k', 'MFR-12FTF52-10K', 'Yageo 1/6 W, upright')
 RLED = (R04, '1k', 'MFR-12FTF52-1K', 'Yageo 1/6 W, upright')
 RHV = (('Resistor_THT', 'R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical'), '22k', 'MFR-25FBF52-22K', 'Yageo 1/4 W: 0.1 W at 48 V')
 RNIN = (('Resistor_THT', 'R_Array_SIP5'), '4x10k bussed', '4605X-101-103LF', 'Bourns SIP-5, pin 1 common')
-LEDA = (('LED_THT', 'LED_D3.0mm'), 'LED amber 3 mm', 'WP710A10YD', 'Kingbright or any 3 mm amber')
-LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm (HV)', 'WP710A10ID', 'Kingbright or any 3 mm red')
-C10 = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '10uF 25V', 'EEU-FR1E100', 'any 10 uF 25 V electrolytic, 2 mm pitch')
-C100 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '100nF', 'K104K15X7RF5TL2', 'any 100 nF 50 V ceramic, 2.5 mm pitch')
+LEDA = (('LED_THT', 'LED_D3.0mm'), 'LED amber 3 mm', 'LTL-4251', 'Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow')
+LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm (HV)', '204-10SDRD/S530-A3-L', 'Everlight red diffused 3 mm, or any 3 mm red')
+C10 = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '10uF 25V', 'GR106M025D11RR0VH4FP0', 'CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch')
+C100 = (('Capacitor_THT', 'C_Disc_D3.0mm_W1.6mm_P2.50mm'), '100nF', '178MU0006', 'KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch')
 TB = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal'), '8-way 5.08 mm screw terminal',
-      '1715789', 'Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A')
+      'KF128-5.08-8P-KIT', 'four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A')
 
 RJ_NETS = {'1': 'SIG1', '2': 'GND', '3': 'SIG2', '4': 'SIG3', '5': 'GND', '6': 'GND', '7': 'SIG4', '8': 'EN'}
 TB_NETS = {'1': 'VF', '2': 'OUT1', '3': 'VF', '4': 'OUT2', '5': 'VF', '6': 'OUT3', '7': 'VF', '8': 'OUT4'}

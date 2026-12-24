@@ -4059,7 +4059,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10GD"
+		(property "MPN" "204-10SYGD/S530-E2"
 			(at 110.49 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4070,7 +4070,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm green"
+		(property "Note" "Everlight green diffused 3 mm, or any 3 mm green"
 			(at 110.49 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6215,7 +6215,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 115.57 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6226,7 +6226,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 115.57 110.49 0)
 			(hide yes)
 			(show_name no)

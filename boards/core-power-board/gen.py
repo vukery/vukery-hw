@@ -40,34 +40,34 @@ FUSE = (('Fuse', 'Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1
         '01110501Z', 'Littelfuse 111 clips x2; 5x20 slow-blow fuse, value per machine')
 FUSE12 = (FUSE[0], '5x20 fuse clips', '01110501Z',
           'Littelfuse 111 clips x2; 5x20 slow-blow, value per the rails load (<= 10 A)')
-CAN = (('Capacitor_THT', 'CP_Radial_D35.0mm_P10.00mm_SnapIn'), '10000uF 80V', 'LLS1K103MELC',
-       'Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits')
-C1000 = (('Capacitor_THT', 'CP_Radial_D18.0mm_P7.50mm'), '1000uF 100V', 'UHE2A102MHD',
-         'any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch')
+CAN = (('Capacitor_THT', 'CP_Radial_D35.0mm_P10.00mm_SnapIn'), '10000uF 80V', 'ESMH800VNN103MA50U',
+       'Chemi-Con ESMH 35 x 50 mm snap-in (D-083); Nichicon LLS1K103MELC or Rubycon 80USG10000MEFCSN35X50 also fit')
+C1000 = (('Capacitor_THT', 'CP_Radial_D18.0mm_P7.50mm'), '1000uF 100V', 'ERS1KM102M35OT',
+         'AISHI 18 x 35 105 C (LCSC C724666), or any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch')
 C470 = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '470uF 25V', 'UHE1E471MPD', 'any 470 uF 25 V, 10 mm, 5 mm pitch')
-C10 = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '10uF 25V', 'EEU-FR1E100', 'any 10 uF 25 V electrolytic, 2 mm pitch')
+C10 = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '10uF 25V', 'GR106M025D11RR0VH4FP0', 'CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch')
 NTC_C = (('Varistor', 'RV_Disc_D15.5mm_W5mm_P7.5mm'), 'NTC 2.5R 12A', 'SL15 2R512',
          'Ametherm SL15 inrush limiter (coil bank); verify lead pitch')
 NTC_L = (('Varistor', 'RV_Disc_D12mm_W5mm_P7.5mm'), 'NTC 15R 4A', 'SL12 15004', 'Ametherm SL12 inrush limiter (logic); verify lead pitch')
 TVS48 = (('Diode_THT', 'D_DO-201AD_P12.70mm_Horizontal'), '1.5KE68A', '1.5KE68A', '58 V stand-off TVS, 1500 W, unidirectional')
 TVS12 = (('Diode_THT', 'D_DO-15_P5.08mm_Vertical_AnodeUp'), 'P6KE16A', 'P6KE16A', '13.6 V stand-off TVS, 600 W, upright')
-SCHOT = (('Diode_THT', 'D_DO-201AD_P12.70mm_Horizontal'), 'SB5100', 'SB5100', '5 A 100 V Schottky: catches the coil bus when Q1 opens')
+SCHOT = (('Diode_THT', 'D_DO-201AD_P12.70mm_Horizontal'), 'SB5100', 'SB5100_AY_10001', 'PANJIT SB5100 (or MDD SR5100), 5 A 100 V Schottky: catches the coil bus when Q1 opens')
 ZEN = (('Diode_THT', 'D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp'), '1N4744A', '1N4744A', '15 V zener, gate-source clamp, upright')
 Q = (('Package_TO_SOT_THT', 'TO-220-3_Vertical'), 'IRFB4110', 'IRFB4110PBF', 'Infineon 100 V 3.7 mOhm N-MOSFET, high side')
 ISO = (('Converter_DCDC', 'Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT'), 'TME 1212S', 'TME 1212S',
        'Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout')
 OPTO = (('Package_DIP', 'DIP-4_W7.62mm'), 'PC817C', 'LTV-817-C', 'Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too')
 R2W = (('Resistor_THT', 'R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical'), None, None, '2 W metal oxide, upright')
-R4K7 = (R2W[0], '4.7k 2W', 'MO-2W-4K7', 'bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min')
-R10K2 = (R2W[0], '10k 2W', 'MO-2W-10K', '2 W metal oxide, upright')
+R4K7 = (R2W[0], '4.7k 2W', 'MO2WS-4K7±5%-TT63', 'bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min')
+R10K2 = (R2W[0], '10k 2W', 'MOR02SJ0103A10', 'UNI-ROYAL 2 W metal oxide (or any 2 W), upright')
 R04 = ('Resistor_THT', 'R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical')
 R22K = (R04, '22k', 'MFR-25FBF52-22K', 'Yageo 1/4 W, upright: 0.1 W at 48 V')
 R10K = (R04, '10k', 'MFR-25FBF52-10K', 'Yageo 1/4 W, upright')
 R1K = (R04, '1k', 'MFR-25FBF52-1K', 'Yageo 1/4 W, upright')
 R2K2 = (R04, '2.2k', 'MFR-25FBF52-2K2', 'Yageo 1/4 W, upright')
 PTC = (('Capacitor_THT', 'C_Disc_D9.0mm_W2.5mm_P5.00mm'), 'PTC 1.1 A', 'MF-R110', 'Bourns radial PTC, 1.1 A hold, 30 V')
-LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm', 'WP710A10ID', 'Kingbright or any 3 mm red')
-LEDG = (('LED_THT', 'LED_D3.0mm'), 'LED green 3 mm', 'WP710A10GD', 'Kingbright or any 3 mm green')
+LEDR = (('LED_THT', 'LED_D3.0mm'), 'LED red 3 mm', '204-10SDRD/S530-A3-L', 'Everlight red diffused 3 mm, or any 3 mm red')
+LEDG = (('LED_THT', 'LED_D3.0mm'), 'LED green 3 mm', '204-10SYGD/S530-E2', 'Everlight green diffused 3 mm, or any 3 mm green')
 JMP = (('Connector_PinHeader_2.54mm', 'PinHeader_1x02_P2.54mm_Vertical'), 'jumper (no door switch)', 'PH1-02-UA', '2-pin header + shunt')
 
 PN = lambda m: {p: '/' + n for p, n in m.items()}

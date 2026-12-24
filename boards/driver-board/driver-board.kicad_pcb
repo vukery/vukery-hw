@@ -443,7 +443,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -454,7 +454,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -687,7 +687,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -698,7 +698,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3142,7 +3142,7 @@
 				)
 			)
 		)
-		(property "MPN" "K104K15X7RF5TL2"
+		(property "MPN" "178MU0006"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3153,7 +3153,7 @@
 				)
 			)
 		)
-		(property "Note" "any 100 nF 50 V ceramic, 2.5 mm pitch"
+		(property "Note" "KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5673,7 +5673,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FR1E100"
+		(property "MPN" "GR106M025D11RR0VH4FP0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5684,7 +5684,7 @@
 				)
 			)
 		)
-		(property "Note" "any 10 uF 25 V electrolytic, 2 mm pitch"
+		(property "Note" "CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7048,7 +7048,7 @@
 				)
 			)
 		)
-		(property "MPN" "1715789"
+		(property "MPN" "KF128-5.08-8P-KIT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7059,7 +7059,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions; rated >= 10 A"
+		(property "Note" "four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7970,7 +7970,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7981,7 +7981,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8214,7 +8214,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8225,7 +8225,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8642,7 +8642,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10YD"
+		(property "MPN" "LTL-4251"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8653,7 +8653,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm amber"
+		(property "Note" "Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10384,7 +10384,7 @@
 				)
 			)
 		)
-		(property "MPN" "WP710A10ID"
+		(property "MPN" "204-10SDRD/S530-A3-L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10395,7 +10395,7 @@
 				)
 			)
 		)
-		(property "Note" "Kingbright or any 3 mm red"
+		(property "Note" "Everlight red diffused 3 mm, or any 3 mm red"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)

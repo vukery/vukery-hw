@@ -62,7 +62,7 @@
     digikey: null
     dropin: 'yes'
     note: as designed
-  - kit:
+  - kit: &id001
     - mpn: KF128-5.08-2P-AA
       mfr: Cixi Kefa
       lcsc: C474952
@@ -74,6 +74,25 @@
     digikey: 102-6197-ND
     dropin: check
     note: one-piece 8-way, check pin row vs body
+178MU0006:
+  need: 100nF — KNSCHA 100 nF 50 V X7R (LCSC C5632430), or any 100 nF 50 V X7R, 2.5 mm pitch
+  footprint: C_Disc_D3.0mm_W1.6mm_P2.50mm
+  boards:
+  - driver-board
+  - node-board
+  - rgb-board
+  candidates:
+  - mpn: 178MU0006
+    mfr: KNSCHA
+    lcsc: C5632430
+    dropin: 'yes'
+    note: as designed
+  - mpn: K104K15X7RF5TL2
+    mfr: null
+    lcsc: C2167206
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 1N4744A:
   need: 1N4744A — 15 V zener, gate-source clamp, upright
   footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
@@ -110,6 +129,53 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: SLT050125T330MUB
+    mfr: Sunltech
+    lcsc: C326011
+    digikey: null
+    dropin: check
+    note: 33 uH 4 A toroid, 32 mOhm; footprint and lead spacing differ
+  - mpn: 2107-V-RC
+    mfr: Bourns
+    lcsc: null
+    digikey: M8852-ND
+    dropin: check
+    note: '33 uH 5 A vertical, 21.8 mm: footprint differs'
+204-10SDRD/S530-A3-L:
+  need: LED red 3 mm (HV) — Everlight red diffused 3 mm, or any 3 mm red
+  footprint: LED_D3.0mm
+  boards:
+  - driver-board
+  candidates:
+  - mpn: 204-10SDRD/S530-A3-L
+    mfr: Everlight
+    lcsc: C84774
+    dropin: 'yes'
+    note: as designed
+  - mpn: WP710A10ID
+    mfr: null
+    lcsc: C5831626
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+204-10SYGD/S530-E2:
+  need: LED green 3 mm — Everlight green diffused 3 mm, or any 3 mm green
+  footprint: LED_D3.0mm
+  boards:
+  - node-board
+  - rgb-board
+  candidates:
+  - mpn: 204-10SYGD/S530-E2
+    mfr: Everlight
+    lcsc: C409438
+    dropin: 'yes'
+    note: as designed
+  - mpn: WP710A10GD
+    mfr: null
+    lcsc: C6001420
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 2200LL-221-H-RC:
   need: 220uH 4.4A — Bourns 2200 series toroid, 220 uH, 4.4 A, 63 mOhm; verify lead pitch; nylon M3 screw + washer
     through the centre
@@ -209,6 +275,18 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: 507302B00000G
+    mfr: Boyd
+    lcsc: null
+    digikey: HS115-ND
+    dropin: 'no'
+    note: about 24 C/W, too weak for the 13.4 C/W the design needs
+  - mpn: 35*12*25
+    mfr: XSD
+    lcsc: C4663
+    digikey: null
+    dropin: check
+    note: 35 x 12 x 25 mm extrusion; check C/W and hole pattern
 54602-908LF:
   need: RJ45 8P8C — Amphenol or equivalent, unshielded
   footprint: RJ45_Amphenol_54602-x08_Horizontal
@@ -291,6 +369,24 @@ BAT85:
     digikey: BAT85S-TAPCT-ND
     dropin: 'yes'
     note: BAT85
+BAT85S-TAP:
+  need: BAT85 — Vishay BAT85S; DATA clamp to 3.3 V, upright
+  footprint: D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp
+  boards:
+  - node-board
+  candidates:
+  - mpn: BAT85S-TAP
+    mfr: Vishay
+    lcsc: C3312828
+    digikey: BAT85S-TAPCT-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: BAT85
+    mfr: null
+    lcsc: C9900186146
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 BC327-40:
   need: BC327 — PNP 800 mA, TO-92 C-B-E
   footprint: TO-92_Inline
@@ -342,6 +438,29 @@ CD4021BE:
     lcsc: C18723481
     dropin: check
     note: second source, 3-15 V (board runs it at 12 V)
+  - mpn: CD4021BE(LX)
+    mfr: lingxingic
+    lcsc: C22390237
+    dropin: check
+    note: clone brand, 3-15 V
+CD4021BE(XBLW):
+  need: CD4021BE — XBLW CD4021BE (LCSC C18723481) or TI CD4021BE; 8-stage shift register, runs at 12 V
+  footprint: DIP-16_W7.62mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: CD4021BE(XBLW)
+    mfr: XBLW
+    lcsc: C18723481
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+  - mpn: CD4021BE
+    mfr: TI
+    lcsc: C139390
+    digikey: 296-2040-5-ND
+    dropin: 'yes'
+    note: previous design part
   - mpn: CD4021BE(LX)
     mfr: lingxingic
     lcsc: C22390237
@@ -438,6 +557,12 @@ EEU-FR1V471:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: 35V470uF CD288
+    mfr: HRK
+    lcsc: C2960393
+    digikey: null
+    dropin: check
+    note: D10 x 17 5 mm pitch; ESR not given
 EEU-FS1J221:
   need: 220uF 63V low ESR — Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A
   footprint: CP_Radial_D12.5mm_P5.00mm
@@ -450,6 +575,108 @@ EEU-FS1J221:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: ERS1JM221G16OT
+    mfr: AISHI
+    lcsc: C106670
+    digikey: null
+    dropin: check
+    note: D10 x 16 5 mm pitch; ripple rating lower than FS
+  - mpn: 220uF63V10x20GF
+    mfr: Econd
+    lcsc: C49304875
+    digikey: null
+    dropin: check
+    note: 160 mOhm, 460 mA ripple
+ERF1EM681G16OT:
+  need: 680uF 25V low ESR — AISHI ERF 680 uF 25 V 10 x 16 (LCSC C106522), Nichicon UHE1C681MPD, or any low-ESR 680
+    uF >= 16 V, 10 mm, 5 mm pitch
+  footprint: CP_Radial_D10.0mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: ERF1EM681G16OT
+    mfr: null
+    lcsc: C106522
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+ERS1KM102M35OT:
+  need: 1000uF 100V — AISHI 18 x 35 105 C (LCSC C724666), or any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch
+  footprint: CP_Radial_D18.0mm_P7.50mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: ERS1KM102M35OT
+    mfr: null
+    lcsc: C724666
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+ESMH800VNN103MA50U:
+  need: 10000uF 80V — Chemi-Con ESMH 35 x 50 mm snap-in (D-083); Nichicon LLS1K103MELC or Rubycon 80USG10000MEFCSN35X50
+    also fit
+  footprint: CP_Radial_D35.0mm_P10.00mm_SnapIn
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: ESMH800VNN103MA50U
+    mfr: null
+    lcsc: C3721533
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+FG18X7R1H474KRT00:
+  need: 470nF — TDK 470 nF 50 V X7R, 2.5 mm pitch; watchdog timing
+  footprint: C_Disc_D3.0mm_W1.6mm_P2.50mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: FG18X7R1H474KRT00
+    mfr: TDK
+    digikey: 445-181252-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: K474K15X7RF53H5
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+GR106M025D11RR0VH4FP0:
+  need: 10uF 25V — CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch
+  footprint: CP_Radial_D5.0mm_P2.00mm
+  boards:
+  - driver-board
+  candidates:
+  - mpn: GR106M025D11RR0VH4FP0
+    mfr: CX
+    lcsc: C19576
+    dropin: 'yes'
+    note: as designed
+  - mpn: EEU-FR1E100
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+HC-PM254-8.5H-1x22PZ:
+  need: 1x22 female header — Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket
+    ~8.5 mm tall
+  footprint: PinSocket_1x22_P2.54mm_Vertical
+  boards:
+  - node-board
+  candidates:
+  - mpn: HC-PM254-8.5H-1x22PZ
+    mfr: Hong Cheng
+    lcsc: C41376161
+    dropin: 'yes'
+    note: as designed
+  - mpn: PPTC221LFBN-RC
+    mfr: null
+    lcsc: C6358405
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 IRFB4110PBF:
   need: IRFB4110 — Infineon 100 V 3.7 mOhm N-MOSFET, high side
   footprint: TO-220-3_Vertical
@@ -522,6 +749,142 @@ K474K15X7RF53H5:
     digikey: 445-181252-ND
     dropin: 'yes'
     note: 470 nF 50 V X7R, 2.5 mm
+K7805-1000R3:
+  need: 'K7805-1000R3 — K7805-1000R3 5 V 1 A SIP-3 buck (Mornsun, JETEKPS LCSC C5378004) or RECOM R-78E5.0-1.0:
+    same pinout'
+  footprint: Converter_DCDC_RECOM_R-78E-0.5_THT
+  boards:
+  - node-board
+  candidates:
+  - mpn: K7805-1000R3
+    mfr: JETEKPS
+    lcsc: C5378004
+    dropin: 'yes'
+    note: as designed
+  - mpn: R-78E5.0-1.0
+    mfr: null
+    lcsc: C22371890
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+  - mpn: K7805-1000R3
+    mfr: EVISUN
+    lcsc: C42163271
+    dropin: check
+    note: clone brand; 11.9 x 7.7 mm body
+KF128-5.08-11P-KIT:
+  need: 11-way 5.08 mm screw terminal — three KF128-5.08-3P + one KF128-5.08-2P interlocking screw blocks (Cixi
+    Kefa, LCSC C474953 + C474952), or any 5.08 mm 11-way
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal
+  boards:
+  - switch-board
+  candidates:
+  - kit: &id003
+    - mpn: KF128-5.08-3P-AA
+      mfr: Cixi Kefa
+      lcsc: C474953
+      qty: 3
+    - mpn: KF128-5.08-2P-AA
+      mfr: Cixi Kefa
+      lcsc: C474952
+      qty: 1
+    dropin: 'yes'
+    note: as designed
+    mpn: KF128-5.08-11P-KIT
+  - mpn: MKDS 1,5/11-5,08
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+KF128-5.08-6P-KIT:
+  need: 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) — two KF128-5.08-3P interlocking screw blocks
+    (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal
+  boards:
+  - switch-board
+  candidates:
+  - kit: &id002
+    - mpn: KF128-5.08-3P-AA
+      mfr: Cixi Kefa
+      lcsc: C474953
+      qty: 2
+    dropin: 'yes'
+    note: as designed
+    mpn: KF128-5.08-6P-KIT
+  - mpn: MKDS 1,5/ 6-5,08
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+KF128-5.08-8P-KIT:
+  need: 8-way 5.08 mm screw terminal — four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or
+    any 5.08 mm 8-way; rated >= 10 A
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal
+  boards:
+  - driver-board
+  candidates:
+  - kit: *id001
+    dropin: 'yes'
+    note: as designed
+    mpn: KF128-5.08-8P-KIT
+  - mpn: '1715789'
+    mfr: null
+    lcsc: C7165039
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+  - mpn: TB006-508-08BE
+    mfr: Same Sky
+    digikey: 102-6197-ND
+    dropin: check
+    note: one-piece 8-way, check pin row vs body
+KH-BM2.54-4P:
+  need: DIP x4 (node number) — Kinghel 4-way DIP (LCSC C962226), or any 4-way 2.54 mm DIP switch
+  footprint: SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: KH-BM2.54-4P
+    mfr: Kinghel
+    lcsc: C962226
+    dropin: 'yes'
+    note: as designed
+  - mpn: 78B04ST
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+  - mpn: DS01C-254-S-04BE
+    mfr: Same Sky
+    digikey: 2223-DS01C-254-S-04BE-ND
+    dropin: 'yes'
+    note: standard 4-way DIP
+  - mpn: 209-4LPST
+    mfr: CTS
+    digikey: CT2094LPST-ND
+    dropin: 'yes'
+    note: standard 4-way DIP
+KM226M025D11RR0VH2FP0:
+  need: 22uF 25V — CX 22 uF 25 V 5 x 11 (LCSC C44583), or any 22 uF >= 10 V, 5 mm, 2 mm pitch
+  footprint: CP_Radial_D5.0mm_P2.00mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: KM226M025D11RR0VH2FP0
+    mfr: null
+    lcsc: C44583
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+  - mpn: EEU-FR1A220
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 LLS1K103MELC:
   need: 10000uF 80V — Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits
   footprint: CP_Radial_D35.0mm_P10.00mm_SnapIn
@@ -534,6 +897,12 @@ LLS1K103MELC:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: ESMH800VNN103MA50U
+    mfr: Chemi-Con
+    lcsc: null
+    digikey: 565-ESMH800VNN103MA50U-ND
+    dropin: 'yes'
+    note: 35 mm snap-in, 10 mm pitch, 50 mm tall
 LM2576HVT-ADJ/NOPB:
   need: LM2576HVT-ADJ — TI LM2576HV, 60 V in, 3 A buck, 52 kHz; keep the 48 V supply <= 52 V
   footprint: TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
@@ -546,6 +915,12 @@ LM2576HVT-ADJ/NOPB:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: LM2576HVT-ADJ
+    mfr: HGSEMI
+    lcsc: C434576
+    digikey: null
+    dropin: check
+    note: 'clone, 60 V max; HANSCHIP part is 55 V max: too little margin at 48 V'
 LM2596T-ADJ/NOPB:
   need: LM2596T-ADJ — TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form
   footprint: TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
@@ -558,6 +933,36 @@ LM2596T-ADJ/NOPB:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: LM2596T-ADJ(XBLW)
+    mfr: XBLW
+    lcsc: C41361396
+    digikey: null
+    dropin: check
+    note: clone, 40 V max; on the 5 V LED rail
+  - mpn: LM2596T-ADJ(HG)
+    mfr: HGSEMI
+    lcsc: C53468207
+    digikey: null
+    dropin: check
+    note: clone
+LTL-4251:
+  need: LED amber 3 mm — Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow
+  footprint: LED_D3.0mm
+  boards:
+  - driver-board
+  - node-board
+  candidates:
+  - mpn: LTL-4251
+    mfr: Lite-On
+    digikey: 160-1961-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: WP710A10YD
+    mfr: null
+    lcsc: C5139867
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 LTV-817-C:
   need: PC817C — Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too
   footprint: DIP-4_W7.62mm
@@ -949,11 +1354,7 @@ MKDS 1,5/ 6-5,08:
     digikey: null
     dropin: 'yes'
     note: as designed
-  - kit:
-    - mpn: KF128-5.08-3P-AA
-      mfr: Cixi Kefa
-      lcsc: C474953
-      qty: 2
+  - kit: *id002
     dropin: check
     note: two interlocking 3-way blocks
 MKDS 1,5/11-5,08:
@@ -969,15 +1370,7 @@ MKDS 1,5/11-5,08:
     digikey: null
     dropin: 'yes'
     note: as designed
-  - kit:
-    - mpn: KF128-5.08-3P-AA
-      mfr: Cixi Kefa
-      lcsc: C474953
-      qty: 3
-    - mpn: KF128-5.08-2P-AA
-      mfr: Cixi Kefa
-      lcsc: C474952
-      qty: 1
+  - kit: *id003
     dropin: check
     note: 3+3+3+2 interlocking blocks
 MKDS 3/ 2-5,08:
@@ -1016,6 +1409,12 @@ MO-2W-10K:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: MOR02SJ0103A10
+    mfr: UNI-ROYAL
+    lcsc: C61347
+    digikey: RSMF2JT10K0CT-ND
+    dropin: 'yes'
+    note: 2 W metal oxide 4.5 x 11.5
 MO-2W-4K7:
   need: '4.7k 2W — bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min'
   footprint: R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical
@@ -1025,6 +1424,36 @@ MO-2W-4K7:
   - mpn: MO-2W-4K7
     mfr: null
     lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+  - mpn: MO2WS-4K7±5%-TT63
+    mfr: VO
+    lcsc: C601835
+    digikey: RSMF2JT4K70CT-ND
+    dropin: 'yes'
+    note: 2 W metal oxide 4.5 x 11
+MO2WS-4K7±5%-TT63:
+  need: '4.7k 2W — bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min'
+  footprint: R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MO2WS-4K7±5%-TT63
+    mfr: null
+    lcsc: C601835
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MOR02SJ0103A10:
+  need: 10k 2W — UNI-ROYAL 2 W metal oxide (or any 2 W), upright
+  footprint: R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: MOR02SJ0103A10
+    mfr: null
+    lcsc: C61347
     digikey: null
     dropin: 'yes'
     note: as designed
@@ -1142,6 +1571,31 @@ SB5100:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: SB5100_AY_10001
+    mfr: PANJIT
+    lcsc: C282397
+    digikey: null
+    dropin: 'yes'
+    note: DO-201AD
+  - mpn: SR5100
+    mfr: MDD
+    lcsc: C36491
+    digikey: null
+    dropin: 'yes'
+    note: DO-201AD, 21k in stock
+SB5100_AY_10001:
+  need: 'SB5100 — PANJIT SB5100 (or MDD SR5100), 5 A 100 V Schottky: catches the coil bus when Q1 opens'
+  footprint: D_DO-201AD_P12.70mm_Horizontal
+  boards:
+  - core-power-board
+  - rails-board
+  candidates:
+  - mpn: SB5100_AY_10001
+    mfr: null
+    lcsc: C282397
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 SB540:
   need: SB540 — 5 A 40 V Schottky catch diode, upright
   footprint: D_DO-201AD_P5.08mm_Vertical_AnodeUp
@@ -1151,6 +1605,30 @@ SB540:
   - mpn: SB540
     mfr: null
     lcsc: C177060
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+  - mpn: SB540_AY_10001
+    mfr: PANJIT
+    lcsc: C391692
+    digikey: null
+    dropin: 'yes'
+    note: DO-201AD
+  - mpn: SR540
+    mfr: MDD
+    lcsc: C3094
+    digikey: null
+    dropin: 'yes'
+    note: DO-201AD
+SB540_AY_10001:
+  need: SB540 — PANJIT SB540 (or MDD SR540), 5 A 40 V Schottky catch diode, upright
+  footprint: D_DO-201AD_P5.08mm_Vertical_AnodeUp
+  boards:
+  - rails-board
+  candidates:
+  - mpn: SB540_AY_10001
+    mfr: null
+    lcsc: C391692
     digikey: null
     dropin: 'yes'
     note: as designed
@@ -1178,6 +1656,29 @@ SL15 2R512:
     digikey: null
     dropin: 'yes'
     note: as designed
+TC4538BP(N,F):
+  need: 'CD4538BE — Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part
+    only)'
+  footprint: DIP-16_W7.62mm
+  boards:
+  - node-board
+  candidates:
+  - mpn: TC4538BP(N,F)
+    mfr: Toshiba
+    digikey: TC4538BP(NF)-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: CD14538BE
+    mfr: null
+    lcsc: C52457
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+  - mpn: CD4538BE(LX)
+    mfr: lingxingic
+    lcsc: C32710636
+    dropin: check
+    note: clone brand, 3-12 V (board runs it at 3.3 V)
 TME 1212S:
   need: 'TME 1212S — Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout'
   footprint: Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT
@@ -1190,6 +1691,18 @@ TME 1212S:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: B1212S-1WR3
+    mfr: Mornsun
+    lcsc: null
+    digikey: 2725-B1212S-1WR3-ND
+    dropin: check
+    note: same SIP-4 size; check pin order against TME before swapping
+  - mpn: B1212S-1WR3
+    mfr: HI-LINK
+    lcsc: C474031
+    digikey: null
+    dropin: check
+    note: clone of the Mornsun part
 UF4007:
   need: UF4007 — flyback, 1 A 1000 V ultrafast, mounted upright
   footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
@@ -1214,6 +1727,12 @@ UHE1C681MPD:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: ERF1EM681G16OT
+    mfr: AISHI
+    lcsc: C106522
+    digikey: null
+    dropin: 'yes'
+    note: 680 uF 25 V D10 x 16, 5 mm pitch, 5000 h
 UHE1E471MPD:
   need: 470uF 25V — any 470 uF 25 V, 10 mm, 5 mm pitch
   footprint: CP_Radial_D10.0mm_P5.00mm
@@ -1238,6 +1757,18 @@ UHE2A102MHD:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: ERS1KM102M35OT
+    mfr: AISHI
+    lcsc: C724666
+    digikey: null
+    dropin: 'yes'
+    note: D18 x 35, 7.5 mm pitch, 105 C
+  - mpn: EKYB101ELL102MM40S
+    mfr: Chemi-Con
+    lcsc: null
+    digikey: 565-EKYB101ELL102MM40S-ND
+    dropin: 'yes'
+    note: D18 x 40, 7.5 mm pitch
 WP710A10GD:
   need: LED green 3 mm — Kingbright or any 3 mm green
   footprint: LED_D3.0mm

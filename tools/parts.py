@@ -297,6 +297,10 @@ def cmd_fetch(args):
 
 # ---------------------------------------------------------------- costing
 
+# Skip an offer whose minimum order is over both MOQ_SKIP pieces and MOQ_TIMES x the need.
+MOQ_SKIP, MOQ_TIMES = 100, 20
+
+
 def cost(rec, qty):
     """Cheapest way to get at least qty from one vendor record: (qty to order, unit, extended) or None.
     Honours the minimum and the multiple, and buys up to a higher break when that costs less in total."""
@@ -304,6 +308,8 @@ def cost(rec, qty):
         return None
     moq, mult = max(1, rec.get('moq') or 1), max(1, rec.get('mult') or 1)
     breaks = sorted(rec['breaks'])
+    if max(moq, breaks[0][0]) > max(MOQ_SKIP, MOQ_TIMES * qty):
+        return None   # factory-order minimum (e.g. a 2,160-piece reel): not a real offer for this order
 
     def unit(q):
         u = breaks[0][1]
