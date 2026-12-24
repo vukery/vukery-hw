@@ -28,7 +28,9 @@ enum {
     VK_IDENT = 0x80, VK_MSG_SWITCH = 0x81, VK_MSG_SWITCHES = 0x82, VK_ACK = 0x83, VK_NAK = 0x84,
     VK_FAULT = 0x85, VK_STATUS = 0x86,
 };
-enum { VK_NAK_BODY = 1, VK_NAK_TYPE = 2, VK_NAK_UNCONFIGURED = 3, VK_NAK_NOT_ARMED = 4, VK_NAK_BUSY = 5 };
+enum { VK_NAK_BODY = 1, VK_NAK_TYPE = 2, VK_NAK_UNCONFIGURED = 3, VK_NAK_NOT_ARMED = 4, VK_NAK_BUSY = 5,
+       VK_NAK_WRONG_BOARD = 6 };
+#define VK_BOARD_ID_SLACK 8      /* ARM's board id may differ from the ADC reading by this much */
 enum { VK_F_HOST_LOST = 1, VK_F_CLIPPED = 2, VK_F_LOOP_OPEN = 3 };
 enum { VK_PORT_NONE = 0, VK_PORT_DRIVER = 1, VK_PORT_LEDS = 2, VK_PORT_SERVOS = 3 };
 
@@ -61,6 +63,7 @@ struct vk_node {
     uint16_t since_heartbeat;    /* ms */
     bool loop_closed;
     uint32_t ms;
+    uint32_t frames;             /* frames handled, for the RUN light's traffic blip */
     uint8_t wd_level;
 };
 

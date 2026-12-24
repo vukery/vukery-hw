@@ -27,3 +27,9 @@ OUT+ / OUT− chain it to the next switch board, E1 / E2 feed emitters through R
 - An opto's output goes on an ordinary SW terminal (collector to SW, emitter to G). Set its
   polarity in the config: trough optos usually read closed at rest, cabinet flipper optos the
   opposite.
+
+## Check on the bench
+
+- **Existing opto boards:** a machine's own opto boards, powered from 12 V or 5 V, read reliably
+  through the node's 4.7 kΩ pull-up and 10 kΩ series resistor (a weak opto may not pull the line
+  low enough), and never drive a line above 12 V.

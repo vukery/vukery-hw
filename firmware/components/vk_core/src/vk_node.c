@@ -73,6 +73,7 @@ static void coil_result(vk_node_t *n, uint8_t seq, int rc, uint8_t ch)
 
 void vk_node_handle(vk_node_t *n, const vk_msg_t *m)
 {
+    n->frames++;
     const uint8_t *b = m->body;
     uint8_t s = m->seq;
     int e;
@@ -88,6 +89,14 @@ void vk_node_handle(vk_node_t *n, const vk_msg_t *m)
         n->host_heard = true;
         return;
     case VK_ARM:
+        if (m->len != 2) {
+            nak(n, s, VK_NAK_BODY);
+            return;
+        }
+        if (b[0] != n->number || b[1] + VK_BOARD_ID_SLACK < n->board_id || b[1] > n->board_id + VK_BOARD_ID_SLACK) {
+            nak(n, s, VK_NAK_WRONG_BOARD);  /* config meant for another node or board: never arm */
+            return;
+        }
         if (!n->host_heard) {
             nak(n, s, VK_NAK_NOT_ARMED);
             return;

@@ -51,7 +51,7 @@ Status: **draft, v0**. Nothing is frozen until a node has driven real coils.
 |---|---|---|---|
 | 0x01 | `HELLO` | — | Node answers `IDENT`. Broadcast to find every node. |
 | 0x02 | `HEARTBEAT` | u16 host_ms | Broadcast, every ≤ 50 ms. |
-| 0x03 | `ARM` | — | Allows outputs after configuration (also clears `F_HOST_LOST`). |
+| 0x03 | `ARM` | u8 node, u8 board_id | Allows outputs after configuration (also clears `F_HOST_LOST`). Both must match the node's `IDENT` (board_id within ±8, the ADC's tolerance), or it answers `NAK E_WRONG_BOARD` and stays off, so a configuration meant for another node never runs. |
 | 0x04 | `DISARM` | — | Everything off, rules disarmed. |
 | 0x10 | `CONFIG_PORT` | u8 port (0–4 = P1–P5), u8 kind | kind: 0 none, 1 driver, 2 LED chains, 3 servos. |
 | 0x11 | `CONFIG_DRIVER` | u8 ch, u8 max_pulse_ms, u8 hold_max_power, u16 hold_max_ms, u16 rest_ms, u16 pwm_hz | ch = port × 4 + signal (0–19). Powers are 0–255 = 0–100 %. |
@@ -85,7 +85,7 @@ Configuration, coil and rule commands are answered with `ACK` or `NAK`. `HEARTBE
 | 0x81 | `SWITCH` | u8 sw, u8 state (1 = closed), u32 node_ms |
 | 0x82 | `SWITCHES` | u32 bitmap (bit n = switch n closed) |
 | 0x83 | `ACK` | — (seq echoed in byte 2) |
-| 0x84 | `NAK` | u8 code: 1 bad body, 2 unknown type, 3 `E_UNCONFIGURED`, 4 not armed, 5 busy |
+| 0x84 | `NAK` | u8 code: 1 bad body, 2 unknown type, 3 `E_UNCONFIGURED`, 4 not armed, 5 busy, 6 `E_WRONG_BOARD` |
 | 0x85 | `FAULT` | u8 code, u8 ch: 1 `F_HOST_LOST`, 2 `F_CLIPPED`, 3 `F_LOOP_OPEN` |
 | 0x86 | `STATUS` | u8 flags (bit 0 armed, 1 host heard, 2 loop closed), u32 node_ms |
 

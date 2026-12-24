@@ -62,3 +62,6 @@ P5 uses GPIO 43–46: outputs only (RGB or driver boards, never inputs).
   footprint says 22.86). Also check which header is J1 (3V3 … 5V): it goes on the front row.
 - The R-78E5.0-1.0 on the 0.5 A part's footprint; the BC327 and 2N3904 pinouts on TO-92 inline.
 - The MIC4427 input limit with its supply off (a driver board plugged into a switch jack).
+- **Wrong jacks:** every jack on every board is RJ45, so list what happens for each cable in each
+  wrong jack (switch, universal port and chain, on the node and on every other board). Anything
+  that puts 12 V, 48 V or EN where it can do damage gets fixed before ordering, not documented.

@@ -69,7 +69,9 @@ tap RESET, let go of BOOT, and run it again.
 - **Done:** protocol framing; every safety rule in PROTOCOL.md; drivers with pulse, pulse + hold,
   and hard limits; rules (pulse, pulse + hold, pulse with end-of-stroke cancel); switch debounce
   and events; the hardware watchdog toggle; node number from the DIP switch; board ID; USB;
-  reboot into the bootloader.
+  reboot into the bootloader; ARM must name this node and its board, or the node stays off.
+- **RUN light:** solid when armed, 2 Hz when the host is heard, 0.5 Hz when waiting for a host,
+  with a short blip for frames arriving.
 - **PWM:** a channel that may hold gets one of the ESP32-S3's 8 PWM channels (and one of 4
   frequencies). A ninth such channel is refused (`NAK busy`). A pulse-only channel is a plain pin,
   so its pulse is always at full power.

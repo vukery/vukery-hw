@@ -62,7 +62,12 @@ Build: `tools/build.sh core-power-board` (needs Freerouting).
 
 ## Check on the bench
 
-- Inrush: the 48 V supply must start into the bank through TH1 without shutting down.
+- Inrush: the 48 V supply must start into the bank through TH1 without shutting down. Choose a
+  supply that limits current or restarts by itself after an overload; one that latches off may
+  never start into the bank.
+- TH1 when cold: flipper strength in the first minutes after power-on, and the voltage drop
+  across TH1 during a flipper hit, cold and warm. If the coils are weak while it is cold, add a
+  bypass that shorts TH1 once the bank has charged.
 - Interlock: door open → coil outputs at 0 V within milliseconds; door closed → Q1 fully on
   (gate ~12 V above the source).
 - Q1 and TH1 temperature with both flippers held and a busy multiball.

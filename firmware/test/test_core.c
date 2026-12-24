@@ -46,7 +46,8 @@ static void setup(vk_node_t *n)
     uint8_t drv[9] = {0, 40, 64, 0xE8, 0x03, 50, 0, 0x10, 0x27};   /* hold 1000 ms, rest 50 ms, 10 kHz */
     msg(n, VK_CONFIG_DRIVER, 2, drv, 9);
     heartbeat(n);
-    msg(n, VK_ARM, 3, NULL, 0);
+    static const uint8_t arm[2] = {3, 1};             /* node 3, board id 1 */
+    msg(n, VK_ARM, 3, arm, 2);
     vk_node_tick(n, 0, true);                          /* first scan (all open) and the loop closed */
     nsent = 0;
 }
@@ -158,7 +159,8 @@ static void test_host_lost(void)
     uint8_t p[3] = {0, 10, 255};                       /* nothing fires until re-armed */
     msg(&n, VK_PULSE, 12, p, 3);
     CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_NOT_ARMED);
-    msg(&n, VK_ARM, 13, NULL, 0);                      /* and arming needs the host heard again */
+    uint8_t arm[2] = {3, 1};
+    msg(&n, VK_ARM, 13, arm, 2);                       /* and arming needs the host heard again */
     CHECK(last()->type == VK_NAK);
 }
 
@@ -290,6 +292,77 @@ static void test_hw_refuses(void)
     CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_UNCONFIGURED);
 }
 
+/* ---------------------------------------------------------------- ARM names the node and board */
+static void test_arm_identity(void)
+{
+    vk_node_t n;
+    setup(&n);
+    msg(&n, VK_DISARM, 40, NULL, 0);
+    heartbeat(&n);
+    uint8_t wrong_node[2] = {4, 1}, wrong_board[2] = {3, 1 + VK_BOARD_ID_SLACK + 1}, close[2] = {3, 0};
+    msg(&n, VK_ARM, 41, wrong_node, 2);
+    CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_WRONG_BOARD && !n.armed);
+    msg(&n, VK_ARM, 42, wrong_board, 2);
+    CHECK(last()->type == VK_NAK && last()->body[0] == VK_NAK_WRONG_BOARD && !n.armed);
+    msg(&n, VK_ARM, 43, NULL, 0);                      /* no body: refused */
+    CHECK(last()->type == VK_NAK && !n.armed);
+    msg(&n, VK_ARM, 44, close, 2);                     /* within the ADC slack: accepted */
+    CHECK(last()->type == VK_ACK && n.armed);
+}
+
+/* ---------------------------------------------------------------- a held rule's coil always releases */
+static void hold_flipper(vk_node_t *n)
+{
+    uint8_t r[8] = {0, VK_RULE_PULSE_HOLD, 4, 0, 30, 255, 40, VK_NO_SWITCH};
+    msg(n, VK_RULE_SET, 50, r, 8);
+    for (int i = 0; i < 60; i++) { heartbeat(n); ticks(n, 1, 1u << 4); }
+}
+
+static void test_stuck_on(void)
+{
+    vk_node_t n;
+    uint8_t all = 0xFF, port[2] = {0, VK_PORT_DRIVER};
+    uint8_t drv[9] = {0, 40, 64, 0xE8, 0x03, 50, 0, 0x10, 0x27};
+
+    setup(&n);                                         /* rule replaced while held */
+    hold_flipper(&n);
+    CHECK(vk_coil_out(&n.coils, 0) == 40);
+    uint8_t r2[8] = {0, VK_RULE_PULSE, 7, 0, 20, 255, 0, VK_NO_SWITCH};
+    msg(&n, VK_RULE_SET, 51, r2, 8);
+    ticks(&n, 1, 1u << 4);
+    CHECK(vk_coil_out(&n.coils, 0) == 0);
+
+    setup(&n);                                         /* every rule cleared while held */
+    hold_flipper(&n);
+    msg(&n, VK_RULE_CLEAR, 52, &all, 1);
+    ticks(&n, 1, 1u << 4);
+    CHECK(vk_coil_out(&n.coils, 0) == 0);
+
+    setup(&n);                                         /* its port set up again while held */
+    hold_flipper(&n);
+    msg(&n, VK_CONFIG_PORT, 53, port, 2);
+    ticks(&n, 1, 1u << 4);
+    CHECK(vk_coil_out(&n.coils, 0) == 0 && n.rules.r[0].kind == VK_RULE_NONE);
+
+    setup(&n);                                         /* its channel configured again while held */
+    hold_flipper(&n);
+    msg(&n, VK_CONFIG_DRIVER, 54, drv, 9);
+    ticks(&n, 1, 1u << 4);
+    CHECK(vk_coil_out(&n.coils, 0) == 0);
+    for (int i = 0; i < 200; i++) { heartbeat(&n); ticks(&n, 1, 1u << 4); }
+    CHECK(vk_coil_out(&n.coils, 0) == 0);              /* and the still-held switch doesn't refire it */
+
+    setup(&n);                                         /* disarmed mid-pulse: off at once */
+    uint8_t p[3] = {0, 40, 255};
+    msg(&n, VK_PULSE, 55, p, 3);
+    ticks(&n, 5, 0);
+    CHECK(vk_coil_out(&n.coils, 0) == 255);
+    msg(&n, VK_DISARM, 56, NULL, 0);
+    CHECK(vk_coil_out(&n.coils, 0) == 0);              /* before the next tick */
+    ticks(&n, 1, 0);
+    CHECK(vk_coil_out(&n.coils, 0) == 0);
+}
+
 /* ---------------------------------------------------------------- misc */
 static void test_misc(void)
 {
@@ -319,6 +392,8 @@ int main(void)
     test_loop();
     test_switches();
     test_hw_refuses();
+    test_arm_identity();
+    test_stuck_on();
     test_misc();
     printf("%d checks, %d failed\n", checks, fails);
     return fails != 0;

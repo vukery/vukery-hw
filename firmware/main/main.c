@@ -230,8 +230,19 @@ static void control_task(void *arg)
         apply_outputs();
         gpio_set_level(PIN_WATCHDOG, node.wd_level);
 
-        uint32_t t = node.ms;             /* RUN: solid armed; 2 Hz host heard; 0.5 Hz waiting */
-        gpio_set_level(PIN_RUN, node.armed ? 1 : node.host_heard ? (t / 250) & 1 : (t / 1000) & 1);
+        /* RUN: solid when armed, 2 Hz when the host is heard, 0.5 Hz when waiting; a 15 ms dark
+         * blip on top for frames received, at most every 100 ms, so traffic is visible */
+        static uint32_t seen, blip_until, next_blip;
+        uint32_t t = node.ms;
+        if (node.frames != seen) {
+            seen = node.frames;
+            if (t >= next_blip) {
+                blip_until = t + 15;
+                next_blip = t + 100;
+            }
+        }
+        int run = node.armed ? 1 : node.host_heard ? (t / 250) & 1 : (t / 1000) & 1;
+        gpio_set_level(PIN_RUN, t < blip_until ? !run : run);
 
         if (reboot_mode >= 0 && !node.armed) {
             vk_node_disarm(&node);
