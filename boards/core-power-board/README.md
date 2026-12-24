@@ -53,8 +53,10 @@ Build: `tools/build.sh core-power-board` (needs Freerouting).
 
 ## Check before ordering
 
-- NTC part numbers and lead pitch (SL15 2R512, SL12 15004 assumed on 7.5 mm).
-- TME 1212S pinout (1 GND, 2 +Vin, 3 −Vout, 4 +Vout) against Traco's datasheet.
+- NTC lead pitch: SL152R509 and SL12 15004 have 7.8 mm leads on 7.5 mm footprints (bend to fit). SL152R509 is
+  2.5 Ω, 9 A, 40 J; the coil bank's power-on charge is about 29 J.
+- TME 1212S pinout (1 GND, 2 +Vin, 3 −Vout, 4 +Vout) against Traco's datasheet. Mornsun B1212S-1WR3 has the same
+  pinout per its datasheet but DigiKey sells it only in tubes of 43.
 - XT60 and XT30 vertical parts against the Amass footprints.
 - Coil-bank can datasheet: 10 mm snap-in pitch, ripple rating (D-083).
 

@@ -2,7 +2,7 @@
 
 48 V in twice (COIL IN, LOGIC IN), each with a fuse, TVS and NTC inrush limiter. The coil bank
 (2 x 10,000 uF 80 V, D-083) feeds a high-side N-MOSFET that only conducts while the coin door is
-closed (opto + isolated TME 1212S gate supply); a second opto gives a COIL ON contact for a switch
+closed (opto + isolated 1 W 12 V gate supply); a second opto gives a COIL ON contact for a switch
 input. Two fused XT60 coil outputs. The logic input charges a small bank and goes out to a
 48 -> 12 V module; the module's 12 V (or the owner's own 12 V) comes back and is shared out:
 3 XT30 node feeds and a 12 V terminal on PTCs, and a 5x20-fused XT60 to the rails board.
@@ -26,13 +26,13 @@ A = lambda x, y: (OX + x, OY + y)
 
 # ------------------------------------------------------------------ parts (footprint, value, MPN, note)
 TB_BIG = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal'), '2-way 5.08 mm terminal, 24 A',
-          'MKDS 3/ 2-5,08', 'Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent')
+          '1711725', 'Phoenix MKDS 3/ 2-5,08 (order no. 1711725; 24 A, 2.5 mm2) or equivalent')
 TB_GND = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal'), '3-way 5.08 mm terminal, 24 A',
-          'MKDS 3/ 3-5,08', 'Phoenix MKDS 3; the machine ground point')
+          '1711738', 'Phoenix MKDS 3/ 3-5,08 (order no. 1711738); the machine ground point')
 TB2 = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal'), '2-way 5.08 mm terminal',
        '1715721', 'Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm')
 TB4 = (('TerminalBlock_Phoenix', 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal'), '4-way 5.08 mm terminal',
-       'MKDS 1,5/ 4-5,08', 'Phoenix or any 5.08 mm, rated >= 13 A')
+       '1715747', 'Phoenix MKDS 1,5/ 4-5,08 (order no. 1715747) or any 5.08 mm, rated >= 13 A')
 XT60F = (('Connector_AMASS', 'AMASS_XT60-F_1x02_P7.20mm_Vertical'), 'XT60 female (OUT)', 'XT60PW-F',
          'Amass vertical PCB; verify the part matches the footprint')
 XT30F = (('Connector_AMASS', 'AMASS_XT30UPB-F_1x02_P5.0mm_Vertical'), 'XT30 female (12 V OUT)', 'XT30UPB-F', 'Amass vertical PCB')
@@ -46,8 +46,8 @@ C1000 = (('Capacitor_THT', 'CP_Radial_D18.0mm_P7.50mm'), '1000uF 100V', 'ERS1KM1
          'AISHI 18 x 35 105 C (LCSC C724666), or any 1000 uF >= 80 V, 18 mm, 7.5 mm pitch')
 C470 = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '470uF 25V', 'UHE1E471MPD', 'any 470 uF 25 V, 10 mm, 5 mm pitch')
 C10 = (('Capacitor_THT', 'CP_Radial_D5.0mm_P2.00mm'), '10uF 25V', 'GR106M025D11RR0VH4FP0', 'CX 10 uF 25 V 5 x 11 (LCSC C19576), or any 10 uF 25 V, 5 mm, 2 mm pitch')
-NTC_C = (('Varistor', 'RV_Disc_D15.5mm_W5mm_P7.5mm'), 'NTC 2.5R 12A', 'SL15 2R512',
-         'Ametherm SL15 inrush limiter (coil bank); verify lead pitch')
+NTC_C = (('Varistor', 'RV_Disc_D16.5mm_W6.7mm_P7.5mm'), 'NTC 2.5R 9A', 'SL152R509',
+         'Vishay Ametherm SL15 2.5 ohm 9 A 40 J, 16 mm (coil bank inrush ~29 J); leads 7.8 mm, bend to 7.5')
 NTC_L = (('Varistor', 'RV_Disc_D12mm_W5mm_P7.5mm'), 'NTC 15R 4A', 'SL12 15004', 'Ametherm SL12 inrush limiter (logic); verify lead pitch')
 TVS48 = (('Diode_THT', 'D_DO-201AD_P12.70mm_Horizontal'), '1.5KE68A', '1.5KE68A', '58 V stand-off TVS, 1500 W, unidirectional')
 TVS12 = (('Diode_THT', 'D_DO-15_P5.08mm_Vertical_AnodeUp'), 'P6KE16A', 'P6KE16A', '13.6 V stand-off TVS, 600 W, upright')
@@ -55,7 +55,7 @@ SCHOT = (('Diode_THT', 'D_DO-201AD_P12.70mm_Horizontal'), 'SB5100', 'SB5100_AY_1
 ZEN = (('Diode_THT', 'D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp'), '1N4744A', '1N4744A', '15 V zener, gate-source clamp, upright')
 Q = (('Package_TO_SOT_THT', 'TO-220-3_Vertical'), 'IRFB4110', 'IRFB4110PBF', 'Infineon 100 V 3.7 mOhm N-MOSFET, high side')
 ISO = (('Converter_DCDC', 'Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT'), 'TME 1212S', 'TME 1212S',
-       'Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout')
+       'Traco (or Murata MEE1S1212SC; Mornsun B1212S-1WR3 in 43s) 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout')
 OPTO = (('Package_DIP', 'DIP-4_W7.62mm'), 'PC817C', 'LTV-817-C', 'Lite-On LTV-817-C (rank C, CTR 200-400 %); Sharp PC817 rank C fits too')
 R2W = (('Resistor_THT', 'R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical'), None, None, '2 W metal oxide, upright')
 R4K7 = (R2W[0], '4.7k 2W', 'MO2WS-4K7±5%-TT63', 'bleeder: 0.5 W at 48 V, bank below 5 V in ~4 min')
@@ -194,7 +194,7 @@ box('F3', 75.8, 27.8)
 # coil input row (terminal on the left edge)
 box('J1', 0.3, 38.5, 270)
 box('F1', 13.2, 38.2)
-box('TH1', 37.3, 38.2)
+box('TH1', 36.75, 38.2)   # 17.0 mm courtyard between F1 (ends 36.58) and Q1 (54.0)
 box('D1', 13.2, 46.6)
 box('R1', 30.2, 46.6)
 box('R2', 39.8, 46.6)

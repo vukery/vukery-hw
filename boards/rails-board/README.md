@@ -21,7 +21,7 @@ Build: `tools/build.sh rails-board` (needs Freerouting).
   P6KE56A TVS and a red **48 V** light. **Keep the supply at 52 V or less:** U4 is rated 60 V in.
 - **Bays A, B, C (from 12 V):** LM2596T-ADJ (TI, or onsemi LM2596TVADJG), 150 kHz, about 3 A.
   Each has a 470 µF low-ESR input capacitor under the regulator's pins, an SB540 catch diode, a
-  33 µH toroid (Bourns 2000-330-H, 3.5 A), 680 µF low-ESR output and a clip heatsink (Aavid
+  33 µH toroid (Bourns 2000-330-V, 3.5 A, mounted upright), 680 µF low-ESR output and a clip heatsink (Aavid
   576802, 27 °C/W). The regulator tab is GND, so the heatsinks are GND too.
 - **Bay D (from 48 V):** LM2576HVT-ADJ, 52 kHz, about 3 A at 24 V. 220 µF 63 V input, SB5100 catch
   diode, **220 µH toroid (Bourns 2200LL-221-H, 4.4 A) in the middle of the board**, 470 µF 35 V

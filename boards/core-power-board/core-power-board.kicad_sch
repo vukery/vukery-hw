@@ -5730,7 +5730,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 3/ 2-5,08"
+		(property "MPN" "1711725"
 			(at 30.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5741,7 +5741,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent"
+		(property "Note" "Phoenix MKDS 3/ 2-5,08 (order no. 1711725; 24 A, 2.5 mm2) or equivalent"
 			(at 30.48 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6144,7 +6144,7 @@
 				)
 			)
 		)
-		(property "Value" "NTC 2.5R 12A"
+		(property "Value" "NTC 2.5R 9A"
 			(at 119.38 46.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6154,7 +6154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Varistor:RV_Disc_D15.5mm_W5mm_P7.5mm"
+		(property "Footprint" "Varistor:RV_Disc_D16.5mm_W6.7mm_P7.5mm"
 			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6186,7 +6186,7 @@
 				)
 			)
 		)
-		(property "MPN" "SL15 2R512"
+		(property "MPN" "SL152R509"
 			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6197,7 +6197,7 @@
 				)
 			)
 		)
-		(property "Note" "Ametherm SL15 inrush limiter (coil bank); verify lead pitch"
+		(property "Note" "Vishay Ametherm SL15 2.5 ohm 9 A 40 J, 16 mm (coil bank inrush ~29 J); leads 7.8 mm, bend to 7.5"
 			(at 119.38 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6286,7 +6286,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 1,5/ 4-5,08"
+		(property "MPN" "1715747"
 			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6297,7 +6297,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix or any 5.08 mm, rated >= 13 A"
+		(property "Note" "Phoenix MKDS 1,5/ 4-5,08 (order no. 1715747) or any 5.08 mm, rated >= 13 A"
 			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6692,7 +6692,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 3/ 3-5,08"
+		(property "MPN" "1711738"
 			(at 30.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -6703,7 +6703,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 3; the machine ground point"
+		(property "Note" "Phoenix MKDS 3/ 3-5,08 (order no. 1711738); the machine ground point"
 			(at 30.48 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -7467,7 +7467,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKDS 3/ 2-5,08"
+		(property "MPN" "1711725"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7478,7 +7478,7 @@
 				)
 			)
 		)
-		(property "Note" "Phoenix MKDS 3 (24 A, 2.5 mm2) or equivalent"
+		(property "Note" "Phoenix MKDS 3/ 2-5,08 (order no. 1711725; 24 A, 2.5 mm2) or equivalent"
 			(at 149.86 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10597,7 +10597,7 @@
 				)
 			)
 		)
-		(property "Note" "Traco 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout"
+		(property "Note" "Traco (or Murata MEE1S1212SC; Mornsun B1212S-1WR3 in 43s) 1 W isolated 12 -> 12 V, SIP-4: 1 GND, 2 +Vin, 3 -Vout, 4 +Vout"
 			(at 59.69 59.69 0)
 			(hide yes)
 			(show_name no)

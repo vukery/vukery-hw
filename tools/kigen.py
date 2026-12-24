@@ -11,6 +11,13 @@ import json, os, re, subprocess, uuid
 KICAD = '/Applications/KiCad/KiCad.app/Contents'
 SYMLIB = KICAD + '/SharedSupport/symbols/'
 FPLIB = KICAD + '/SharedSupport/footprints/'
+# the project's own footprints (lib/<name>.pretty), for parts KiCad's library lacks
+LOCAL_FPLIB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib')
+
+
+def fplib_dir(lib):
+    local = os.path.join(LOCAL_FPLIB, lib + '.pretty')
+    return local if os.path.isdir(local) else FPLIB + lib + '.pretty'
 
 # ---------------------------------------------------------------- shared mechanics (D-068)
 HOLE_INSET = 4.0          # hole centres 4 mm in from each edge: 67 × 42 mm on a 75 × 50 board (D-075)
@@ -179,8 +186,12 @@ def lib_tables(folder, sym_libs, fp_libs):
     open(os.path.join(folder, 'sym-lib-table'), 'w').write('(sym_lib_table (version 7)\n' + ''.join(
         '  (lib (name "%s") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/%s.kicad_sym") (options "") (descr ""))\n' % (l, l)
         for l in sym_libs) + ')\n')
+    def uri(l):
+        if os.path.isdir(os.path.join(LOCAL_FPLIB, l + '.pretty')):
+            return '${KIPRJMOD}/../../lib/%s.pretty' % l
+        return '${KICAD10_FOOTPRINT_DIR}/%s.pretty' % l
     open(os.path.join(folder, 'fp-lib-table'), 'w').write('(fp_lib_table (version 7)\n' + ''.join(
-        '  (lib (name "%s") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/%s.pretty") (options "") (descr ""))\n' % (l, l)
+        '  (lib (name "%s") (type "KiCad") (uri "%s") (options "") (descr ""))\n' % (l, uri(l))
         for l in fp_libs) + ')\n')
 
 
@@ -245,7 +256,7 @@ def board_helpers(pcbnew):
         return out
 
     def place(b, lib, name, ref, value, x, y, rot=0, path=None, sch_file=None, pad_nets=None, netmap=None, fields=None):
-        fp = pcbnew.FootprintLoad(FPLIB + lib + '.pretty', name)
+        fp = pcbnew.FootprintLoad(fplib_dir(lib), name)
         fp.SetFPID(pcbnew.LIB_ID(lib, name))
         fp.SetReference(ref); fp.SetValue(value)
         for k, v in (fields or {}).items():

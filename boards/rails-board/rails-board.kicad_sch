@@ -5077,7 +5077,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM2596T-ADJ/NOPB"
+		(property "MPN" "LM2596TVADJG"
 			(at 160.02 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5088,7 +5088,7 @@
 				)
 			)
 		)
-		(property "Note" "TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form"
+		(property "Note" "onsemi LM2596TVADJG (vertical, staggered leads) or TI LM2596T-ADJ/NOPB; 3 A buck, 150 kHz; verify lead form"
 			(at 160.02 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5351,7 +5351,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Horizontal_D17.3mm_P15.24mm_Bourns_2000"
+		(property "Footprint" "vukery:L_Toroid_Vertical_L17.3mm_W10.4mm_P7.37mm_Bourns_2000"
 			(at 55.88 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5383,7 +5383,7 @@
 				)
 			)
 		)
-		(property "MPN" "2000-330-H-RC"
+		(property "MPN" "2000-330-V-RC"
 			(at 55.88 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5394,7 +5394,7 @@
 				)
 			)
 		)
-		(property "Note" "Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm"
+		(property "Note" "Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm, vertical mount (the -H horizontal part is factory-order only)"
 			(at 55.88 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5851,7 +5851,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Horizontal_D17.3mm_P15.24mm_Bourns_2000"
+		(property "Footprint" "vukery:L_Toroid_Vertical_L17.3mm_W10.4mm_P7.37mm_Bourns_2000"
 			(at 212.09 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5883,7 +5883,7 @@
 				)
 			)
 		)
-		(property "MPN" "2000-330-H-RC"
+		(property "MPN" "2000-330-V-RC"
 			(at 212.09 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5894,7 +5894,7 @@
 				)
 			)
 		)
-		(property "Note" "Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm"
+		(property "Note" "Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm, vertical mount (the -H horizontal part is factory-order only)"
 			(at 212.09 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6374,7 +6374,7 @@
 				)
 			)
 		)
-		(property "MPN" "MFR-25FBF52-4K7"
+		(property "MPN" "MFR25SFTF52-4K7"
 			(at 82.55 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -6674,7 +6674,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM2596T-ADJ/NOPB"
+		(property "MPN" "LM2596TVADJG"
 			(at 264.16 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6685,7 +6685,7 @@
 				)
 			)
 		)
-		(property "Note" "TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form"
+		(property "Note" "onsemi LM2596TVADJG (vertical, staggered leads) or TI LM2596T-ADJ/NOPB; 3 A buck, 150 kHz; verify lead form"
 			(at 264.16 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8364,7 +8364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_Toroid_Horizontal_D17.3mm_P15.24mm_Bourns_2000"
+		(property "Footprint" "vukery:L_Toroid_Vertical_L17.3mm_W10.4mm_P7.37mm_Bourns_2000"
 			(at 134.62 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8396,7 +8396,7 @@
 				)
 			)
 		)
-		(property "MPN" "2000-330-H-RC"
+		(property "MPN" "2000-330-V-RC"
 			(at 134.62 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8407,7 +8407,7 @@
 				)
 			)
 		)
-		(property "Note" "Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm"
+		(property "Note" "Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm, vertical mount (the -H horizontal part is factory-order only)"
 			(at 134.62 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8596,7 +8596,7 @@
 				)
 			)
 		)
-		(property "MPN" "EEU-FS1J221"
+		(property "MPN" "EEU-FR1J221L"
 			(at 55.88 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8607,7 +8607,7 @@
 				)
 			)
 		)
-		(property "Note" "Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A"
+		(property "Note" "Panasonic FR 10 x 20, 1.5 A ripple at 100 kHz; or any low-ESR 220 uF >= 63 V, <= 12.5 mm, 5 mm pitch, ripple >= 1.5 A"
 			(at 55.88 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8696,7 +8696,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM2596T-ADJ/NOPB"
+		(property "MPN" "LM2596TVADJG"
 			(at 82.55 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8707,7 +8707,7 @@
 				)
 			)
 		)
-		(property "Note" "TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form"
+		(property "Note" "onsemi LM2596TVADJG (vertical, staggered leads) or TI LM2596T-ADJ/NOPB; 3 A buck, 150 kHz; verify lead form"
 			(at 82.55 86.36 0)
 			(hide yes)
 			(show_name no)

@@ -25,6 +25,48 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: 1.5KE68A-TP
+    mfr: MCC
+    lcsc: null
+    digikey: 1.5KE68A-TPMSCT-ND
+    dropin: 'yes'
+    note: DO-201AE
+'1711725':
+  need: 2-way 5.08 mm terminal, 24 A — Phoenix MKDS 3/ 2-5,08 (order no. 1711725; 24 A, 2.5 mm2) or equivalent
+  footprint: TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: '1711725'
+    mfr: Phoenix
+    lcsc: C89120
+    digikey: 277-1027-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: MKDS 3/ 2-5,08
+    mfr: null
+    lcsc: C41425356
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+'1711738':
+  need: 3-way 5.08 mm terminal, 24 A — Phoenix MKDS 3/ 3-5,08 (order no. 1711738); the machine ground point
+  footprint: TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: '1711738'
+    mfr: Phoenix
+    lcsc: C91156
+    digikey: 277-1028-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: MKDS 3/ 3-5,08
+    mfr: null
+    lcsc: C33441747
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 '1715721':
   need: 2-way 5.08 mm terminal — Phoenix MKDS 1,5/ 2-5,08 (order no. 1715721) or any 5.08 mm
   footprint: TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
@@ -43,6 +85,24 @@
     lcsc: C474952
     dropin: check
     note: generic 2-way
+'1715747':
+  need: 4-way 5.08 mm terminal — Phoenix MKDS 1,5/ 4-5,08 (order no. 1715747) or any 5.08 mm, rated >= 13 A
+  footprint: TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: '1715747'
+    mfr: Phoenix
+    lcsc: C5443561
+    digikey: 277-1265-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: MKDS 1,5/ 4-5,08
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 '1715789':
   need: 8-way 5.08 mm screw terminal — Phoenix MKDS 1,5/ 8-5,08 (order no. 1715789) or any 5.08 mm, 8 positions;
     rated >= 10 A
@@ -99,6 +159,12 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: 1N4744A
+    mfr: onsemi
+    lcsc: null
+    digikey: 1N4744A-ND
+    dropin: 'yes'
+    note: DO-41
 1N5819:
   need: 1N5819 — reverse-polarity block, upright
   footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
@@ -135,6 +201,37 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: SLT050125T330MUB
+    mfr: Sunltech
+    lcsc: C326011
+    digikey: null
+    dropin: check
+    note: 33 uH 4 A toroid, 32 mOhm; footprint and lead spacing differ
+  - mpn: 2107-V-RC
+    mfr: Bourns
+    lcsc: null
+    digikey: M8852-ND
+    dropin: check
+    note: '33 uH 5 A vertical, 21.8 mm: footprint differs'
+2000-330-V-RC:
+  need: 33uH 3.5A — Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm, vertical mount (the -H horizontal part is
+    factory-order only)
+  footprint: L_Toroid_Vertical_L17.3mm_W10.4mm_P7.37mm_Bourns_2000
+  boards:
+  - rails-board
+  candidates:
+  - mpn: 2000-330-V-RC
+    mfr: Bourns
+    lcsc: C1335266
+    digikey: 2000-330-V-RC-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: 2000-330-H-RC
+    mfr: null
+    lcsc: C1335261
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
   - mpn: SLT050125T330MUB
     mfr: Sunltech
     lcsc: C326011
@@ -268,6 +365,12 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: '5010'
+    mfr: Keystone
+    lcsc: null
+    digikey: 36-5010-ND
+    dropin: 'yes'
+    note: red
 '5011':
   need: test point GND — Keystone 5011 black
   footprint: TestPoint_Keystone_5010-5014_Multipurpose
@@ -280,6 +383,12 @@
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: '5011'
+    mfr: Keystone
+    lcsc: null
+    digikey: 36-5011-ND
+    dropin: 'yes'
+    note: black
 531002B02500G:
   need: TO-220 heatsink 13.4 C/W — Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3
     screw; no insulator needed (the tab is GND)
@@ -569,6 +678,37 @@ EEU-FR1E471:
     digikey: null
     dropin: 'yes'
     note: as designed
+EEU-FR1J221L:
+  need: 220uF 63V low ESR — Panasonic FR 10 x 20, 1.5 A ripple at 100 kHz; or any low-ESR 220 uF >= 63 V, <= 12.5
+    mm, 5 mm pitch, ripple >= 1.5 A
+  footprint: CP_Radial_D12.5mm_P5.00mm
+  boards:
+  - rails-board
+  candidates:
+  - mpn: EEU-FR1J221L
+    mfr: Panasonic
+    lcsc: C1588736
+    digikey: P15409-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: EEU-FS1J221
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+  - mpn: ERS1JM221G16OT
+    mfr: AISHI
+    lcsc: C106670
+    digikey: null
+    dropin: check
+    note: D10 x 16 5 mm pitch; ripple rating lower than FS
+  - mpn: 220uF63V10x20GF
+    mfr: Econd
+    lcsc: C49304875
+    digikey: null
+    dropin: check
+    note: 160 mOhm, 460 mA ripple
 EEU-FR1V471:
   need: 470uF 35V low ESR — Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm
   footprint: CP_Radial_D12.5mm_P5.00mm
@@ -1000,6 +1140,37 @@ LM2596T-ADJ/NOPB:
     digikey: null
     dropin: check
     note: clone
+LM2596TVADJG:
+  need: LM2596T-ADJ — onsemi LM2596TVADJG (vertical, staggered leads) or TI LM2596T-ADJ/NOPB; 3 A buck, 150 kHz;
+    verify lead form
+  footprint: TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: LM2596TVADJG
+    mfr: onsemi
+    lcsc: null
+    digikey: LM2596TVADJGOS-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: LM2596T-ADJ/NOPB
+    mfr: null
+    lcsc: C21149
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
+  - mpn: LM2596T-ADJ(XBLW)
+    mfr: XBLW
+    lcsc: C41361396
+    digikey: null
+    dropin: check
+    note: clone, 40 V max; on the 5 V LED rail
+  - mpn: LM2596T-ADJ(HG)
+    mfr: HGSEMI
+    lcsc: C53468207
+    digikey: null
+    dropin: check
+    note: clone
 LTL-4251:
   need: LED amber 3 mm — Lite-On yellow diffused 3 mm, or any 3 mm amber/yellow
   footprint: LED_D3.0mm
@@ -1352,6 +1523,24 @@ MFR-25FBF52-4K7:
     digikey: null
     dropin: 'yes'
     note: as designed
+MFR25SFTF52-4K7:
+  need: 4.7k — Yageo 1 % 1/4 W metal film, upright
+  footprint: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+  boards:
+  - rails-board
+  candidates:
+  - mpn: MFR25SFTF52-4K7
+    mfr: Yageo
+    lcsc: C1370892
+    digikey: 13-MFR25SFTF52-4K7CT-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: MFR-25FBF52-4K7
+    mfr: null
+    lcsc: C1371435
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 MIC4427YN:
   need: MIC4427YN — Microchip dual non-inverting gate driver; TC4427ACPA fits too
   footprint: DIP-8_W7.62mm
@@ -1500,6 +1689,12 @@ MO2WS-4K7±5%-TT63:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: RSMF2JT4K70
+    mfr: Stackpole
+    lcsc: null
+    digikey: RSMF2JT4K70CT-ND
+    dropin: 'yes'
+    note: 2 W metal film 4.5 x 11
 MOR02SJ0103A10:
   need: 10k 2W — UNI-ROYAL 2 W metal oxide (or any 2 W), upright
   footprint: R_Axial_DIN0414_L11.9mm_D4.5mm_P5.08mm_Vertical
@@ -1512,6 +1707,12 @@ MOR02SJ0103A10:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: RSMF2JT10K0
+    mfr: Stackpole
+    lcsc: null
+    digikey: RSMF2JT10K0CT-ND
+    dropin: 'yes'
+    note: 2 W metal film 4.5 x 11
 P6KE16A:
   need: P6KE16A — 13.6 V stand-off TVS, 600 W, upright
   footprint: D_DO-15_P5.08mm_Vertical_AnodeUp
@@ -1525,6 +1726,12 @@ P6KE16A:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: P6KE16A-TP
+    mfr: MCC
+    lcsc: null
+    digikey: 353-P6KE16A-TPCT-ND
+    dropin: 'yes'
+    note: DO-15
 P6KE18CA:
   need: 'P6KE18CA — 18 V TVS: a 48 V lead clamps and trips the PTC'
   footprint: D_DO-15_P3.81mm_Vertical_AnodeUp
@@ -1555,6 +1762,12 @@ P6KE56A:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: P6KE56A
+    mfr: Littelfuse
+    lcsc: null
+    digikey: 18-P6KE56ACT-ND
+    dropin: 'yes'
+    note: DO-15
 PH1-02-UA:
   need: jumper (no door switch) — 2-pin header + shunt
   footprint: PinHeader_1x02_P2.54mm_Vertical
@@ -1683,6 +1896,12 @@ SB5100_AY_10001:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: SB5100
+    mfr: SMC Diode Solutions
+    lcsc: null
+    digikey: 1655-SB5100CT-ND
+    dropin: 'yes'
+    note: DO-201AD
 SB540:
   need: SB540 — 5 A 40 V Schottky catch diode, upright
   footprint: D_DO-201AD_P5.08mm_Vertical_AnodeUp
@@ -1719,6 +1938,12 @@ SB540_AY_10001:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: SB540-E3/54
+    mfr: Vishay
+    lcsc: null
+    digikey: SB540-E3/54GICT-ND
+    dropin: 'yes'
+    note: DO-201AD
 SL12 15004:
   need: NTC 15R 4A — Ametherm SL12 inrush limiter (logic); verify lead pitch
   footprint: RV_Disc_D12mm_W5mm_P7.5mm
@@ -1731,6 +1956,12 @@ SL12 15004:
     digikey: null
     dropin: 'yes'
     note: as designed
+  - mpn: SL1215004
+    mfr: Vishay Ametherm
+    lcsc: null
+    digikey: 570-SL1215004-ND
+    dropin: 'yes'
+    note: 13 mm, 7.8 mm leads
 SL15 2R512:
   need: NTC 2.5R 12A — Ametherm SL15 inrush limiter (coil bank); verify lead pitch
   footprint: RV_Disc_D15.5mm_W5mm_P7.5mm
@@ -1743,6 +1974,25 @@ SL15 2R512:
     digikey: null
     dropin: 'yes'
     note: as designed
+SL152R509:
+  need: NTC 2.5R 9A — Vishay Ametherm SL15 2.5 ohm 9 A 40 J, 16 mm (coil bank inrush ~29 J); leads 7.8 mm, bend
+    to 7.5
+  footprint: RV_Disc_D16.5mm_W6.7mm_P7.5mm
+  boards:
+  - core-power-board
+  candidates:
+  - mpn: SL152R509
+    mfr: Vishay Ametherm
+    lcsc: C3761587
+    digikey: 570-SL152R509-ND
+    dropin: 'yes'
+    note: as designed
+  - mpn: SL15 2R512
+    mfr: null
+    lcsc: null
+    digikey: null
+    dropin: 'yes'
+    note: previous design part
 TC4538BP(N,F):
   need: 'CD4538BE — Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part
     only)'
@@ -1790,6 +2040,12 @@ TME 1212S:
     digikey: null
     dropin: check
     note: clone of the Mornsun part
+  - mpn: MEE1S1212SC
+    mfr: Murata
+    lcsc: null
+    digikey: 811-2761-ND
+    dropin: check
+    note: 4-SIP 1 kV; check pinout
 UF4007:
   need: UF4007 — flyback, 1 A 1000 V ultrafast, mounted upright
   footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp

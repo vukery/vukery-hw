@@ -39,23 +39,23 @@ FUSE12 = (FUSE48[0], '5x20 fuse clips, <= 5 A', '01110501Z',
           'Littelfuse 111 clips x2; 5x20 slow-blow, value per the driver board load (<= 5 A)')
 PTC = (('Capacitor_THT', 'C_Disc_D11.0mm_W5.0mm_P5.00mm'), 'PTC 4 A hold', 'MF-R400',
        'Bourns radial PTC, 4 A hold, 30 V; verify body width against the footprint')
-REG = (('Package_TO_SOT_THT', 'TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical'), 'LM2596T-ADJ', 'LM2596T-ADJ/NOPB',
-       'TI LM2596T-ADJ (staggered leads) or onsemi LM2596TVADJG; 3 A buck, 150 kHz; verify lead form')
+REG = (('Package_TO_SOT_THT', 'TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical'), 'LM2596T-ADJ', 'LM2596TVADJG',
+       'onsemi LM2596TVADJG (vertical, staggered leads) or TI LM2596T-ADJ/NOPB; 3 A buck, 150 kHz; verify lead form')
 REG24 = (REG[0], 'LM2576HVT-ADJ', 'LM2576HVT-ADJ/NOPB', 'TI LM2576HV, 60 V in, 3 A buck, 52 kHz; keep the 48 V supply <= 52 V')
 HS = (('Heatsink', 'Heatsink_AAVID_576802B03900G'), 'TO-220 clip heatsink', '576802B03900G',
       'Boyd/Aavid 5768 plug-in, 27 C/W; solder tab to GND (the regulator tab is GND)')
 HS24 = (('Heatsink', 'Heatsink_AAVID_Extruded_531002B02500G_34.9x12.7mm_H25.4mm'), 'TO-220 heatsink 13.4 C/W', '531002B02500G',
         'Boyd/Aavid 5310 extruded, 25.4 mm tall; regulator bolted to the web with an M3 screw; no insulator needed (the tab is GND)')
-L33 = (('Inductor_THT', 'L_Toroid_Horizontal_D17.3mm_P15.24mm_Bourns_2000'), '33uH 3.5A', '2000-330-H-RC',
-       'Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm')
+L33 = (('vukery', 'L_Toroid_Vertical_L17.3mm_W10.4mm_P7.37mm_Bourns_2000'), '33uH 3.5A', '2000-330-V-RC',
+       'Bourns 2000 series toroid, 33 uH, 3.5 A, 54 mOhm, vertical mount (the -H horizontal part is factory-order only)')
 L220 = (('Inductor_THT', 'L_Toroid_Horizontal_D28.0mm_P25.10mm_Bourns_2200'), '220uH 4.4A', '2200LL-221-H-RC',
         'Bourns 2200 series toroid, 220 uH, 4.4 A, 63 mOhm; verify lead pitch; nylon M3 screw + washer through the centre')
 CIN = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '470uF 25V low ESR', 'EEU-FR1E471',
        'Panasonic FR or any low-ESR 470 uF 25 V, 10 mm, ripple >= 1.5 A')
 COUT = (('Capacitor_THT', 'CP_Radial_D10.0mm_P5.00mm'), '680uF 25V low ESR', 'ERF1EM681G16OT',
         'AISHI ERF 680 uF 25 V 10 x 16 (LCSC C106522), Nichicon UHE1C681MPD, or any low-ESR 680 uF >= 16 V, 10 mm, 5 mm pitch')
-CIN24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '220uF 63V low ESR', 'EEU-FS1J221',
-         'Panasonic FS or any low-ESR 220 uF >= 63 V, 12.5 mm, ripple >= 1.5 A')
+CIN24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '220uF 63V low ESR', 'EEU-FR1J221L',
+         'Panasonic FR 10 x 20, 1.5 A ripple at 100 kHz; or any low-ESR 220 uF >= 63 V, <= 12.5 mm, 5 mm pitch, ripple >= 1.5 A')
 COUT24 = (('Capacitor_THT', 'CP_Radial_D12.5mm_P5.00mm'), '470uF 35V low ESR', 'EEU-FR1V471',
           'Panasonic FR or any low-ESR 470 uF 35 V, <= 12.5 mm')
 SB40 = (('Diode_THT', 'D_DO-201AD_P5.08mm_Vertical_AnodeUp'), 'SB540', 'SB540_AY_10001', 'PANJIT SB540 (or MDD SR540), 5 A 40 V Schottky catch diode, upright')
@@ -124,7 +124,7 @@ for n, (X, vin, reg, hs, ind, cin, cout, dio, rtop, rled, out, opins) in BAYS.it
 # E: 12 V pass-through on a 5x20 fuse
 PARTS.update({
     'F2': (FUSE12, 'Device', 'Fuse', {'1': '+12V', '2': 'OE'}),
-    'R53': (RES('4.7k', 'MFR-25FBF52-4K7'), 'Device', 'R', {'1': 'OE', '2': 'LEDE'}),
+    'R53': (RES('4.7k', 'MFR25SFTF52-4K7'), 'Device', 'R', {'1': 'OE', '2': 'LEDE'}),
     'D52': (LEDG, 'Device', 'LED', {'1': 'GND', '2': 'LEDE'}),
     'TP7': (TP, 'Connector', 'TestPoint', {'1': 'OE'}),
     'J7': (XT60F, 'Connector_Generic', 'Conn_01x02', {'1': 'GND', '2': 'OE'}),
@@ -157,7 +157,7 @@ _ns['netclass_patterns'] = [{'netclass': _c, 'pattern': _p} for _c, v in CLASSES
 json.dump(_j, open(_pro, 'w'), indent=2)
 kigen.lib_tables(HERE, ['Connector', 'Connector_Generic', 'Mechanical', 'Device', 'Regulator_Switching', 'power'],
                  ['TerminalBlock_Phoenix', 'Connector_AMASS', 'Fuse', 'Capacitor_THT', 'Diode_THT', 'Package_TO_SOT_THT',
-                  'Heatsink', 'Inductor_THT', 'Resistor_THT', 'LED_THT', 'TestPoint', 'MountingHole'])
+                  'Heatsink', 'Inductor_THT', 'vukery', 'Resistor_THT', 'LED_THT', 'TestPoint', 'MountingHole'])
 
 # ------------------------------------------------------------------ board: placement
 h = kigen.board_helpers(pcbnew)
