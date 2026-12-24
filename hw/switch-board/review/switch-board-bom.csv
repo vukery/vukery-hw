@@ -1,5 +1,0 @@
-"Refs","Value","Footprint","MPN","Note","Qty"
-"J1","RJ45 8P8C (Amphenol 54602-908LF or equivalent)","Connector_RJ:RJ45_Amphenol_54602-x08_Horizontal","54602-908LF","Amphenol or equivalent, unshielded","1"
-"J2","11-way 5.08 mm screw terminal","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-11-5.08_1x11_P5.08mm_Horizontal","MKDS 1,5/11-5,08","Phoenix or any 5.08 mm screw terminal, 11 positions (or interlocking blocks that add up to 11)","1"
-"J3","6-way 5.08 mm screw terminal (opto 12 V in/out, emitters)","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal","MKDS 1,5/ 6-5,08","Phoenix or any 5.08 mm screw terminal, 6 positions; only on boards with optos","1"
-"R1,R2","1k 0.25 W for a bare opto emitter, or a wire link for opto boards","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","MFR-25FBF52-1K","only for a bare opto emitter; a wire link for opto boards (D-073)","2"

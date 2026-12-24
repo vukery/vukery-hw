@@ -13,7 +13,5 @@ _autosave-*
 fp-info-cache
 \#auto_saved_files#
 
-# build outputs: fab/ is the same as review/<board>-gerbers.zip; logs are rewritten each build
-hw/*/fab/
-hw/*/review/*.log
-hw/*/route/
+# build outputs: rebuilt by tools/build.sh; ordered revisions are copied to production/
+boards/*/out/

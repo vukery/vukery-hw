@@ -1,18 +1,55 @@
 # vukery-hw
 
-An open-hardware pinball controller for [vukery](https://github.com/vukery/vukery): one board
-with RP2350B processors, the power, fuses, drivers and connectors. Every coil driver has a spare
-through-hole footprint, so an owner can solder in a replacement.
+Open, low-cost pinball controller hardware for [vukery](https://github.com/vukery/vukery). MIT.
 
-Rev A aims for 77 direct switches (no matrix) plus a 7-input aux bank, 40 coil channels (up to 32 fitted), 192 RGB LEDs and 64
-single-colour lamps. Switches are wired over RJ45, RGB LEDs on JST-SM pigtails. Coil power has
-bulk filtering and a hardware watchdog that cuts it unless the host is alive. The target is under
-$75 to build and $100 to sell.
+An ESP32-S3 **node board** sits in the machine and talks to small **component boards** over
+ordinary network patch cables: one cable carries one group of 4 signals (or 7 switches). Nodes
+chain to each other over CAN. Every component board is the same size, so one bracket fits all.
 
-Written from scratch, with ideas learned from OPP, CobraPin and FAST Pinball.
+| Board | Size | What it does | Status |
+|---|---|---|---|
+| [Switch board](boards/switch-board/) | 75 × 50 mm | 7 switches + ground on screw terminals; opto 12 V terminals | rev A: checks clean, not ordered |
+| [RGB board](boards/rgb-board/) | 75 × 50 mm | 4 LED chains or servos, outputs off until enabled | rev A: checks clean, not ordered |
+| [Driver board](boards/driver-board/) | 75 × 50 mm | 4 low-side channels for coils, flashers, motors or GI | rev A: checks clean, not ordered |
+| Node board | 75 × 75 mm | ESP32-S3, 4 switch jacks, 5 universal jacks, chain IN/OUT | not drawn |
+| Power board | – | 48 V coil and logic inputs, banks, 12 V stage, buck bays | not drawn |
 
-**Status: planning.** Nothing to build yet.
+All boards are through-hole for now, made to be hand-soldered. Mounting holes are M3 on a
+67 × 42 mm pattern on every board.
+
+## Layout
+
+```
+boards/<board>/   KiCad project, gen.py (its generator) and README.md (its spec)
+production/       released fab files, one folder per board and revision
+bom/              machine BOMs (COMBAT first)
+tools/            kigen.py (shared generator helpers), build.sh, release.sh, combat_bom.py
+```
+
+## Build
+
+Needs KiCad 10 at `/Applications/KiCad`, and Freerouting 2.6 at
+`~/Applications/freerouting/` for boards with autorouted logic (Java 21+).
+
+```sh
+tools/build.sh driver-board     # generate, ERC, DRC, Gerbers, BOM, PDFs, renders -> boards/driver-board/out/
+python3 tools/combat_bom.py     # roll every board's parts list into bom/COMBAT.md
+```
+
+Each board is generated from its `gen.py`: a hand edit in KiCad is lost on the next build, so
+make changes in the generator. Rebuilding an unchanged generator writes identical files.
+
+## Ordering a board
+
+```sh
+tools/release.sh switch-board   # builds clean, copies the files to production/switch-board/rev-A/
+```
+
+Then commit and tag as it prints (`switch-board-revA`). Upload the `*-gerbers.zip` to JLCPCB:
+2 layers, 1.6 mm, HASL lead-free, black mask, white silk, no assembly. A released revision is
+never overwritten: bump `REV` in `gen.py` for the next one, and add it to `CHANGELOG.md`.
 
 ## Licence
 
-MIT, like the rest of vukery.
+MIT, like the rest of vukery. Written from scratch; ideas learned from OPP, CobraPin and FAST
+Pinball, no design files copied.
