@@ -1414,7 +1414,7 @@
 				)
 			)
 		)
-		(property "Value" "RJ45 8P8C (Amphenol 54602-908LF or equivalent)"
+		(property "Value" "RJ45 8P8C (Ckmtw R-RJ45S08P-A004 or Amphenol 54602-908LF)"
 			(at 4.445 4 180)
 			(layer "F.Fab")
 			(uuid "36fecdd2-864a-40fd-8905-04318470ef85")
@@ -1451,7 +1451,7 @@
 				)
 			)
 		)
-		(property "MPN" "54602-908LF"
+		(property "MPN" "R-RJ45S08P-A004"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1462,7 +1462,7 @@
 				)
 			)
 		)
-		(property "Note" "Amphenol or equivalent, unshielded"
+		(property "Note" "Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)

@@ -1414,7 +1414,7 @@
 				)
 			)
 		)
-		(property "Value" "IRL540N"
+		(property "Value" "JMTC320N10A"
 			(at 2.54 2.2 270)
 			(layer "F.Fab")
 			(uuid "b81b0d3a-58bb-495d-bd11-7f4de775a227")
@@ -1459,7 +1459,7 @@
 				)
 			)
 		)
-		(property "MPN" "IRL540NPBF"
+		(property "MPN" "JMTC320N10A"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1470,7 +1470,7 @@
 				)
 			)
 		)
-		(property "Note" "Infineon 100 V logic-level, TO-220 (D-032)"
+		(property "Note" "JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032)"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2617,7 +2617,7 @@
 				)
 			)
 		)
-		(property "Value" "IRL540N"
+		(property "Value" "JMTC320N10A"
 			(at 2.54 2.2 270)
 			(layer "F.Fab")
 			(uuid "431700a5-ac55-4d0c-af2d-ff8ccee0bc91")
@@ -2662,7 +2662,7 @@
 				)
 			)
 		)
-		(property "MPN" "IRL540NPBF"
+		(property "MPN" "JMTC320N10A"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2673,7 +2673,7 @@
 				)
 			)
 		)
-		(property "Note" "Infineon 100 V logic-level, TO-220 (D-032)"
+		(property "Note" "JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032)"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4294,7 +4294,7 @@
 				)
 			)
 		)
-		(property "MPN" "54602-908LF"
+		(property "MPN" "R-RJ45S08P-A004"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4305,7 +4305,7 @@
 				)
 			)
 		)
-		(property "Note" "Amphenol or equivalent, unshielded"
+		(property "Note" "Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4906,7 +4906,7 @@
 				)
 			)
 		)
-		(property "Value" "IRL540N"
+		(property "Value" "JMTC320N10A"
 			(at 2.54 2.2 270)
 			(layer "F.Fab")
 			(uuid "5144c6d4-2a17-4247-9989-bd6d1aec287b")
@@ -4951,7 +4951,7 @@
 				)
 			)
 		)
-		(property "MPN" "IRL540NPBF"
+		(property "MPN" "JMTC320N10A"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4962,7 +4962,7 @@
 				)
 			)
 		)
-		(property "Note" "Infineon 100 V logic-level, TO-220 (D-032)"
+		(property "Note" "JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032)"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5359,7 +5359,7 @@
 				)
 			)
 		)
-		(property "Value" "IRL540N"
+		(property "Value" "JMTC320N10A"
 			(at 2.54 2.2 270)
 			(layer "F.Fab")
 			(uuid "63a9e114-6940-4de5-8e49-dd6767903150")
@@ -5404,7 +5404,7 @@
 				)
 			)
 		)
-		(property "MPN" "IRL540NPBF"
+		(property "MPN" "JMTC320N10A"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5415,7 +5415,7 @@
 				)
 			)
 		)
-		(property "Note" "Infineon 100 V logic-level, TO-220 (D-032)"
+		(property "Note" "JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032)"
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)

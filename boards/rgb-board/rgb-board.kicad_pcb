@@ -7226,7 +7226,7 @@
 				)
 			)
 		)
-		(property "MPN" "54602-908LF"
+		(property "MPN" "R-RJ45S08P-A004"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7237,7 +7237,7 @@
 				)
 			)
 		)
-		(property "Note" "Amphenol or equivalent, unshielded"
+		(property "Note" "Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)

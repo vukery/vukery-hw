@@ -20,7 +20,7 @@ kigen.seed(pcbnew, NAME + '-rev' + REV)
 A = lambda x, y: (OX + x, OY + y)          # board-relative mm -> KiCad mm
 
 # ------------------------------------------------------------------ parts (footprint, value, MPN, note)
-RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', '54602-908LF', 'Amphenol or equivalent, unshielded')
+RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', 'R-RJ45S08P-A004', 'Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits')
 XIN = (('Connector_AMASS', 'AMASS_XT30UPB-M_1x02_P5.0mm_Vertical'), 'XT30 male (5 V IN)', 'XT30UPB-M', 'Amass, vertical PCB')
 XOUT = (('Connector_AMASS', 'AMASS_XT30UPB-F_1x02_P5.0mm_Vertical'), 'XT30 female (5 V OUT)', 'XT30UPB-F', 'Amass, vertical PCB')
 BUF = (('Package_DIP', 'DIP-20_W7.62mm'), 'SN74HCT241N', 'CD74HCT241E', 'TI CD74HCT241E (same pinout as SN74HCT241N); HCT so 3.3 V inputs read high at 5 V; socket optional')

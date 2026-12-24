@@ -40,7 +40,7 @@ Left out for now (designed, not in this order): core-power-board, rails-board. T
 | 2 | 1 | 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) | KF128-5.08-6P-KIT | switch-board J3 | two KF128-5.08-3P interlocking screw blocks (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos |
 | 6 | 5 | 8-way 5.08 mm screw terminal | KF128-5.08-8P-KIT | driver-board J4 | four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A |
 | 9 | 8 | JST-SM 3-pin pigtail | JST-SM 3P pigtail | rgb-board J8-J11 | the mating half of the strip plug; solder to pads |
-| 52 | 47 | RJ45 8P8C | 54602-908LF | switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25 | Amphenol or equivalent, unshielded |
+| 52 | 47 | RJ45 8P8C | R-RJ45S08P-A004 | switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25 | Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits |
 | 3 | 2 | XT30 female (5 V OUT) | XT30UPB-F | rgb-board J3 | Amass, vertical PCB |
 | 6 | 5 | XT30 male (5 V IN) | XT30UPB-M | rgb-board J2; node-board J2 | Amass, vertical PCB; node-board: Amass vertical PCB |
 | 6 | 5 | XT60 female (POWER OUT) | XT60PW-F | driver-board J3 | Amass vertical PCB; verify the part matches the footprint |
@@ -48,7 +48,7 @@ Left out for now (designed, not in this order): core-power-board, rails-board. T
 | 10 | 9 | jumper | PH1-02-UA | node-board JP1-JP3 | 2-pin header + shunt |
 | 10 | 9 | 2N3904 | 2N3904 | node-board Q6-Q8 | NPN, TO-92 E-B-C |
 | 17 | 15 | BC327 | BC327-40 | node-board Q1-Q5 | PNP 800 mA, TO-92 C-B-E |
-| 22 | 20 | IRL540N | IRL540NPBF | driver-board Q1-Q4 | Infineon 100 V logic-level, TO-220 (D-032) |
+| 22 | 20 | JMTC320N10A | JMTC320N10A | driver-board Q1-Q4 | JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032) |
 | 20 | 6 | 100k | MFR-12FTF52-100K | node-board R41,R43 | Yageo 1/6 W metal film, upright |
 | 30 | 20 | 10R | MFR-12FTF52-10R | driver-board R1-R4 | Yageo 1/6 W, upright |
 | 20 | 10 | 10k | MFR-25FBF52-10K | rgb-board R5,R7-R10 | Yageo 1/4 W, mounted upright |

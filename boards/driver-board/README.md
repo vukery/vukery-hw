@@ -17,7 +17,7 @@ voltage is on POWER IN (48 V maximum). Build: `tools/build.sh driver-board` (nee
   here, because the gate drivers reference the MOSFET sources.
 - **Gate drivers U1, U2 (MIC4427, DIP-8; TC4427ACPA fits):** powered from EN, so with EN off they
   are unpowered. Inputs pulled down by RN1 (4 × 10 kΩ).
-- **Per channel:** IRL540N (TO-220, 100 V logic-level), 10 Ω gate resistor, 10 kΩ gate pull-down
+- **Per channel:** JMTC320N10A or IRL540N (TO-220, 100 V logic-level), 10 Ω gate resistor, 10 kΩ gate pull-down
   (holds the gate off with the driver unpowered), UF4007 flyback to V+, amber LED (lit while the
   gate is driven).
 - **Power:** XT60 IN (male) and OUT (female) wired straight through; 5×20 mm fuse clips (F1) feed

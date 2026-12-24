@@ -1,6 +1,6 @@
 """Generate the vukery-hw driver board (rev A): schematic, PCB, routing, pours (MIT).
 
-4 low-side channels (coils, flashers, motors, relays or GI), IRL540N TO-220, MIC4427 gate drivers
+4 low-side channels (coils, flashers, motors, relays or GI), 100 V logic-level TO-220 MOSFETs, MIC4427 gate drivers
 powered from EN, 5x20 fuse, XT60 IN/OUT straight through, 8 terminals in V+/OUT pairs.
 All through-hole (D-074), 75 x 50 mm (D-075). Spec: README.md in this folder.
 Power paths are routed here by hand and locked; Freerouting routes the logic (kigen.autoroute).
@@ -21,13 +21,13 @@ kigen.seed(pcbnew, NAME + '-rev' + REV)
 A = lambda x, y: (OX + x, OY + y)
 
 # ------------------------------------------------------------------ parts (footprint, value, MPN, note)
-RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', '54602-908LF', 'Amphenol or equivalent, unshielded')
+RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', 'R-RJ45S08P-A004', 'Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits')
 XIN = (('Connector_AMASS', 'AMASS_XT60-M_1x02_P7.20mm_Vertical'), 'XT60 male (POWER IN)', 'XT60PW-M', 'Amass vertical PCB; verify the part matches the footprint')
 XOUT = (('Connector_AMASS', 'AMASS_XT60-F_1x02_P7.20mm_Vertical'), 'XT60 female (POWER OUT)', 'XT60PW-F', 'Amass vertical PCB; verify the part matches the footprint')
 FUSE = (('Fuse', 'Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal'), '5x20 fuse clips',
         '01110501Z', 'Littelfuse 111 clips x2; fuse 5x20 slow-blow, value per use (D-017)')
 DRV = (('Package_DIP', 'DIP-8_W7.62mm'), 'MIC4427YN', 'MIC4427YN', 'Microchip dual non-inverting gate driver; TC4427ACPA fits too')
-Q = (('Package_TO_SOT_THT', 'TO-220-3_Vertical'), 'IRL540N', 'IRL540NPBF', 'Infineon 100 V logic-level, TO-220 (D-032)')
+Q = (('Package_TO_SOT_THT', 'TO-220-3_Vertical'), 'JMTC320N10A', 'JMTC320N10A', 'JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032)')
 DF = (('Diode_THT', 'D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp'), 'UF4007', 'UF4007', 'flyback, 1 A 1000 V ultrafast, mounted upright')
 R04 = ('Resistor_THT', 'R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical')
 RG = (R04, '10R', 'MFR-12FTF52-10R', 'Yageo 1/6 W, upright')

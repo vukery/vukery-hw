@@ -25,8 +25,8 @@ TB_NETS = {str(k): 'SW%d' % k for k in range(1, 8)}
 TB_NETS.update({str(k): 'GND' for k in range(8, 12)})
 RJ_NETS = {str(k): 'SW%d' % k for k in range(1, 8)}
 RJ_NETS['8'] = 'GND'
-RJ_VAL, TB_VAL = 'RJ45 8P8C (Amphenol 54602-908LF or equivalent)', '11-way 5.08 mm screw terminal'
-RJ_F = {'MPN': '54602-908LF', 'Note': 'Amphenol or equivalent, unshielded'}
+RJ_VAL, TB_VAL = 'RJ45 8P8C (Ckmtw R-RJ45S08P-A004 or Amphenol 54602-908LF)', '11-way 5.08 mm screw terminal'
+RJ_F = {'MPN': 'R-RJ45S08P-A004', 'Note': 'Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits'}
 TB_F = {'MPN': 'KF128-5.08-11P-KIT', 'Note': 'three KF128-5.08-3P + one KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474953 + C474952), or any 5.08 mm 11-way'}
 OT_F = {'MPN': 'KF128-5.08-6P-KIT', 'Note': 'two KF128-5.08-3P interlocking screw blocks (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos'}
 R_F = {'MPN': 'MFR-25FBF52-1K', 'Note': 'only for a bare opto emitter; a wire link for opto boards (D-073)'}

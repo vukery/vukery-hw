@@ -30,7 +30,7 @@ YN = 41.7       # north header (J3 on the dev board); the south header (J1) is Y
 R04 = ('Resistor_THT', 'R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical')
 def RES(v, mpn_v):
     return (R04, v, 'MFR-12FTF52-' + mpn_v, 'Yageo 1/6 W metal film, upright')
-RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', '54602-908LF', 'Amphenol or equivalent, unshielded')
+RJ = (('Connector_RJ', 'RJ45_Amphenol_54602-x08_Horizontal'), 'RJ45 8P8C', 'R-RJ45S08P-A004', 'Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits')
 SOCK = (('Connector_PinSocket_2.54mm', 'PinSocket_1x22_P2.54mm_Vertical'), '1x22 female header', 'HC-PM254-8.5H-1x22PZ',
         'Hong Cheng 1x22 female, 8.5 mm tall (LCSC C41376161), or any 2.54 mm 22-way socket ~8.5 mm tall')
 XT = (('Connector_AMASS', 'AMASS_XT30UPB-M_1x02_P5.0mm_Vertical'), 'XT30 male (12 V IN)', 'XT30UPB-M', 'Amass vertical PCB')

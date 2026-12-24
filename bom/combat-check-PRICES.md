@@ -5,9 +5,9 @@ in `parts/catalog.yaml` are used. Shipping and duty are the estimates in `parts/
 
 | Plan | Parts | Shipping + duty (est.) | Total | Lines not covered | Backordered |
 |---|---|---|---|---|---|
-| All LCSC | $136.10 | $20.00 | **$156.10** | 2 | 13 |
-| All DigiKey | $203.61 | $0.00 | **$203.61** | 15 | 1 |
-| Cheapest per line | $134.29 | $27.00 | **$161.29** | 1 | 1 |
+| All LCSC | $126.15 | $20.00 | **$146.15** | 2 | 13 |
+| All DigiKey | $221.92 | $0.00 | **$221.92** | 7 | 1 |
+| Cheapest per line | $125.98 | $27.00 | **$152.98** | 1 | 0 |
 
 ## Cheapest per line
 
@@ -36,15 +36,15 @@ in `parts/catalog.yaml` are used. Shipping and duty are the estimates in `parts/
 | 6-way 5.08 mm screw terminal (opto 12 V in/out, emitters) | 2 | lcsc | KF128-5.08-3P-AA C474953 | 5 | $0.3206 | $1.60 | 50+ $0.2568 ($12.84) | 16440 |  |
 | 8-way 5.08 mm screw terminal | 6 | lcsc | KF128-5.08-2P-AA C474952 | 25 | $0.1945 | $4.86 | 50+ $0.1522 ($7.61) | 54985 |  |
 | JST-SM 3-pin pigtail | 9 | — | **no priced drop-in** | | | | | | add or verify a candidate |
-| RJ45 8P8C | 52 | lcsc | R-RJ45S08P-A004 C2902702 | 55 | $0.1786 | $9.82 | 160+ $0.1559 ($24.94) | 26290 | LCSC generic, 0.24; footprint likely differs (design change) |
+| RJ45 8P8C | 52 | lcsc | R-RJ45S08P-A004 C2902702 | 55 | $0.1786 | $9.82 | 160+ $0.1559 ($24.94) | 26290 |  |
 | XT30 female (5 V OUT) | 3 | lcsc | XT30UPB-F30.G.Y C108769 | 5 | $0.2352 | $1.18 | 50+ $0.2214 ($11.07) | 83520 |  |
 | XT30 male (5 V IN) | 6 | lcsc | XT30UPB-M C428721 | 10 | $0.2661 | $2.66 | 50+ $0.2507 ($12.53) | 48600 |  |
 | XT60 female (POWER OUT) | 6 | lcsc | XT60PW-F C428722 | 6 | $0.6517 | $3.91 | 10+ $0.6137 ($6.14) | 81300 |  |
 | XT60 male (POWER IN) | 6 | lcsc | XT60PW-M C98732 | 6 | $0.5922 | $3.55 | 10+ $0.5558 ($5.56) | 80446 |  |
 | jumper | 10 | digikey | PH1-02-UA 2057-PH1-02-UA-ND | 10 | $0.0310 | $0.31 | 100+ $0.0265 ($2.65) | 211711 |  |
-| 2N3904 | 10 | lcsc | 2N3904BU C124482 | 10 | $0.1015 | $1.02 | 50+ $0.0810 ($4.05) | 29780 |  |
+| 2N3904 | 10 | digikey | 2N3904 4878-2N3904CT-ND | 10 | $0.0880 | $0.88 | 100+ $0.0543 ($5.43) | 2232 | formed leads (2.54 mm): bend to fit 1.27 mm |
 | BC327 | 17 | lcsc | BC327-40 C713608 | 20 | $0.0626 | $1.25 | 100+ $0.0508 ($5.08) | 3190 |  |
-| IRL540N | 22 | lcsc | IRL540NPBF C111607 | 22 | $0.7859 | $17.29 | 50+ $0.6767 ($33.84) | 664 |  |
+| JMTC320N10A | 22 | lcsc | JMTC320N10A C2890433 | 22 | $0.3335 | $7.34 | 30+ $0.2942 ($8.83) | 200 |  |
 | 100k | 20 | digikey | MFR-12FTF52-100K 13-MFR-12FTF52-100KCT-ND | 20 | $0.0380 | $0.76 | 25+ $0.0320 ($0.80) | 3720 |  |
 | 10R | 30 | digikey | MFR-12FTF52-10R 13-MFR-12FTF52-10RCT-ND | 30 | $0.0320 | $0.96 | 50+ $0.0280 ($1.40) | 4820 |  |
 | 10k | 20 | digikey | MFR-25FBF52-10K 10.0KXBK-ND | 20 | $0.0420 | $0.84 | 25+ $0.0348 ($0.87) | 102596 |  |
@@ -68,7 +68,7 @@ in `parts/catalog.yaml` are used. Shipping and duty are the estimates in `parts/
 | K7805-1000R3 | 4 | lcsc | K7805-1000R3 C42163271 | 4 | $1.2752 | $5.10 | 10+ $1.1661 ($11.66) | 203 | clone brand; 11.9 x 7.7 mm body |
 | MCP2562-E/P | 4 | digikey | MCP2562-E/P MCP2562-E/P-ND | 4 | $1.3100 | $5.24 | 25+ $1.1000 ($27.50) | 415 |  |
 | MIC4427YN | 11 | lcsc | MIC4427BN-TUDI C55064248 | 11 | $0.4533 | $4.99 | 50+ $0.4008 ($20.04) | 42 | clone brand |
-| SN74HCT241N | 3 | lcsc | CD74HCT241E C1548382 | 3 | $1.3678 | $4.10 | 10+ $1.3347 ($13.35) | 0 | BACKORDER  |
+| SN74HCT241N | 3 | digikey | CD74HCT241E 296-2144-5-ND | 3 | $1.9600 | $5.88 | 20+ $1.3455 ($26.91) | 566 |  |
 | Servo header 1x3 | 1 | digikey | PREC040SAAN-RC S1012EC-40-ND | 1 | $0.4900 | $0.49 | 10+ $0.4130 ($4.13) | 34944 |  |
 
 Upload files: `bom/combat-check-lcsc.csv`, `bom/combat-check-digikey.csv` (one vendor each) and `bom/combat-check-best-lcsc.csv` +

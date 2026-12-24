@@ -21,7 +21,7 @@ HC-PM254-8.5H-1x22PZ,1x22 female header,PinSocket_1x22_P2.54mm_Vertical,6,7,"nod
 KF128-5.08-6P-KIT,"6-way 5.08 mm screw terminal (opto 12 V in/out, emitters)","TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",1,2,switch-board J3,"two KF128-5.08-3P interlocking screw blocks (LCSC C474953), or any 5.08 mm 6-way; only on boards with optos"
 KF128-5.08-8P-KIT,8-way 5.08 mm screw terminal,"TerminalBlock_Phoenix_MKDS-1,5-8-5.08_1x08_P5.08mm_Horizontal",5,6,driver-board J4,"four KF128-5.08-2P interlocking screw blocks (Cixi Kefa, LCSC C474952), or any 5.08 mm 8-way; rated >= 10 A"
 JST-SM 3P pigtail,JST-SM 3-pin pigtail,SolderWire-0.5sqmm_1x03_P4.8mm_D0.9mm_OD2.3mm,8,9,rgb-board J8-J11,the mating half of the strip plug; solder to pads
-54602-908LF,RJ45 8P8C,RJ45_Amphenol_54602-x08_Horizontal,47,52,"switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25","Amphenol or equivalent, unshielded"
+R-RJ45S08P-A004,RJ45 8P8C,RJ45_Amphenol_54602-x08_Horizontal,47,52,"switch-board J1; rgb-board J1; driver-board J1; node-board J4,J5,J11-J14,J21-J25","Ckmtw unshielded 8P8C (LCSC C2902702), same holes as Amphenol 54602-908LF; either fits"
 XT30UPB-F,XT30 female (5 V OUT),AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,2,3,rgb-board J3,"Amass, vertical PCB"
 XT30UPB-M,XT30 male (5 V IN),AMASS_XT30UPB-M_1x02_P5.0mm_Vertical,5,6,rgb-board J2; node-board J2,"Amass, vertical PCB; node-board: Amass vertical PCB"
 XT60PW-F,XT60 female (POWER OUT),AMASS_XT60-F_1x02_P7.20mm_Vertical,5,6,driver-board J3,Amass vertical PCB; verify the part matches the footprint
@@ -29,7 +29,7 @@ XT60PW-M,XT60 male (POWER IN),AMASS_XT60-M_1x02_P7.20mm_Vertical,5,6,driver-boar
 PH1-02-UA,jumper,PinHeader_1x02_P2.54mm_Vertical,9,10,node-board JP1-JP3,2-pin header + shunt
 2N3904,2N3904,TO-92_Inline,9,10,node-board Q6-Q8,"NPN, TO-92 E-B-C"
 BC327-40,BC327,TO-92_Inline,15,17,node-board Q1-Q5,"PNP 800 mA, TO-92 C-B-E"
-IRL540NPBF,IRL540N,TO-220-3_Vertical,20,22,driver-board Q1-Q4,"Infineon 100 V logic-level, TO-220 (D-032)"
+JMTC320N10A,JMTC320N10A,TO-220-3_Vertical,20,22,driver-board Q1-Q4,"JieJie 100 V 30 A, 36 mOhm at 4.5 V, TO-220 G-D-S (LCSC C2890433); Infineon IRL540NPBF fits too (D-032)"
 MFR-12FTF52-100K,100k,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,6,20,"node-board R41,R43","Yageo 1/6 W metal film, upright"
 MFR-12FTF52-10R,10R,R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical,20,30,driver-board R1-R4,"Yageo 1/6 W, upright"
 MFR-25FBF52-10K,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical,10,20,"rgb-board R5,R7-R10","Yageo 1/4 W, mounted upright"
