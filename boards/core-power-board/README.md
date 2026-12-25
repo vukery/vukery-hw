@@ -1,5 +1,7 @@
 # Core power board (rev A)
 
+<img src="../../docs/renders/core-power-board.png" width="100%" alt="Core power board, 3D render">
+
 The machine's power hub. It takes the 48 V supply twice (one feed for coils, one for logic),
 holds the coil bank, keeps the coils off while the coin door is open, and shares out 12 V from a
 48 → 12 V module (or the owner's own 12 V supply). It is also the machine's single ground point.

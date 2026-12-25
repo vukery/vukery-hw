@@ -1,5 +1,7 @@
 # Switch board (rev A)
 
+<img src="../../docs/renders/switch-board.png" width="100%" alt="Switch board, 3D render">
+
 Takes one switch jack from a node board and puts its 7 switches on screw terminals. No
 electronics: the node pulls each line up to 12 V (~3–5 mA through a closed contact), and ground
 comes in the cable on pin 8. Build: `tools/build.sh switch-board`.

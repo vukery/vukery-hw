@@ -1,5 +1,7 @@
 # Proximity rollover switch (rev A, draft)
 
+<img src="../../docs/renders/proximity-rollover-switch.png" width="100%" alt="Proximity rollover switch, 3D render">
+
 An accessory board that senses the steel ball **through the playfield**: screwed under ½" plywood,
 no hole or notch, it reports a ball rolling over it like a closed rollover switch. One per rollover.
 

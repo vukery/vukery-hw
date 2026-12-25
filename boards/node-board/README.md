@@ -1,5 +1,7 @@
 # Node board (rev A)
 
+<img src="../../docs/renders/node-board.png" width="100%" alt="Node board, 3D render">
+
 The logic board every node uses: an ESP32-S3 DevKitC-1 (N16R8) plugged into two sockets, 4 switch
 jacks, 5 universal jacks and the chain. No coil current, no power transistors.
 Build: `tools/build.sh node-board` (needs Freerouting; routing takes several minutes).

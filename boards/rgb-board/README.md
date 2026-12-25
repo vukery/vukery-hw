@@ -1,5 +1,7 @@
 # RGB board (rev A)
 
+<img src="../../docs/renders/rgb-board.png" width="100%" alt="RGB board, 3D render">
+
 Four outputs from one universal jack: each channel drives an LED chain (WS2812 class, JST-SM
 pigtail) **or** a hobby servo (3-pin header), never both. Build: `tools/build.sh rgb-board`.
 

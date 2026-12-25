@@ -1,5 +1,7 @@
 # Driver board (rev A)
 
+<img src="../../docs/renders/driver-board.png" width="100%" alt="Driver board, 3D render">
+
 Four low-side channels from one universal jack: coils, flashers, motors, relays, magnets or GI
 strings, set per channel in the config. The load sits between **+** and **n** at whatever
 voltage is on POWER IN (48 V maximum). Build: `tools/build.sh driver-board` (needs Freerouting).

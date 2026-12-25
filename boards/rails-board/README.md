@@ -1,5 +1,7 @@
 # Rails board (rev A)
 
+<img src="../../docs/renders/rails-board.png" width="100%" alt="Rails board, 3D render">
+
 Optional. Makes the low-voltage rails a machine needs beyond 48 V and 12 V, on its own
 through-hole regulators (D-085): 5 V for LEDs, 6.3 V for GI, 5 V for servos and 24 V for motors
 and shakers, plus a fused 12 V output for a driver board running 12 V flashers or motors.

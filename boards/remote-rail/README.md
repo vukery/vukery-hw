@@ -1,5 +1,7 @@
 # Remote rail (rev A)
 
+<img src="../../docs/renders/remote-rail.png" width="100%" alt="Remote rail, 3D render">
+
 A power hub for somewhere else in the game, distribution-block style. One bundle runs from the
 power boards to it, and the loads nearby take their power from its screw terminals instead of each
 running a lead back. Build: `tools/build.sh remote-rail` (needs Freerouting).
