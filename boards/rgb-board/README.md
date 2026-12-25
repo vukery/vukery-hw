@@ -22,3 +22,5 @@ pigtail) **or** a hobby servo (3-pin header), never both. Build: `tools/build.sh
   (C1) on this board's own feed. Check the PTC against the strips and servos fitted.
 - **EN light (green):** on when the outputs are enabled.
 - Power the 5 V before the node, so the buffer is never fed only through its inputs.
+- **The XT30 − must always be connected:** the RJ45 ground joins the 5 V ground here (the strip data
+  needs it), so without it the strips' return current goes through the patch cable.

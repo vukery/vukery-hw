@@ -46,25 +46,7 @@
       {
         "name": "PWR",
         "clearance": 0.4,
-        "track_width": 3.0,
-        "via_diameter": 1.2,
-        "via_drill": 0.6,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "wire_width": 6,
-        "bus_width": 12,
-        "line_style": 0,
-        "priority": 0,
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "schematic_color": "rgba(0, 0, 0, 0.000)"
-      },
-      {
-        "name": "SW",
-        "clearance": 0.4,
-        "track_width": 2.0,
+        "track_width": 2.5,
         "via_diameter": 1.2,
         "via_drill": 0.6,
         "diff_pair_gap": 0.25,
@@ -107,18 +89,6 @@
       {
         "netclass": "PWR",
         "pattern": "/LOW"
-      },
-      {
-        "netclass": "PWR",
-        "pattern": "/LSRC"
-      },
-      {
-        "netclass": "PWR",
-        "pattern": "/V5"
-      },
-      {
-        "netclass": "SW",
-        "pattern": "/SW"
       }
     ]
   },

@@ -15,7 +15,7 @@ chain to each other over CAN. Every component board is the same size, so one bra
 | [Node board](boards/node-board/) | 100 × 100 mm | ESP32-S3, 4 switch jacks, 5 universal jacks, chain IN/OUT; 12 V in | rev A: in progress |
 | [Core power board](boards/core-power-board/) | 100 × 100 mm | 48 V coil and logic inputs, coil bank, coin-door interlock, 12 V shared out | rev A: checks clean, not ordered |
 | [Rails board](boards/rails-board/) | 100 × 100 mm | optional: 5 V LEDs, 6.3 V GI, 5 V servos from 12 V; 24 V from 48 V; fused 12 V out | rev A: checks clean, not ordered |
-| [Remote rail](boards/remote-rail/) | 100 × 100 mm | power hub elsewhere in the game: HIGH / MID / LOW in, 4 screw outputs each; the fuse picks each channel's source; local 5 V | rev A: checks clean, not ordered |
+| [Remote rail](boards/remote-rail/) | 75 × 50 mm | power hub elsewhere in the game: HIGH / MID / LOW in, 3 + outputs each and GND; the fuse picks each channel's source | rev A: checks clean, not ordered |
 | [Proximity rollover switch](boards/proximity-rollover-switch/) | 86 × 33 mm | senses the ball through ½" plywood; acts as a rollover switch; USB-C flashing | rev A: checks clean, not ordered |
 
 All boards are through-hole for now, made to be hand-soldered, except the proximity rollover
@@ -69,6 +69,19 @@ listed are done and their results published here.**
   patch cables and screw terminals. Replacing a node should mean setting the same number and
   plugging the cables back in, with the game's configuration kept on the host rather than in the node.
 - *To prove:* a node swapped in a working setup with no other changes.
+
+## Wiring: power and ground
+
+- **One star point.** Every supply's negative meets at one place, the core power board. Power
+  returns go back there on wires sized for their current, directly or through a remote rail's
+  ground; several voltages may share that common ground.
+- **Every board's XT − is connected.** Driver, RGB and node boards join the network cable's ground
+  to their power ground (the logic needs the reference), so a board run without its XT − sends its
+  return current through the patch cable.
+- **Switch and logic grounds stay in their cables.** A switch jack carries 7 switches and their own
+  ground, so switch current never shares a path with coil or lamp returns.
+- **AC lamp circuits** (GI straight from a transformer winding) are their own circuit, off the DC
+  ground.
 
 ## Layout
 
