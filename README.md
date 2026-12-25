@@ -22,6 +22,17 @@ All boards are through-hole for now, made to be hand-soldered, except the proxim
 switch, which is factory-assembled surface-mount. The component boards share
 one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its own (92 × 92 mm).
 
+<table>
+<tr><td align="center"><a href="boards/switch-board/"><img src="docs/renders/switch-board.png" width="400" alt="Switch board, 3D render"></a><br>Switch board</td><td align="center"><a href="boards/rgb-board/"><img src="docs/renders/rgb-board.png" width="400" alt="RGB board, 3D render"></a><br>RGB board</td></tr>
+<tr><td align="center"><a href="boards/driver-board/"><img src="docs/renders/driver-board.png" width="400" alt="Driver board, 3D render"></a><br>Driver board</td><td align="center"><a href="boards/node-board/"><img src="docs/renders/node-board.png" width="400" alt="Node board, 3D render"></a><br>Node board</td></tr>
+<tr><td align="center"><a href="boards/core-power-board/"><img src="docs/renders/core-power-board.png" width="400" alt="Core power board, 3D render"></a><br>Core power board</td><td align="center"><a href="boards/rails-board/"><img src="docs/renders/rails-board.png" width="400" alt="Rails board, 3D render"></a><br>Rails board</td></tr>
+<tr><td align="center"><a href="boards/remote-rail/"><img src="docs/renders/remote-rail.png" width="400" alt="Remote rail, 3D render"></a><br>Remote rail</td><td align="center"><a href="boards/proximity-rollover-switch/"><img src="docs/renders/proximity-rollover-switch.png" width="400" alt="Proximity rollover switch, 3D render"></a><br>Proximity rollover switch</td></tr>
+</table>
+
+Rendered in KiCad's 3D viewer from one camera by `tools/renders.sh`; each board fills its frame, so
+sizes are not to scale. Parts with no 3D model in KiCad's library (the RJ45 jacks, 5×20 fuse clips
+and XT30 inputs) show as bare pads.
+
 ## Status: designed, not yet proven
 
 No board has been built yet. Everything below is how the boards are designed to behave; none of it
