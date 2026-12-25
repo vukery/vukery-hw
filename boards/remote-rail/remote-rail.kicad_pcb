@@ -2751,6 +2751,17 @@
 			(uuid "b0acf751-3bb5-4047-900f-510bed2ed41d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Selector_3Clips_P18.80mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_TO_SOT_THT:TO-92_Inline"
 		(layer "F.Cu")
@@ -5303,7 +5314,7 @@
 			(uuid "00610e15-51f7-433a-9108-c54e598d78b0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5630,7 +5641,7 @@
 			(uuid "9917a846-d3c8-4c7e-8dfd-07d3f25b39d8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30UPB-M_1x02_P5.0mm_Vertical.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/AMASS_XT30UPB-M_1x02_P5.0mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7477,6 +7488,17 @@
 			(uuid "0f38a705-f2db-4cb2-b750-08cb08e9f888")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Selector_3Clips_P18.80mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
 		(layer "F.Cu")

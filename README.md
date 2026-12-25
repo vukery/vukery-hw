@@ -30,8 +30,9 @@ one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its
 </table>
 
 Rendered in KiCad's 3D viewer from one camera by `tools/renders.sh`; each board fills its frame, so
-sizes are not to scale. Parts with no 3D model in KiCad's library (the RJ45 jacks, 5×20 fuse clips
-and XT30 inputs) show as bare pads.
+sizes are not to scale. Parts KiCad has no 3D model for (the RJ45 jacks, XT30s, fuse clips,
+heatsinks, toroids and a few more) are simple stand-ins at their real size, made by
+`tools/models3d.py`.
 
 ## Status: designed, not yet proven
 

@@ -498,7 +498,7 @@
 			(uuid "51c355d7-8508-4f75-9b2a-b4194ad2b7a3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1106,7 +1106,7 @@
 			(uuid "ce19531d-8957-4771-8ab2-30fbb70969a1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2479,7 +2479,7 @@
 			(uuid "7073c6ea-6c0b-4d80-9e94-bfaf72d0e6d7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2715,7 +2715,7 @@
 			(uuid "5a04c6ff-de2b-42d3-bc68-14ee068776a9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Converter_DCDC_TRACO_TME_03xxS_05xxS_12xxS_Single_THT.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6778,7 +6778,7 @@
 			(uuid "bd697f6d-eb73-4612-816d-04ea881e8541")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30UPB-F_1x02_P5.0mm_Vertical.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/AMASS_XT30UPB-F_1x02_P5.0mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7506,7 +7506,7 @@
 			(uuid "68959d67-4f93-4d38-801a-d167d10dc81c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28231,7 +28231,7 @@
 			(uuid "b4faedfe-4afc-406b-86fc-818e62573678")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30UPB-F_1x02_P5.0mm_Vertical.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/AMASS_XT30UPB-F_1x02_P5.0mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31779,7 +31779,7 @@
 			(uuid "505d51dd-85d7-41ac-89c2-cb6080ecb942")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30UPB-F_1x02_P5.0mm_Vertical.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/AMASS_XT30UPB-F_1x02_P5.0mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32395,7 +32395,7 @@
 			(uuid "9265debf-b649-4115-a7db-3238d5ed42be")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

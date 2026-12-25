@@ -19,6 +19,28 @@ def fplib_dir(lib):
     local = os.path.join(LOCAL_FPLIB, lib + '.pretty')
     return local if os.path.isdir(local) else FPLIB + lib + '.pretty'
 
+MODELS3D = KICAD + '/SharedSupport/3dmodels/'
+# stand-in models (tools/models3d.py), named after the footprint, for parts KiCad has no model for
+STANDIN_DIR = os.path.join(LOCAL_FPLIB, 'vukery.3dshapes')
+STANDIN_URI = '${KIPRJMOD}/../../lib/vukery.3dshapes/%s.wrl'   # boards/<board>/ to lib/
+
+
+def use_standin_model(pcbnew, fp, name):
+    """Point fp at its stand-in model when KiCad's own model file is missing or none is listed."""
+    if not os.path.exists(os.path.join(STANDIN_DIR, name + '.wrl')):
+        return
+    models = list(fp.Models())
+    def found(m):
+        rel = m.m_Filename.split('}/', 1)[-1]
+        base = os.path.splitext(os.path.join(MODELS3D, rel))[0]
+        return any(os.path.exists(base + e) for e in ('.step', '.stp', '.wrl'))
+    if models and any(found(m) for m in models):
+        return
+    fp.Models().clear()
+    m = pcbnew.FP_3DMODEL()
+    m.m_Filename = STANDIN_URI % name
+    fp.Models().push_back(m)
+
 # ---------------------------------------------------------------- shared mechanics (D-068)
 HOLE_INSET = 4.0          # hole centres 4 mm in from each edge: 67 × 42 mm on a 75 × 50 board (D-075)
 HOLE_FP = ('MountingHole', 'MountingHole_3.2mm_M3')   # NPTH, courtyard r = 3.5 mm (7 mm keep-out)
@@ -258,6 +280,7 @@ def board_helpers(pcbnew):
     def place(b, lib, name, ref, value, x, y, rot=0, path=None, sch_file=None, pad_nets=None, netmap=None, fields=None):
         fp = pcbnew.FootprintLoad(fplib_dir(lib), name)
         fp.SetFPID(pcbnew.LIB_ID(lib, name))
+        use_standin_model(pcbnew, fp, name)
         fp.SetReference(ref); fp.SetValue(value)
         for k, v in (fields or {}).items():
             fp.SetField(k, v)

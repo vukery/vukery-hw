@@ -3628,7 +3628,7 @@
 			(uuid "8b3be6ab-0aec-452e-9b0e-fa4965b78d77")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5382,7 +5382,7 @@
 			(uuid "c7996a16-737d-4057-af4d-24fc5926b414")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7865,7 +7865,7 @@
 			(uuid "07e9ec0d-593d-4f19-930d-99242c058f87")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9968,7 +9968,7 @@
 			(uuid "1ae9856c-51df-4360-b758-e31020d87613")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-15_P3.81mm_Vertical_AnodeUp.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/D_DO-15_P3.81mm_Vertical_AnodeUp.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11170,7 +11170,7 @@
 			(uuid "9ded664f-0d3f-4b23-861c-ab2daba022a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12418,7 +12418,7 @@
 			(uuid "1a8cd9fa-718d-43b9-8136-77ebd536106f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13401,7 +13401,7 @@
 			(uuid "8244dfdf-3de3-4df7-b987-b2f17e2886b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16680,7 +16680,7 @@
 			(uuid "3619bccf-c66a-4e1f-9093-f3d3ad1b183e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19248,7 +19248,7 @@
 			(uuid "3c89d658-e2b9-40f8-a73c-7812c6fa5d12")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23399,7 +23399,7 @@
 			(uuid "b2b6b8dc-48c2-47d1-8a7b-fde23385dc86")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24689,7 +24689,7 @@
 			(uuid "554a317b-a930-40f8-b800-106b9aef3cae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30UPB-M_1x02_P5.0mm_Vertical.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/AMASS_XT30UPB-M_1x02_P5.0mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25249,7 +25249,7 @@
 			(uuid "f74259ff-96ed-4781-a79a-4d259b1a208b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25602,7 +25602,7 @@
 			(uuid "7baf7391-76a2-4b03-b8d2-6e5e7b3e8d24")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

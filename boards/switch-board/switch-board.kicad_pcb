@@ -1735,7 +1735,7 @@
 			(uuid "ccff09a6-7f4c-43d1-a5cc-12d701a8301f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

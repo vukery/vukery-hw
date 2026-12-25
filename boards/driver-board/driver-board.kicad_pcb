@@ -1597,7 +1597,7 @@
 			(uuid "579be94c-4142-481d-bb26-85da7ce4d32d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/Fuseholder_Clip-5x20mm_Littelfuse_111_Lateral_P18.80x5.00mm_D1.17mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3374,7 +3374,7 @@
 			(uuid "4ea0c4bb-5a03-469a-b1d7-23e343adbe79")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.step"
+		(model "${KIPRJMOD}/../../lib/vukery.3dshapes/RJ45_Amphenol_54602-x08_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
