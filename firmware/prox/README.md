@@ -10,7 +10,8 @@ chip code has been checked against ch32fun's headers but not compiled with a RIS
 ## What it does
 
 - **Times the oscillator:** TIM2 counts the coil oscillator on PA2 (its external clock input, with
-  TIM2 remap 5). At start it measures the oscillator for 1 ms and picks a cycle count for 2,000
+  TIM2 remap 5). The board also wires the oscillator to PA0 (TIM2 CH1 with no remap): if PA2 counts
+  nothing, the firmware counts on PA0 in external clock mode 1 instead, and `info` says which. At start it measures the oscillator for 1 ms and picks a cycle count for 2,000
   samples a second; each sample is the time of that many cycles against the 48 MHz clock.
 - **Detects the ball** ([prox_sense.c](prox_sense.c)): sums the last 4 samples (2 ms), follows a
   slow baseline (slower toward the ball side than away from it), learns the noise, and reports a
@@ -50,7 +51,8 @@ make -C firmware/prox test
 Install once (about 1 GB): the xPack RISC-V GCC, which has the C library headers ch32fun needs.
 Download the build for your computer from
 https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases, unpack it, and put its `bin`
-on your PATH. Then:
+on your PATH. On a Mac, Homebrew's `riscv64-unknown-elf-gcc` works too (ch32fun's default; tested
+with GCC 16.1). Then:
 
 ```sh
 make -C firmware/prox deps     # once: fetches ch32fun

@@ -202,6 +202,8 @@ def board_bom_lines():
     """Every line of every board's out/<board>-bom.csv, keyed like tools/combat_bom.py (MPN or Value)."""
     lines = {}
     for path in sorted(glob.glob(os.path.join(ROOT, 'boards', '*', 'out', '*-bom.csv'))):
+        if path.endswith('-jlc-bom.csv'):
+            continue                                     # JLC's assembly list: LCSC numbers, no MPN
         board = os.path.basename(os.path.dirname(os.path.dirname(path)))
         for row in csv.DictReader(open(path)):
             key = row['MPN'] or row['Value']

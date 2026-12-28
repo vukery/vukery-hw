@@ -5,7 +5,12 @@
 An accessory board that senses the steel ball **through the playfield**: screwed under ½" plywood,
 no hole or notch, it reports a ball rolling over it like a closed rollover switch. One per rollover.
 
-Status: **rev A designed, not yet ordered.** The board passes ERC and DRC. Rev A is a test batch:
+To build one by hand instead, see the [through-hole version](../proximity-rollover-switch-tht/):
+the same sensing, every part through-hole.
+
+Status: **rev A designed, not yet ordered.** The board passes ERC and DRC, and has had its
+[pre-order review](REVIEW.md) (one item left open:
+check rotations in JLC's preview). Rev A is a test batch:
 it proves the reach through 13 mm of ply before any are fitted to a game. Firmware:
 [firmware/prox](../../firmware/prox/) (tested on a computer, not yet run on a board).
 
@@ -37,12 +42,20 @@ it proves the reach through 13 mm of ply before any are fitted to a game. Firmwa
 
 ## Circuit
 
-- **Power:** XT30 IN (male) and OUT (female) straight through; from the 12 V line a reverse-blocking diode, HT7533 regulator to 3.3 V. USB power runs it too, so
-  it can be tested on the bench with only the USB cable.
+- **Power:** XT30 IN (male) and OUT (female) straight through. The board's own branch goes
+  through **F1, a 50 mA resettable fuse**, so a fault on the board trips F1 rather than drawing on
+  the chain; after it a 15 V TVS (D3) clamps spikes and wrong voltages (a sustained one trips F1),
+  then a reverse-blocking diode and an HT7533 regulator to 3.3 V. USB power runs it too, so it can
+  be tested on the bench with only the USB cable.
+- **Feed the chain from a protected output:** the 12 V for every rollover on the chain passes
+  through each board on a 1.2 mm track. Feed it from a fused or PTC output of **1.1 A or less**
+  (the core power board's NODE or 12 V AUX outputs), never straight off a power supply, so a short
+  anywhere on the chain trips that instead of heating a lead or track under the playfield.
 - **Output:** a 2N7002 pulls SW to ground while a ball is seen (12 V tolerant; the node's 4.7 kΩ
   pull-up sets the current). A red LED lights with it, for setting up.
 - **USB-C:** for flashing and for live readings while mounting it (signal and margin). A small
-  **BOOT** button holds USB D+ high at power-up to start the chip's built-in USB bootloader; it is
+  **BOOT** button holds USB D+ high at power-up to start the chip's built-in USB bootloader (a
+  100 kΩ holds D+ low otherwise, so a board on 12 V alone always starts its firmware); it is
   only needed for the first flash or to recover a board. After that the firmware restarts into
   the bootloader on command.
 

@@ -140,6 +140,7 @@
   boards:
   - driver-board
   - node-board
+  - proximity-rollover-switch-tht
   - rgb-board
   candidates:
   - mpn: 178MU0006
@@ -176,6 +177,7 @@
   footprint: D_DO-41_SOD81_P2.54mm_Vertical_AnodeUp
   boards:
   - node-board
+  - proximity-rollover-switch-tht
   candidates:
   - mpn: 1N5819
     mfr: null
@@ -255,6 +257,7 @@
   footprint: LED_D3.0mm
   boards:
   - driver-board
+  - proximity-rollover-switch-tht
   candidates:
   - mpn: 204-10SDRD/S530-A3-L
     mfr: Everlight
@@ -322,6 +325,18 @@
     digikey: 4878-2N3904CT-ND
     dropin: 'yes'
     note: 'formed leads (2.54 mm): bend to fit 1.27 mm'
+2N7000TA:
+  need: '2N7000 — onsemi N-MOSFET 60 V, TO-92 (S-G-D): pulls SW low'
+  footprint: TO-92_Inline
+  boards:
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: 2N7000TA
+    mfr: null
+    lcsc: C107290
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 4605X-101-103LF:
   need: 4x10k bussed — Bourns SIP-5, pin 1 common
   footprint: R_Array_SIP5
@@ -484,6 +499,31 @@
     lcsc: C962226
     dropin: 'yes'
     note: standard 4-way DIP
+AVR32DA28-I/SP:
+  need: AVR32DA28 — Microchip, 28-pin DIP; AVR64DA28 / AVR128DA28 fit too
+  footprint: DIP-28_W7.62mm
+  boards:
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: AVR32DA28-I/SP
+    mfr: null
+    lcsc: C3235566
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+B2B-XH-A:
+  need: SW, GND — JST XH 2-pin vertical header
+  footprint: JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  boards:
+  - proximity-rollover-switch
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: B2B-XH-A(LF)(SN)
+    mfr: JST
+    lcsc: C158012
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 BAT85:
   need: BAT85 — DATA clamp to 3.3 V, upright
   footprint: D_DO-35_SOD27_P2.54mm_Vertical_AnodeUp
@@ -808,11 +848,24 @@ ESMH800VNN103MA50U:
     digikey: null
     dropin: 'yes'
     note: as designed
+FG18C0G1H102JNT06:
+  need: '1nF C0G — TDK 1 nF 50 V C0G, 2.5 mm pitch: the tank (C0G drifts least)'
+  footprint: C_Disc_D3.0mm_W1.6mm_P2.50mm
+  boards:
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: FG18C0G1H102JNT06
+    mfr: null
+    lcsc: C1623153
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 FG18X7R1H474KRT00:
   need: 470nF — TDK 470 nF 50 V X7R, 2.5 mm pitch; watchdog timing
   footprint: C_Disc_D3.0mm_W1.6mm_P2.50mm
   boards:
   - node-board
+  - proximity-rollover-switch-tht
   candidates:
   - mpn: FG18X7R1H474KRT00
     mfr: TDK
@@ -1099,6 +1152,18 @@ KM226M025D11RR0VH2FP0:
     digikey: 25TWL22MEFC5X11-ND
     dropin: 'yes'
     note: 5 x 11, 2 mm pitch
+L78L05ACZ:
+  need: 78L05 — ST 5 V 100 mA, TO-92 (OUT-GND-IN)
+  footprint: TO-92_Inline
+  boards:
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: L78L05ACZ
+    mfr: null
+    lcsc: C57900
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 LLS1K103MELC:
   need: 10000uF 80V — Nichicon LS 35 x 52 mm snap-in (D-083); Rubycon 80USG10000MEFCSN35X50 also fits
   footprint: CP_Radial_D35.0mm_P10.00mm_SnapIn
@@ -1297,6 +1362,7 @@ MFR-12FTF52-100K:
   footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
   boards:
   - node-board
+  - proximity-rollover-switch-tht
   candidates:
   - mpn: MFR-12FTF52-100K
     mfr: null
@@ -1359,10 +1425,23 @@ MFR-12FTF52-1K:
   boards:
   - driver-board
   - node-board
+  - proximity-rollover-switch-tht
   candidates:
   - mpn: MFR-12FTF52-1K
     mfr: null
     lcsc: C1371015
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+MFR-12FTF52-1M:
+  need: 1M — Yageo 1/6 W metal film, upright
+  footprint: R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+  boards:
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: MFR-12FTF52-1M
+    mfr: null
+    lcsc: C1369542
     digikey: null
     dropin: 'yes'
     note: as designed
@@ -1821,6 +1900,7 @@ PREC040SAAN-RC:
   need: Servo header 1x3 — cut from a 40-pin 2.54 mm strip
   footprint: PinHeader_1x03_P2.54mm_Vertical
   boards:
+  - proximity-rollover-switch-tht
   - rgb-board
   candidates:
   - mpn: PREC040SAAN-RC
@@ -2012,6 +2092,30 @@ SL152R509:
     digikey: null
     dropin: 'yes'
     note: previous design part
+SN74HCU04N:
+  need: '74HCU04 — TI unbuffered hex inverter, DIP-14: the oscillator'
+  footprint: DIP-14_W7.62mm
+  boards:
+  - proximity-rollover-switch-tht
+  candidates:
+  - mpn: SN74HCU04N
+    mfr: null
+    lcsc: C2867641
+    digikey: null
+    dropin: 'yes'
+    note: as designed
+SXH-001T-P0.6:
+  need: JST XH crimp contact, 26-22 AWG — for XHP-2
+  footprint: ''
+  boards:
+  - proximity-rollover-switch
+  candidates:
+  - mpn: SXH-001T-P0.6
+    mfr: JST
+    lcsc: C140573
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 TC4538BP(N,F):
   need: 'CD4538BE — Toshiba TC4538BP, TI CD14538BE or onsemi MC14538BCPG; dual monostable (watchdog: genuine part
     only)'
@@ -2200,11 +2304,24 @@ WP710A10YD:
     digikey: 160-1961-ND
     dropin: 'yes'
     note: yellow diffused 3 mm
+XHP-2:
+  need: JST XH 2-pin housing — the plug for the prox J4 lead
+  footprint: ''
+  boards:
+  - proximity-rollover-switch
+  candidates:
+  - mpn: XHP-2
+    mfr: JST
+    lcsc: C144401
+    digikey: null
+    dropin: 'yes'
+    note: as designed
 XT30UPB-F:
   need: XT30 female (12 V OUT) — Amass vertical PCB
   footprint: AMASS_XT30UPB-F_1x02_P5.0mm_Vertical
   boards:
   - core-power-board
+  - proximity-rollover-switch-tht
   - rails-board
   - rgb-board
   candidates:
@@ -2224,6 +2341,7 @@ XT30UPB-M:
   footprint: AMASS_XT30UPB-M_1x02_P5.0mm_Vertical
   boards:
   - node-board
+  - proximity-rollover-switch-tht
   - rgb-board
   candidates:
   - mpn: XT30UPB-M

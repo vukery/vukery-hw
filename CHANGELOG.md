@@ -25,3 +25,13 @@ One entry per board revision. A revision is fixed once released to `production/`
   LM2576HVT-ADJ bay for 24 V (~3 A) with its 220 uH toroid clamped in the middle; 5×20-fused
   12 V out on XT60; MF-R400 PTC, light and test point on each output. Autorouted with net
   classes, regulator nets on the top layer.
+- **proximity-rollover-switch rev A:** 86 × 33 mm, JLC-assembled; etched 28 mm two-layer spiral
+  in a 74LVC1G04 Pierce oscillator with C0G tank capacitors, counted by a CH32X035 (TIM2 on PA2,
+  PA0 fallback); 12 V straight through on a 1.2 mm track between XT30s, the board's own branch on
+  a 50 mA PTC then an SMAJ15A TVS; HT7533 to 3.3 V; 2N7002 output on JST XH; USB-C for power,
+  readings and flashing (BOOT button, D+ held low by 100 kΩ otherwise). Pre-order review in
+  `boards/proximity-rollover-switch/REVIEW.md`.
+- **proximity-rollover-switch-tht rev A:** 98 × 33 mm; the SMT rollover switch's sensing, every
+  part through-hole (87 joints): 74HCU04 Pierce oscillator on the etched 28 mm spiral (net tie at
+  its centre), AVR32DA28 timing it in hardware (TCA0 counts, TCB0 captures at 24 MHz); 78L05 from
+  12 V on XT30 IN/OUT; 2N7000 output on JST XH; 5-pin UPDI + serial header.

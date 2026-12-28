@@ -10,3 +10,5 @@ prox/prox_ext.bin
 prox/prox.hex
 prox/prox.lst
 prox/prox.map
+prox-tht/prox.elf
+prox-tht/prox.hex

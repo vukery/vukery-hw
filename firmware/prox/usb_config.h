@@ -65,14 +65,14 @@ struct usb_string_descriptor_struct {
 	uint16_t wString[];
 };
 #define PROX_STR(name, text) \
-	const static struct usb_string_descriptor_struct name __attribute__((section(".rodata"))) = \
+	static const struct usb_string_descriptor_struct name __attribute__((section(".rodata"))) = \
 		{ sizeof(text), 3, { text } }
-const static struct usb_string_descriptor_struct prox_lang __attribute__((section(".rodata"))) = { 4, 3, { 0x0409 } };
+static const struct usb_string_descriptor_struct prox_lang __attribute__((section(".rodata"))) = { 4, 3, { 0x0409 } };
 PROX_STR(prox_str_maker, u"vukery");
 PROX_STR(prox_str_product, u"vukery prox");
 PROX_STR(prox_str_serial, u"0");
 
-const static struct descriptor_list_struct {
+static const struct descriptor_list_struct {
 	uint32_t lIndexValue; // language/index << 16 | type << 8 | string index
 	const uint8_t *addr;
 	uint8_t length;

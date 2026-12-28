@@ -89,8 +89,8 @@ bool prox_step(prox *p, uint32_t raw)
 		return false;
 	}
 
-	// One tick is about 40 ppm of a single sample, so the detector works on the sum of the last
-	// few: finer steps for a short delay (4 samples is 2 ms).
+	// One tick is about 40 ppm of a single sample (80 on the 24 MHz through-hole board), so the
+	// detector works on the sum of the last few: finer steps for a short delay (4 samples is 2 ms).
 	bool full = p->wn == p->cfg.avg;
 	p->wsum += raw - (full ? p->win[p->wi] : 0);
 	p->win[p->wi] = raw;
@@ -173,9 +173,10 @@ bool prox_step(prox *p, uint32_t raw)
 		}
 	} else if (s < off) {
 		// No ball: follow the baseline and learn the noise.
-		int64_t x = (int64_t)ticks << BQ;
-		int shift = (s < 0) ? BASE_FAST : BASE_SLOW;
-		p->base_q += (x - p->base_q) / (1 << shift);
+		// Constant divisors (not a variable shift): an 8-bit chip does these as shifts, where a
+		// 64-bit division would take thousands of cycles.
+		int64_t dx = ((int64_t)ticks << BQ) - p->base_q;
+		p->base_q += (s < 0) ? dx / (1 << BASE_FAST) : dx / (1 << BASE_SLOW);
 		int64_t a = s < 0 ? -(int64_t)s : s;
 		if (a > 500000) a = 500000;
 		int64_t n = (a << NQ) - (int64_t)p->noise_q;

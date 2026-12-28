@@ -10,7 +10,16 @@ static int checks, failed;
 	printf(__VA_ARGS__); printf("\n"); } } while (0)
 
 #define RATE 2000          // samples a second
-#define T0 24000.0         // ticks per sample with no ball (about 1.8 MHz oscillator, 900 cycles)
+// Ticks per sample with no ball: 24,000 on rev A (48 MHz clock, about 1.8 MHz oscillator, 900
+// cycles); 12,000 on the through-hole board (24 MHz clock). The tests run at both.
+static double T0 = 24000.0;
+static int AVG = 4; // samples summed: 4 on rev A, 8 on the through-hole board (the same 10 ppm step)
+
+static void defaults(prox_cfg *c)
+{
+	prox_cfg_default(c);
+	c->avg = (uint8_t)AVG;
+}
 
 static uint32_t rng = 12345;
 static double gauss(void) // sum of uniforms: near enough to normal for this
@@ -23,11 +32,19 @@ static double gauss(void) // sum of uniforms: near enough to normal for this
 	return s - 6.0;
 }
 
-// Samples with the given ball signal (ppm), baseline offset (ppm) and noise (ppm, 1 sigma).
+// Samples with the given ball signal (ppm), baseline offset (ppm) and noise (ppm, 1 sigma). Like
+// the timers, which capture back-to-back periods, each sample is the difference of two rounded
+// timestamps: the rounding carries over, so a sum of samples is right to one tick.
+static double t_exact;
+static long long t_said;
 static uint32_t sample(double ball_ppm, double drift_ppm, double noise_ppm)
 {
 	double ppm = ball_ppm - drift_ppm + noise_ppm * gauss();
-	return (uint32_t)lround(T0 * (1.0 - ppm * 1e-6));
+	t_exact += T0 * (1.0 - ppm * 1e-6);
+	long long now = llround(t_exact);
+	uint32_t ticks = (uint32_t)(now - t_said);
+	t_said = now;
+	return ticks;
 }
 
 typedef struct { int samples_on; int rises; int longest; } run_t;
@@ -49,7 +66,7 @@ static run_t run(prox *p, int n, double ball, double drift, double noise)
 static void ready(prox *p, double noise)
 {
 	prox_cfg c;
-	prox_cfg_default(&c);
+	defaults(&c);
 	prox_init(p, &c);
 	run(p, 2 * RATE, 0, 0, noise); // settle, calibrate and learn the noise
 }
@@ -58,7 +75,7 @@ static void t_startup(void)
 {
 	prox p;
 	prox_cfg c;
-	prox_cfg_default(&c);
+	defaults(&c);
 	prox_init(&p, &c);
 	run_t r = run(&p, c.avg + c.settle + c.calib, 5000, 0, 3); // even with steel there, no output until running
 	CHECK(r.samples_on == 0, "output during calibration (%d)", r.samples_on);
@@ -70,13 +87,13 @@ static void t_calib_ball(void)
 {
 	prox p;
 	prox_cfg c;
-	prox_cfg_default(&c);
+	defaults(&c);
 	prox_init(&p, &c);
 	run(&p, 300, 0, 0, 8);
 	run(&p, 60, 3000, 0, 8); // a ball rolls past during calibration
 	run(&p, RATE, 0, 0, 8);
 	CHECK(p.phase == PROX_RUN, "not running");
-	int32_t base_err = (int32_t)(p.base_q / (1 << 20)) - 4 * 24000;
+	int32_t base_err = (int32_t)(p.base_q / (1 << 20)) - (int32_t)(AVG * T0);
 	CHECK(base_err > -10 && base_err < 10, "baseline off by %d ticks after a ball in calibration", base_err);
 	run_t r = run(&p, 5 * RATE, 0, 0, 8);
 	CHECK(r.rises == 0, "false balls after calibration with a ball");
@@ -88,7 +105,7 @@ static void t_quiet(void)
 	ready(&p, 8);
 	run_t r = run(&p, 60 * RATE, 0, 0, 8);
 	CHECK(r.rises == 0, "false balls on noise: %d", r.rises);
-	CHECK(prox_noise(&p) >= 1 && prox_noise(&p) <= 10, "noise estimate %u (sigma 8, summed over 4)", prox_noise(&p));
+	CHECK(prox_noise(&p) >= 1 && prox_noise(&p) <= 10, "noise estimate %u (sigma 8, summed)", prox_noise(&p));
 }
 
 static void t_ball(void)
@@ -194,7 +211,7 @@ static void t_noisy(void)
 	prox p;
 	ready(&p, 60);
 	run(&p, 5 * RATE, 0, 0, 60);
-	CHECK(prox_threshold(&p) > 200, "threshold %u did not rise with noise", prox_threshold(&p));
+	CHECK(prox_threshold(&p) > p.cfg.on_min_ppm + 25, "threshold %u did not rise with noise", prox_threshold(&p));
 	run_t r = run(&p, 60 * RATE, 0, 0, 60);
 	CHECK(r.rises == 0, "false balls on heavy noise: %d", r.rises);
 	r = run(&p, 60, 2000, 0, 60);
@@ -214,7 +231,7 @@ static void t_peak(void)
 	CHECK(pk < 950, "peak not reset: %d", pk);
 }
 
-int main(void)
+static void suite(void)
 {
 	t_startup();
 	t_calib_ball();
@@ -229,6 +246,23 @@ int main(void)
 	t_range();
 	t_noisy();
 	t_peak();
+}
+
+int main(void)
+{
+	// rev A: 48 MHz, 4 summed; through-hole: 24 MHz, 8 summed (its firmware sets avg = 8)
+	static const double clocks[] = {24000.0, 12000.0};
+	static const int avgs[] = {4, 8};
+	for (int i = 0; i < 2; i++) {
+		int before = failed;
+		T0 = clocks[i];
+		AVG = avgs[i];
+		rng = 12345;
+		t_exact = 0;
+		t_said = 0;
+		suite();
+		printf("ticks per sample %.0f, %d summed: %s\n", T0, AVG, failed == before ? "ok" : "FAILED");
+	}
 	printf("%d checks, %d failed\n", checks, failed);
 	return failed != 0;
 }

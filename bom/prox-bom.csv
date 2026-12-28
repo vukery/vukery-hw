@@ -1,0 +1,6 @@
+MPN,Value,Footprint,Need,Buy,Used on,Note
+XT30UPB-M,XT30 male (12 V IN),AMASS_XT30UPB-M_1x02_P5.0mm_Vertical,5,10,proximity-rollover-switch J1,"Amass, vertical PCB; hand-fitted"
+XT30UPB-F,XT30 female (12 V OUT),AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,5,10,proximity-rollover-switch J2,"Amass, vertical PCB; hand-fitted"
+B2B-XH-A,"SW, GND",JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,5,10,proximity-rollover-switch J4,JST XH 2-pin; hand-fitted
+XHP-2,JST XH 2-pin housing,,5,10,proximity-rollover-switch J4 plug,"JST; the plug for J4 (SW, GND)"
+SXH-001T-P0.6,JST XH crimp contact,,10,15,proximity-rollover-switch J4 plug,"JST, 26-22 AWG; spares for bad crimps"

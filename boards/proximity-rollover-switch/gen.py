@@ -31,9 +31,12 @@ USB = (('Connector_USB', 'USB_C_Receptacle_HRO_TYPE-C-31-M-12'), 'USB-C', 'TYPE-
 BTN = (('Button_Switch_SMD', 'SW_Push_1P1T_XKB_TS-1187A'), 'BOOT', 'TS-1187A-B-A-B', 'XKB 5.1 mm tact switch', 'C318884')
 FET = (('Package_TO_SOT_SMD', 'SOT-23'), '2N7002', '2N7002', 'N-MOSFET 60 V: pulls SW low', 'C8545')
 SCH_D = (('Diode_SMD', 'D_SMA'), 'SS14', 'SS14', '1 A 40 V Schottky', 'C2480')
-TVS = (('Diode_SMD', 'D_SMA'), 'SMAJ15A', 'SMAJ15A', 'optional: fit for long or noisy 12 V runs', 'C113958')
+PTC = (('Fuse', 'Fuse_1206_3216Metric'), 'PTC 50 mA', 'BSMD1206-005-60V',
+       'BHFUSE 50 mA hold, ~150 mA trip, 60 V: limits a fault on this board (the chain is fused at its source)', 'C883115')
+TVS = (('Diode_SMD', 'D_SMA'), 'SMAJ15A', 'SMAJ15A',
+       'clamps spikes and wrong voltages after F1: a sustained one trips F1 instead of reaching the regulator', 'C113958')
 LED = (('LED_SMD', 'LED_0603_1608Metric'), 'red', 'KT-0603R', '0603 red: ball seen', 'C2286')
-C1N = (C06, '1nF', 'CL10B102KB8NNNC', 'X7R 50 V: the tank (firmware tracks its drift)', 'C1588')
+C1N = (C06, '1nF C0G', 'CL10C102JB8NNNC', 'C0G 50 V: the tank (C0G: no temperature drift or microphonics to speak of)', 'C163508')
 C100N = (C06, '100nF', 'CC0603KRX7R9BB104', 'X7R 50 V', 'C14663')
 C10U = (C08, '10uF 25V', 'CL21A106KAYNNNE', 'X5R 25 V', 'C15850')
 R0 = (R06, '0R', '0603WAF0000T5E', 'link at the coil centre, between the two spiral layers', 'C21189')
@@ -49,10 +52,14 @@ XOUT = (('Connector_AMASS', 'AMASS_XT30UPB-F_1x02_P5.0mm_Vertical'), 'XT30 femal
 OUTJ = (('Connector_JST', 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical'), 'SW, GND', 'B2B-XH-A', 'JST XH 2-pin; hand-fitted', 'C158012')
 SWD = (('Connector_PinHeader_1.27mm', 'PinHeader_1x04_P1.27mm_Vertical'), 'SWD', '-', 'pads only: 3V3, DIO, CLK, GND', '')
 
-# CH32X035G8U6 pins used (datasheet V2.2): 2 VDD, 29 GND (pad), 7 PA2 = TIM2 external clock (oscillator
-# in), 8 PA3 = ADC (12 V sense), 9 PA4 = output FET, 10 PA5 = LED, 24/25 SWD, 26/27 USB D-/D+.
-# PC17 (D+) high at power-on enters the USB bootloader: that is the BOOT button.
-MCU_NETS = {'2': '+3V3', '29': 'GND', '7': 'OSC', '8': 'VSENSE', '9': 'OUT_G', '10': 'LED_DRV',
+# CH32X035G8U6 pins used (datasheet V2.2, checked; numbers match KiCad's symbol): 2 VDD, 29 GND (pad),
+# 7 PA2 = TIM2 external clock (oscillator in: T2ET_5, TIM2 remap 5), 5 PA0 = the same net on TIM2 CH1 with
+# no remap (T2C1; a fallback, the firmware tries both), 8 PA3 = output FET, 9 PA4 = ADC channel 4 (12 V
+# sense; not PA3: channels 3, 7, 11 and 15 are missing on some lots, datasheet note 3), 10 PA5 = LED,
+# 24/25 SWD, 26/27 USB D-/D+. PC17 (D+) high at power-on enters the USB bootloader (note 8): BOOT
+# pulls it up, R12 holds it low otherwise (on 12 V with no USB it would float). PB1/PB5 and
+# PC10/PC11 are bonded to other pins inside this package (notes 4, 5): all unused here.
+MCU_NETS = {'2': '+3V3', '29': 'GND', '7': 'OSC', '5': 'OSC', '8': 'OUT_G', '9': 'VSENSE', '10': 'LED_DRV',
             '24': 'SWCLK', '25': 'SWDIO', '26': 'USB_DM', '27': 'USB_DP'}
 MCU_NC = [str(n) for n in range(1, 29) if str(n) not in MCU_NETS]
 MCU_NCN = {p: kigen.nc_net('MCU_WCH_RiscV', 'CH32X035G8U6', 'U1', p) for p in MCU_NC}
@@ -76,17 +83,19 @@ S('Regulator_Linear', 'HT75xx-1-SOT89', 'U3', LDO, 60, 150, {'1': 'GND', '2': 'V
 S('Connector', 'USB_C_Receptacle_USB2.0_16P', 'J3', USB, 240, 90, USB_NETS, ['A8', 'B8'])
 S('Switch', 'SW_Push', 'SW1', BTN, 240, 150, {'1': '+3V3', '2': 'BOOT'})
 S('Device', 'R', 'R4', R4K7, 260, 150, {'1': 'BOOT', '2': 'USB_DP'})
+S('Device', 'R', 'R12', R100K, 275, 150, {'1': 'USB_DP', '2': 'GND'})
 S('Device', 'R', 'R6', R5K1, 280, 130, {'1': 'CC1', '2': 'GND'})
 S('Device', 'R', 'R7', R5K1, 295, 130, {'1': 'CC2', '2': 'GND'})
 S('Transistor_FET', 'Q_NMOS_GSD', 'Q1', FET, 200, 170, {'1': 'OUT_G', '2': 'GND', '3': 'SW'})
 S('Device', 'R', 'R8', R100K, 185, 180, {'1': 'OUT_G', '2': 'GND'})
 S('Device', 'R', 'R9', R1K, 200, 200, {'1': 'LED_DRV', '2': 'LED_A'})
 S('Device', 'LED', 'D4', LED, 215, 200, {'1': 'GND', '2': 'LED_A'})
-S('Device', 'R', 'R10', R100K, 120, 170, {'1': '+12V', '2': 'VSENSE'})
+S('Device', 'R', 'R10', R100K, 120, 170, {'1': '12V_F', '2': 'VSENSE'})
 S('Device', 'R', 'R11', R10K, 135, 170, {'1': 'VSENSE', '2': 'GND'})
-S('Device', 'D_Schottky', 'D1', SCH_D, 30, 140, {'1': 'VIN', '2': '+12V'})
+S('Device', 'Polyfuse', 'F1', PTC, 30, 125, {'1': '+12V', '2': '12V_F'})
+S('Device', 'D_Schottky', 'D1', SCH_D, 30, 140, {'1': 'VIN', '2': '12V_F'})
 S('Device', 'D_Schottky', 'D2', SCH_D, 30, 160, {'1': 'VIN', '2': 'VBUS'})
-S('Device', 'D_Zener', 'D3', TVS, 15, 150, {'1': '+12V', '2': 'GND'}, dnp=True)
+S('Device', 'D_Zener', 'D3', TVS, 15, 150, {'1': '12V_F', '2': 'GND'})
 S('Device', 'C', 'C3', C10U, 45, 150, {'1': 'VIN', '2': 'GND'})
 S('Device', 'C', 'C4', C10U, 80, 150, {'1': '+3V3', '2': 'GND'})
 S('Device', 'C', 'C5', C100N, 120, 130, {'1': '+3V3', '2': 'GND'})
@@ -112,13 +121,13 @@ kigen.project_file(os.path.join(HERE, NAME + '.kicad_pro'), NAME)
 kigen.lib_tables(HERE, ['MCU_WCH_RiscV', '74xGxx', 'Regulator_Linear', 'Connector', 'Connector_Generic', 'Switch',
                         'Transistor_FET', 'Device', 'Mechanical', 'power'],
                  ['Package_DFN_QFN', 'Package_TO_SOT_SMD', 'Connector_USB', 'Button_Switch_SMD', 'Diode_SMD', 'LED_SMD',
-                  'Resistor_SMD', 'Capacitor_SMD', 'Connector_AMASS', 'Connector_JST',
+                  'Resistor_SMD', 'Capacitor_SMD', 'Fuse', 'Connector_AMASS', 'Connector_JST',
                   'Connector_PinHeader_1.27mm', 'MountingHole'])
 
 # ------------------------------------------------------------------ board
 h = kigen.board_helpers(pcbnew)
 b = h['new_board'](W, D, SCH)
-names = ['GND', '+3V3', 'VIN', '+12V', 'VBUS', 'COIL_A', 'COIL_B', 'OSC_Y', 'OSC', 'VSENSE', 'OUT_G', 'SW',
+names = ['GND', '+3V3', 'VIN', '+12V', '12V_F', 'VBUS', 'COIL_A', 'COIL_B', 'OSC_Y', 'OSC', 'VSENSE', 'OUT_G', 'SW',
          'LED_DRV', 'LED_A', 'SWDIO', 'SWCLK', 'USB_DP', 'USB_DM', 'CC1', 'CC2', 'BOOT']
 nets = h['nets'](b, ['/' + n for n in names] + list(MCU_NCN.values()) + list(USB_NCN.values()) + [INV_NC])
 N = lambda n: nets['/' + n]
@@ -185,7 +194,7 @@ h['via'](b, N('COIL_B'), *A(*LB))   # lead B comes up here; joined to C2 below
 put('C3', C10U, 35.5, 6.5, 90, {'1': 'VIN', '2': 'GND'})
 put('U3', LDO, 40.0, 6.5, 90, {'1': 'GND', '2': 'VIN', '3': '+3V3'})
 put('C4', C10U, 44.5, 6.5, 90, {'1': '+3V3', '2': 'GND'})
-put('D1', SCH_D, 40.0, 12.0, 180, {'1': 'VIN', '2': '+12V'})
+put('D1', SCH_D, 40.0, 12.0, 180, {'1': 'VIN', '2': '12V_F'})
 put('C1', C1N, 35.5, 16.5, 90, {'1': 'COIL_A', '2': 'GND'})
 put('C2', C1N, 35.5, 22.0, 270, {'1': 'COIL_B', '2': 'GND'})
 put('C6', C100N, 39.0, 15.4, 0, {'1': '+3V3', '2': 'GND'})
@@ -201,9 +210,10 @@ put('U1', MCU, 51.5, 16.5, 0, MCU_NETS, nc=MCU_NCN)
 for p in fps['U1'].Pads():
     if p.GetNumber() == '':
         p.SetNet(N('GND'))
-put('R10', R100K, 51.5, 21.5, 0, {'1': '+12V', '2': 'VSENSE'})
+put('R10', R100K, 51.5, 21.5, 0, {'1': '12V_F', '2': 'VSENSE'})
 put('R11', R10K, 51.5, 23.4, 0, {'1': 'VSENSE', '2': 'GND'})
 put('R4', R4K7, 46.6, 28.3, 0, {'1': 'BOOT', '2': 'USB_DP'})
+put('R12', R100K, 46.6, 26.6, 0, {'1': 'USB_DP', '2': 'GND'})
 put('D4', LED, 51.0, 28.3, 0, {'1': 'GND', '2': 'LED_A'})
 put('R9', R1K, 54.5, 28.3, 0, {'1': 'LED_DRV', '2': 'LED_A'})
 # coil leads straight to the tank capacitors: A on the top layer, B up through its via
@@ -231,13 +241,19 @@ for ref in ('J1', 'J2'):
     for it in list(fps[ref].GraphicalItems()):
         if isinstance(it, pcbnew.PCB_TEXT) and it.GetText() == '+':
             fps[ref].Remove(it)
+# the 12 V chain passes straight through: a wide track on the top (the back pour stays whole), so a
+# short further down the chain trips the upstream fuse or PTC long before this track gets warm. The
+# only other unfused copper is F1's own feed, 1 mm wide: everything on the board is behind F1.
+h['track'](b, N('+12V'), [h['pad_xy'](fps['J1'], '2'), h['pad_xy'](fps['J2'], '2')], FC, 1.2, locked=True)
+put('F1', PTC, 70.0, 16.0, 0, {'1': '+12V', '2': '12V_F'})
+h['track'](b, N('+12V'), [A(66.5, 16.0), h['pad_xy'](fps['F1'], '1')], FC, 1.0, locked=True)
 put('J4', OUTJ, 62.5, 19.0, 90, {'1': 'SW', '2': 'GND'})
 for p in fps['J4'].Pads():
     p.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
 put('R8', R100K, 69.5, 9.0, 0, {'1': 'OUT_G', '2': 'GND'})
 put('Q1', FET, 69.5, 12.2, 0, {'1': 'OUT_G', '2': 'GND', '3': 'SW'})
 put('J5', SWD, 70.0, 23.2, 90, {'1': '+3V3', '2': 'SWDIO', '3': 'SWCLK', '4': 'GND'}, dnp=True)
-put('D3', TVS, 74.6, 29.5, 0, {'1': '+12V', '2': 'GND'}, dnp=True)
+put('D3', TVS, 74.6, 29.5, 0, {'1': '12V_F', '2': 'GND'})
 put('J3', USB, 81.6, 16.5,   # shell 0.4 mm back from the edge, so its silkscreen stays on the board
     90, USB_NETS, nc=USB_NCN)
 put('R6', R5K1, 75.6, 14.0, 90, {'1': 'CC1', '2': 'GND'})
@@ -246,8 +262,11 @@ for p in fps['J3'].Pads():
     if p.GetNumber() == 'SH':
         p.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)   # shell lugs join the pour solid
 # ground stitching between the columns, so the two pours stay one ground
-for x, y in ((46.5, 24.6), (57.0, 9.0), (57.0, 24.0), (66.5, 8.6), (66.5, 25.0), (79.5, 9.5), (79.5, 23.8), (44.5, 31.0), (73.8, 25.3)):
+for x, y in ((46.5, 24.6), (57.0, 9.0), (57.0, 24.0), (79.5, 9.5), (79.5, 23.8), (44.5, 31.0), (73.8, 25.3)):
     h['via'](b, N('GND'), *A(x, y))
+for dx in (-0.65, 0.65):                    # thermal vias in the micro's centre pad, before routing
+    for dy in (-0.65, 0.65):                # so the router keeps clear of them
+        h['via'](b, N('GND'), *A(51.5 + dx, 16.5 + dy))
 
 # ------------------------------------------------------------------ silkscreen
 TX = lambda t, x, y, size=0.8, **kw: h['text'](b, t, *A(x, y), size, **kw)
@@ -283,25 +302,30 @@ if not os.environ.get("NOROUTE"):   # NOROUTE=1: placement only, for a quick loo
 
 
 def prune_stubs():
-    """Drop the thin QFN stubs the router did not use (it joined the pad directly instead)."""
+    """The thin QFN stubs: keep each one only as far as the router uses it. Joined at its tip, it
+    stays whole; joined partway along, it is cut back to that point; not joined, it goes."""
     tracks = list(b.GetTracks())
     for t in tracks:
         if t.GetClass() != 'PCB_TRACK' or abs(pcbnew.ToMM(t.GetWidth()) - 0.18) > 0.001:
             continue
-        used = False
+        seg = pcbnew.SEG(t.GetStart(), t.GetEnd())
+        reach = None                                        # farthest point along the stub that is used
         for o in tracks:
             if o is t or o.GetNetCode() != t.GetNetCode():
                 continue
             if o.GetClass() == 'PCB_VIA':
-                d = (o.GetPosition() - t.GetEnd()).EuclideanNorm()
-                ow = o.GetWidth(pcbnew.F_Cu)
+                ends, ow = [o.GetPosition()], o.GetWidth(pcbnew.F_Cu)
             else:
-                d = pcbnew.SEG(o.GetStart(), o.GetEnd()).Distance(t.GetEnd())
-                ow = o.GetWidth()
-            if d < (ow + t.GetWidth()) / 2:                # copper overlaps the stub's tip
-                used = True
-        if not used:
+                ends, ow = [o.GetStart(), o.GetEnd()], o.GetWidth()
+            for e in ends:
+                if seg.Distance(e) < (ow + t.GetWidth()) / 2:
+                    d = (seg.NearestPoint(e) - t.GetStart()).EuclideanNorm()
+                    if d > pcbnew.FromMM(0.3) and (reach is None or d > reach[0]):   # past the pad itself
+                        reach = (d, seg.NearestPoint(e))
+        if reach is None:
             b.Remove(t)
+        elif (reach[1] - t.GetEnd()).EuclideanNorm() > pcbnew.FromMM(0.01):
+            t.SetEnd(reach[1])
 
 
 def stitch():
@@ -324,9 +348,10 @@ def stitch():
 
 
 prune_stubs()
-for dx in (-0.65, 0.65):                    # thermal vias in the micro's centre pad
-    for dy in (-0.65, 0.65):
-        h['via'](b, N('GND'), *A(51.5 + dx, 16.5 + dy))
+for ref, pad in (('C4', '2'), ('R11', '2')):    # tracks crowd these ground pads' thermal spokes
+    for p in fps[ref].Pads():
+        if p.GetNumber() == pad:
+            p.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
 print('ground stitching vias:', stitch())
 h['pour'](b, N('GND'), W, D)
 pcbnew.SaveBoard(os.path.join(HERE, NAME + '.kicad_pcb'), b)

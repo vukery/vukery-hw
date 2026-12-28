@@ -4,10 +4,15 @@
 //
 // Pins (boards/proximity-rollover-switch):
 //   PA2  oscillator in: TIM2's external clock (ETR, with TIM2 remap 5)
-//   PA3  12 V sense, ADC channel 3, through 100k / 10k
-//   PA4  output FET gate: high pulls SW to ground (= ball)
+//   PA0  the same oscillator net: TIM2 CH1 with no remap, counted in external clock mode 1. A
+//        fallback in case remap 5 does not put ETR on PA2 (not yet checked on a chip): the
+//        firmware tries PA2 first, then PA0, and `info` says which one counts.
+//   PA3  output FET gate: high pulls SW to ground (= ball)
+//   PA4  12 V sense, ADC channel 4, through 100k / 10k (not PA3: channel 3 is missing on some
+//        lots, datasheet note 3)
 //   PA5  LED
-//   PC16/PC17 USB (PC17 held high at power-on by BOOT starts the chip's own USB bootloader)
+//   PC16/PC17 USB (PC17 held high at power-on by BOOT starts the chip's own USB bootloader;
+//        a 100k holds it low otherwise)
 #include <stdio.h>
 #include <string.h>
 
@@ -18,10 +23,11 @@
 #define PROX_VERSION "0.1.0"
 
 #define PIN_OSC    PA2
-#define PIN_VSENSE PA3
-#define PIN_OUT    PA4
+#define PIN_OSC_B  PA0
+#define PIN_OUT    PA3
+#define PIN_VSENSE PA4
 #define PIN_LED    PA5
-#define ADC_VSENSE 3
+#define ADC_VSENSE 4
 
 #define SAMPLE_HZ 2000
 #define TICKS_MS (FUNCONF_SYSTEM_CORE_CLOCK / 1000)
@@ -39,6 +45,7 @@ static volatile uint32_t last_note;
 static uint32_t cycles;   // oscillator cycles per sample
 static uint32_t osc_hz;   // measured at start
 static uint32_t etr_div;  // ETR prescaler (1, 2, 4 or 8) for a fast oscillator
+static int osc_pa0;       // 0: ETR on PA2 (remap 5); 1: CH1 on PA0 (no remap, external clock mode 1)
 
 void TIM2_IRQHandler(void) __attribute__((interrupt));
 void TIM2_IRQHandler(void)
@@ -55,8 +62,18 @@ static void tim2_start(uint32_t reload, int irq)
 {
 	TIM2->CTLR1 = 0;
 	TIM2->DMAINTENR = 0;
-	uint16_t etps = etr_div == 8 ? TIM_ETPS : etr_div == 4 ? TIM_ETPS_1 : etr_div == 2 ? TIM_ETPS_0 : 0;
-	TIM2->SMCFGR = TIM_ECE | etps; // external clock mode 2 from ETR, rising edge, no filter
+	if (osc_pa0) {
+		// external clock mode 1: count rising edges of TI1 (CH1 on PA0), no prescaler
+		AFIO->PCFR1 &= ~AFIO_PCFR1_TIM2_REMAP;
+		TIM2->CCER = 0;
+		TIM2->CHCTLR1 = TIM_CC1S_0;                         // CC1 is an input, mapped on TI1
+		TIM2->SMCFGR = TIM_SMS | TIM_TS_2 | TIM_TS_0;       // SMS = 111, trigger TI1FP1
+	} else {
+		AFIO->PCFR1 = (AFIO->PCFR1 & ~AFIO_PCFR1_TIM2_REMAP) | (5u << 18); // TIM2_ETR on PA2
+		uint16_t etps = etr_div == 8 ? TIM_ETPS : etr_div == 4 ? TIM_ETPS_1 : etr_div == 2 ? TIM_ETPS_0 : 0;
+		TIM2->CHCTLR1 = 0;
+		TIM2->SMCFGR = TIM_ECE | etps; // external clock mode 2 from ETR, rising edge, no filter
+	}
 	TIM2->PSC = 0;
 	TIM2->ATRLR = (uint16_t)(reload - 1);
 	TIM2->SWEVGR = TIM_UG;
@@ -66,8 +83,9 @@ static void tim2_start(uint32_t reload, int irq)
 	TIM2->CTLR1 = TIM_ARPE | TIM_CEN;
 }
 
-// Counts the oscillator for 1 ms; returns its frequency in Hz (0 if it is not running).
-static uint32_t osc_measure(void)
+// Counts the oscillator for 1 ms on the input chosen by osc_pa0; returns its frequency in Hz (0
+// if nothing is counted).
+static uint32_t osc_measure_on(void)
 {
 	NVIC_DisableIRQ(TIM2_IRQn);
 	etr_div = 1;
@@ -78,9 +96,21 @@ static uint32_t osc_measure(void)
 		uint32_t n = TIM2->CNT;
 		uint32_t hz = n * 1000 * etr_div;
 		// The ETR input must stay well under a quarter of 48 MHz after its prescaler.
-		if (hz / etr_div > 8000000 && etr_div < 8) { etr_div *= 2; continue; }
+		if (!osc_pa0 && hz / etr_div > 8000000 && etr_div < 8) { etr_div *= 2; continue; }
 		return n < 20 ? 0 : hz;
 	}
+}
+
+// PA2 (ETR) first; if it counts nothing, PA0 (CH1). Both pins are on the oscillator net.
+static uint32_t osc_measure(void)
+{
+	osc_pa0 = 0;
+	uint32_t hz = osc_measure_on();
+	if (hz) return hz;
+	osc_pa0 = 1;
+	hz = osc_measure_on();
+	if (!hz) osc_pa0 = 0;
+	return hz;
 }
 
 static int osc_run(void)
@@ -180,8 +210,8 @@ void HandleUSBInput(int numbytes, uint8_t *data)
 
 static void cmd_info(void)
 {
-	printf("vukery-prox " PROX_VERSION " osc=%luHz cycles=%lu div=%lu rate=%d thr=%lu\r\n",
-	       (unsigned long)osc_hz, (unsigned long)cycles, (unsigned long)etr_div, SAMPLE_HZ,
+	printf("vukery-prox " PROX_VERSION " osc=%luHz on=%s cycles=%lu div=%lu rate=%d thr=%lu\r\n",
+	       (unsigned long)osc_hz, osc_pa0 ? "PA0" : "PA2", (unsigned long)cycles, (unsigned long)etr_div, SAMPLE_HZ,
 	       (unsigned long)prox_threshold(&det));
 }
 
@@ -217,6 +247,15 @@ int main(void)
 {
 	SystemInit();
 	funGpioInitAll();
+	// Unused pins: pulled up, not floating (the datasheet's advice for the lowest current). Only
+	// pins this package brings out; PB5 shares PB1's pad and PC10/PC11 share the USB pins, so
+	// those are left alone.
+	static const uint8_t unused[] = { PA1, PA6, PA7, PB0, PB1, PB3, PB4, PB6, PB7, PB8, PB9,
+	                                  PB10, PB11, PB12, PC0, PC3, PC14, PC15 };
+	for (unsigned i = 0; i < sizeof unused; i++) {
+		funPinMode(unused[i], GPIO_CFGLR_IN_PUPD);
+		funDigitalWrite(unused[i], 1);
+	}
 	RCC->APB2PCENR |= RCC_APB2Periph_AFIO;
 	RCC->APB1PCENR |= RCC_APB1Periph_TIM2;
 
@@ -225,8 +264,8 @@ int main(void)
 	funPinMode(PIN_LED, GPIO_CFGLR_OUT_10Mhz_PP);
 	funDigitalWrite(PIN_LED, 0);
 	funPinMode(PIN_OSC, GPIO_CFGLR_IN_FLOAT);
+	funPinMode(PIN_OSC_B, GPIO_CFGLR_IN_FLOAT);
 	funPinMode(PIN_VSENSE, GPIO_CFGLR_IN_ANALOG);
-	AFIO->PCFR1 = (AFIO->PCFR1 & ~AFIO_PCFR1_TIM2_REMAP) | (5u << 18); // TIM2_ETR on PA2
 
 	adc_init();
 	USBFSSetup();

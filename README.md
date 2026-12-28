@@ -17,9 +17,10 @@ chain to each other over CAN. Every component board is the same size, so one bra
 | [Rails board](boards/rails-board/) | 100 × 100 mm | optional: 5 V LEDs, 6.3 V GI, 5 V servos from 12 V; 24 V from 48 V; fused 12 V out | rev A: checks clean, not ordered |
 | [Remote rail](boards/remote-rail/) | 75 × 50 mm | power hub elsewhere in the game: HIGH / MID / LOW in, 3 + outputs each and GND; the fuse picks each channel's source | rev A: checks clean, not ordered |
 | [Proximity rollover switch](boards/proximity-rollover-switch/) | 86 × 33 mm | senses the ball through ½" plywood; acts as a rollover switch; USB-C flashing | rev A: checks clean, not ordered |
+| [Proximity rollover switch, through-hole](boards/proximity-rollover-switch-tht/) | 98 × 33 mm | the same, every part through-hole for building at home; programmed with a USB-serial adapter | rev A: checks clean, not ordered |
 
 All boards are through-hole for now, made to be hand-soldered, except the proximity rollover
-switch, which is factory-assembled surface-mount. The component boards share
+switch, which is factory-assembled surface-mount (its through-hole version is hand-soldered too). The component boards share
 one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its own (92 × 92 mm).
 
 <table>
@@ -27,6 +28,7 @@ one M3 hole pattern, 67 × 42 mm, so one bracket fits them all; the node has its
 <tr><td align="center"><a href="boards/driver-board/"><img src="docs/renders/driver-board.png" width="400" alt="Driver board, 3D render"></a><br>Driver board</td><td align="center"><a href="boards/node-board/"><img src="docs/renders/node-board.png" width="400" alt="Node board, 3D render"></a><br>Node board</td></tr>
 <tr><td align="center"><a href="boards/core-power-board/"><img src="docs/renders/core-power-board.png" width="400" alt="Core power board, 3D render"></a><br>Core power board</td><td align="center"><a href="boards/rails-board/"><img src="docs/renders/rails-board.png" width="400" alt="Rails board, 3D render"></a><br>Rails board</td></tr>
 <tr><td align="center"><a href="boards/remote-rail/"><img src="docs/renders/remote-rail.png" width="400" alt="Remote rail, 3D render"></a><br>Remote rail</td><td align="center"><a href="boards/proximity-rollover-switch/"><img src="docs/renders/proximity-rollover-switch.png" width="400" alt="Proximity rollover switch, 3D render"></a><br>Proximity rollover switch</td></tr>
+<tr><td align="center"><a href="boards/proximity-rollover-switch-tht/"><img src="docs/renders/proximity-rollover-switch-tht.png" width="400" alt="Proximity rollover switch, through-hole, 3D render"></a><br>Proximity rollover switch, through-hole</td><td></td></tr>
 </table>
 
 Rendered in KiCad's 3D viewer from one camera by `tools/renders.sh`; each board fills its frame, so
@@ -101,8 +103,8 @@ listed are done and their results published here.**
 boards/<board>/   KiCad project, gen.py (its generator) and README.md (its spec)
 production/       released fab files, one folder per board and revision
 bom/              machine BOMs (COMBAT first)
-firmware/         node firmware (ESP-IDF, C) and its protocol; firmware/prox/ for the rollover switch
-tools/            kigen.py (shared generator helpers), build.sh, release.sh, combat_bom.py, flash.py, prox_flash.py
+firmware/         node firmware (ESP-IDF, C) and its protocol; firmware/prox/ and prox-tht/ for the rollover switches
+tools/            kigen.py (shared generator helpers), build.sh, release.sh, combat_bom.py, prox_bom.py, flash.py, prox_flash.py
 ```
 
 ## Build
