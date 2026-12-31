@@ -1,6 +1,7 @@
 // Proximity rollover switch firmware (CH32X035G8U6). The hardware layer: the oscillator timer,
-// the output, the 12 V reading, USB commands and the restart into the bootloader. The detection
-// itself is prox_sense.c, tested on a computer.
+// the output, the 12 V reading and the commands. The detection itself is prox_sense.c, tested on a
+// computer. No USB: a WCH-LinkE on the SWD pins flashes the chip and carries the commands and
+// replies (ch32fun's debug printf, `minichlink -T`).
 //
 // Pins (boards/proximity-rollover-switch):
 //   PA2  oscillator in: TIM2's external clock (ETR, with TIM2 remap 5)
@@ -11,16 +12,16 @@
 //   PA4  12 V sense, ADC channel 4, through 100k / 10k (not PA3: channel 3 is missing on some
 //        lots, datasheet note 3)
 //   PA5  LED
-//   PC16/PC17 USB (PC17 held high at power-on by BOOT starts the chip's own USB bootloader;
-//        a 100k holds it low otherwise)
+//   PC18/PC19 SWD (SWDIO, SWCLK): flashing, commands and live readings
+//   PC17 not used, held low by a 100k: high at power-on would start the chip's USB bootloader
+#include <stdarg.h>
 #include <stdio.h>
 #include <string.h>
 
 #include "ch32fun.h"
-#include "fsusb.h"
 #include "prox_sense.h"
 
-#define PROX_VERSION "0.1.0"
+#define PROX_VERSION "0.2.0"
 
 #define PIN_OSC    PA2
 #define PIN_OSC_B  PA0
@@ -124,7 +125,7 @@ static int osc_run(void)
 	ring_tail = ring_head;
 	last_note = SysTick->CNTL;
 	tim2_start(cycles, 1);
-	NVIC_SetPriority(TIM2_IRQn, 0x00); // ahead of USB
+	NVIC_SetPriority(TIM2_IRQn, 0x00);
 	NVIC_EnableIRQ(TIM2_IRQn);
 	return 1;
 }
@@ -144,7 +145,7 @@ static void adc_init(void)
 	ADC1->CTLR2 |= ADC_ADON | ADC_EXTSEL;
 }
 
-// The 12 V line in millivolts (0 on USB power alone, less the diode).
+// The 12 V line in millivolts, less the diode (0 when the programmer alone powers the board).
 static uint32_t v12_mv(void)
 {
 	ADC1->CTLR2 |= ADC_SWSTART;
@@ -167,27 +168,38 @@ static void wdog_start(void)
 }
 static inline void wdog_feed(void) { IWDG->CTLR = CTLR_KEY_Reload; }
 
-// --- Bootloader -----------------------------------------------------------------------------
+// --- Commands over the programmer ---------------------------------------------------------------
+// One per line: info, live, quiet, recal, thr <ppm>, help. They arrive through the debug module
+// (`minichlink -T` on the computer), as do the replies. The board runs the same with or without a
+// programmer attached.
 
-static void restart_to_bootloader(void)
+// Replies are queued and sent 7 bytes at a time (the most the debug module carries at once), only
+// when the programmer has taken the last lot: printf would wait for it, and a live line takes it a
+// few tens of ms to collect, long enough to overflow the sample ring. With no programmer attached
+// the queue fills and new text is dropped.
+static char outq[512];
+static uint32_t outq_head, outq_tail;
+
+static void say(const char *fmt, ...)
 {
-	funDigitalWrite(PIN_OUT, 0);
-	funDigitalWrite(PIN_LED, 0);
-	NVIC_DisableIRQ(TIM2_IRQn);
-	NVIC_DisableIRQ(USB_IRQn);
-	AFIO->CTLR &= ~(UDP_PUE_MASK | UDM_PUE_MASK); // let go of the bus so the host sees us leave
-	USBFS->BASE_CTRL = 0;
-	Delay_Ms(50);
-	FLASH->BOOT_MODEKEYR = FLASH_KEY1;
-	FLASH->BOOT_MODEKEYR = FLASH_KEY2;
-	FLASH->STATR = FLASH_STATR_BOOT_MODE; // start from the boot area (the built-in USB bootloader)
-	RCC->RSTSCKR |= RCC_RMVF;
-	PFIC->CFGR = 0xBEEF0080; // system reset
-	for (;;) {}
+	char buf[160];
+	va_list va;
+	va_start(va, fmt);
+	int n = mini_vsnprintf(buf, sizeof buf, fmt, va);
+	va_end(va);
+	if (n > (int)sizeof buf - 1) n = sizeof buf - 1;
+	if (n <= 0 || outq_head - outq_tail + (uint32_t)n > sizeof outq) return; // full: drop it whole
+	for (int i = 0; i < n; i++) outq[outq_head++ % sizeof outq] = buf[i];
 }
 
-// --- Commands over USB ------------------------------------------------------------------------
-// One per line: info, live, quiet, recal, thr <ppm>, boot, help.
+static void say_pump(void)
+{
+	if (outq_head == outq_tail || !DebugPrintfBufferFree()) return;
+	char chunk[7];
+	int n = 0;
+	while (n < 7 && outq_tail != outq_head) chunk[n++] = outq[outq_tail++ % sizeof outq];
+	_write(0, chunk, n); // the buffer is free, so this does not wait
+}
 
 static prox det;
 static char line[48];
@@ -195,7 +207,7 @@ static int line_n;
 static volatile int line_ready;
 static int live;
 
-void HandleUSBInput(int numbytes, uint8_t *data)
+void handle_debug_input(int numbytes, uint8_t *data)
 {
 	for (int i = 0; i < numbytes; i++) {
 		char c = (char)data[i];
@@ -210,14 +222,14 @@ void HandleUSBInput(int numbytes, uint8_t *data)
 
 static void cmd_info(void)
 {
-	printf("vukery-prox " PROX_VERSION " osc=%luHz on=%s cycles=%lu div=%lu rate=%d thr=%lu\r\n",
+	say("vukery-prox " PROX_VERSION " osc=%luHz on=%s cycles=%lu div=%lu rate=%d thr=%lu\r\n",
 	       (unsigned long)osc_hz, osc_pa0 ? "PA0" : "PA2", (unsigned long)cycles, (unsigned long)etr_div, SAMPLE_HZ,
 	       (unsigned long)prox_threshold(&det));
 }
 
 static void cmd_live_line(void)
 {
-	printf("sig=%ld peak=%ld thr=%lu noise=%lu ball=%d balls=%lu recals=%lu v12=%lumV%s\r\n",
+	say("sig=%ld peak=%ld thr=%lu noise=%lu ball=%d balls=%lu recals=%lu v12=%lumV%s\r\n",
 	       (long)det.sig_ppm, (long)prox_take_peak(&det), (unsigned long)prox_threshold(&det),
 	       (unsigned long)prox_noise(&det), det.out, (unsigned long)det.balls,
 	       (unsigned long)det.recals, (unsigned long)v12_mv(),
@@ -230,15 +242,14 @@ static void run_command(void)
 	if (!strcmp(a, "info")) cmd_info();
 	else if (!strcmp(a, "live")) live = 1;
 	else if (!strcmp(a, "quiet")) live = 0;
-	else if (!strcmp(a, "recal")) { prox_recal(&det); printf("ok\r\n"); }
+	else if (!strcmp(a, "recal")) { prox_recal(&det); say("ok\r\n"); }
 	else if (!strncmp(a, "thr ", 4)) {
 		long v = 0;
 		for (char *p = a + 4; *p >= '0' && *p <= '9'; p++) v = v * 10 + (*p - '0');
-		if (v >= 20 && v <= 60000) { det.cfg.on_min_ppm = (uint16_t)v; printf("ok thr=%ld (until restart)\r\n", v); }
-		else printf("thr must be 20 to 60000 ppm\r\n");
+		if (v >= 20 && v <= 60000) { det.cfg.on_min_ppm = (uint16_t)v; say("ok thr=%ld (until restart)\r\n", v); }
+		else say("thr must be 20 to 60000 ppm\r\n");
 	}
-	else if (!strcmp(a, "boot")) { printf("ok, restarting into the bootloader\r\n"); Delay_Ms(20); restart_to_bootloader(); }
-	else printf("commands: info, live, quiet, recal, thr <ppm>, boot\r\n");
+	else say("commands: info, live, quiet, recal, thr <ppm>\r\n");
 }
 
 // --- Main loop ------------------------------------------------------------------------------
@@ -248,10 +259,10 @@ int main(void)
 	SystemInit();
 	funGpioInitAll();
 	// Unused pins: pulled up, not floating (the datasheet's advice for the lowest current). Only
-	// pins this package brings out; PB5 shares PB1's pad and PC10/PC11 share the USB pins, so
-	// those are left alone.
+	// pins this package brings out. PB5 shares PB1's pad. PC11 shares PC16's pad (pin 26, unused):
+	// pulled up as PC11. PC10 shares PC17's pad, which the board holds low: left alone.
 	static const uint8_t unused[] = { PA1, PA6, PA7, PB0, PB1, PB3, PB4, PB6, PB7, PB8, PB9,
-	                                  PB10, PB11, PB12, PC0, PC3, PC14, PC15 };
+	                                  PB10, PB11, PB12, PC0, PC3, PC11, PC14, PC15 };
 	for (unsigned i = 0; i < sizeof unused; i++) {
 		funPinMode(unused[i], GPIO_CFGLR_IN_PUPD);
 		funDigitalWrite(unused[i], 1);
@@ -268,7 +279,6 @@ int main(void)
 	funPinMode(PIN_VSENSE, GPIO_CFGLR_IN_ANALOG);
 
 	adc_init();
-	USBFSSetup();
 
 	prox_cfg cfg;
 	prox_cfg_default(&cfg);
@@ -308,6 +318,7 @@ int main(void)
 		funDigitalWrite(PIN_LED, led);
 
 		poll_input();
+		say_pump();
 		if (line_ready) {
 			run_command();
 			line_n = 0;

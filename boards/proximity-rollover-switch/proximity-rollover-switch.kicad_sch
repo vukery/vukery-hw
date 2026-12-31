@@ -11,14 +11,14 @@
 		(comment 1 "sees the ball through 1/2 in ply; SW pulled low while it is there")
 	)
 	(lib_symbols
-		(symbol "74xGxx:74LVC1G04"
+		(symbol "74xx:74LS04"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 7.62 0)
+				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -27,8 +27,8 @@
 					)
 				)
 			)
-			(property "Value" "74LVC1G04"
-				(at 5.08 -7.62 0)
+			(property "Value" "74LS04"
+				(at 0 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -48,7 +48,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf"
+			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -59,7 +59,7 @@
 					)
 				)
 			)
-			(property "Description" "Single NOT Gate, Low-Voltage CMOS"
+			(property "Description" "Hex Inverter"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -70,7 +70,17 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Single Gate NOT LVC CMOS"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TTL not inv"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -81,7 +91,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+			(property "ki_fp_filters" "DIP*W7.62mm* SSOP?14* TSSOP?14*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -92,10 +102,10 @@
 					)
 				)
 			)
-			(symbol "74LVC1G04_0_1"
+			(symbol "74LS04_1_0"
 				(polyline
 					(pts
-						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
 					)
 					(stroke
 						(width 0.254)
@@ -105,13 +115,10 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "74LVC1G04_1_1"
-				(pin no_connect line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -126,9 +133,9 @@
 						)
 					)
 				)
-				(pin input line
-					(at -15.24 0 0)
-					(length 7.62)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
 					(name ""
 						(effects
 							(font
@@ -144,10 +151,24 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 5.08)
-					(name "GND"
+			)
+			(symbol "74LS04_2_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -163,8 +184,8 @@
 					)
 				)
 				(pin output inverted
-					(at 12.7 0 180)
-					(length 7.62)
+					(at 7.62 0 180)
+					(length 3.81)
 					(name ""
 						(effects
 							(font
@@ -180,10 +201,24 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -5.08 10.16 270)
-					(length 5.08)
-					(name "VCC"
+			)
+			(symbol "74LS04_3_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -198,209 +233,30 @@
 						)
 					)
 				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 22.225 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_16P"
-				(at 0 19.685 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "74LS04_4_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
 					)
-				)
-			)
-			(property "Footprint" ""
-				(at 3.81 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-				(at 3.81 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "usb universal serial bus type-C USB2.0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "USB*C*Receptacle*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
-				(rectangle
-					(start -0.254 -17.78)
-					(end 0.254 -16.764)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 15.494)
-					(end 9.144 14.986)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 10.414)
-					(end 9.144 9.906)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 7.874)
-					(end 9.144 7.366)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 2.794)
-					(end 9.144 2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 0.254)
-					(end 9.144 -0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -2.286)
-					(end 9.144 -2.794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -4.826)
-					(end 9.144 -5.334)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -12.446)
-					(end 9.144 -12.954)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -14.986)
-					(end 9.144 -15.494)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
-				(rectangle
-					(start -10.16 17.78)
-					(end 10.16 -17.78)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -409,198 +265,146 @@
 						(type background)
 					)
 				)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74LS04_5_0"
 				(polyline
 					(pts
-						(xy -8.89 -3.81) (xy -8.89 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -7.62 -3.81)
-					(end -6.35 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -7.62 3.81)
-					(mid -6.985 4.4423)
-					(end -6.35 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -7.62 3.81)
-					(mid -6.985 4.4423)
-					(end -6.35 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -8.89 3.81)
-					(mid -6.985 5.7067)
-					(end -5.08 3.81)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -5.08 -3.81)
-					(mid -6.985 -5.7067)
-					(end -8.89 -3.81)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -6.35 -3.81)
-					(mid -6.985 -4.4423)
-					(end -7.62 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -6.35 -3.81)
-					(mid -6.985 -4.4423)
-					(end -7.62 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 3.81) (xy -5.08 -3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 1.143)
-					(radius 0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
 					)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type outline)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 -5.842) (xy 0 4.318)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -5.842)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 1.905 1.778)
-					(end 3.175 3.048)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
-				(pin passive line
-					(at 0 -22.86 90)
+			(symbol "74LS04_6_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74LS04_7_0"
+				(pin power_in line
+					(at 0 -12.7 90)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -609,7 +413,7 @@
 							)
 						)
 					)
-					(number "A1"
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -617,17 +421,17 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 15.24 15.24 180)
+				(pin power_in line
+					(at 0 12.7 270)
 					(length 5.08)
-					(name "VBUS"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "A4"
+					(number "14"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -635,280 +439,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 15.24 10.16 180)
-					(length 5.08)
-					(name "CC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+			)
+			(symbol "74LS04_7_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
 					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 2.54 180)
-					(length 5.08)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -12.7 180)
-					(length 5.08)
-					(name "SBU1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 15.24 180)
-					(length 5.08)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 90)
-					(length 5.08)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 90)
-					(length 5.08)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 15.24 180)
-					(length 5.08)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 7.62 180)
-					(length 5.08)
-					(name "CC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -5.08 180)
-					(length 5.08)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 0 180)
-					(length 5.08)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -15.24 180)
-					(length 5.08)
-					(name "SBU2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 15.24 180)
-					(length 5.08)
-					(hide yes)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 90)
-					(length 5.08)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -22.86 90)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+					(fill
+						(type background)
 					)
 				)
 			)
@@ -3156,170 +2697,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:Q_NMOS_GSD"
 			(pin_names
 				(offset 0)
@@ -3746,7 +3123,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "50973875-3319-4643-86ea-92e4e085b6fb")
+		(uuid "2a31e0c6-e435-4843-8342-313e29fdf691")
 	)
 	(text "R1 sits at the centre of the PCB spiral: COIL_A -> top spiral -> R1 -> bottom spiral -> COIL_B."
 		(exclude_from_sim no)
@@ -3757,9 +3134,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "bafec0fa-4a63-4668-9bfe-3bd7cd3387fc")
+		(uuid "58e58574-9572-4af7-b1b5-05aa15fd9d06")
 	)
-	(text "Hold BOOT while powering up to enter the USB bootloader (D+ high at power-on)."
+	(text "J5 (SWD): a WCH-LinkE flashes U1 and carries its commands and live readings (debug printf)."
 		(exclude_from_sim no)
 		(at 20 227 0)
 		(effects
@@ -3768,10 +3145,25 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d8c6eb74-74c7-430e-a8b9-0b5ba435f31c")
+		(uuid "77a19335-4a23-4ab0-a4d1-e4cbaa879c0b")
+	)
+	(text "R12 holds PC17 low at power-on, or the chip could start its USB bootloader instead of the firmware."
+		(exclude_from_sim no)
+		(at 20 233 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90cddc94-6610-4910-b319-2cb18844a63c")
 	)
 	(no_connect
-		(at 134.62 67.31)
+		(at 127 20.32)
+		(uuid "0498d1dd-369c-4bc1-b3dc-fdfa2d65f715")
+	)
+	(no_connect
+		(at 134.62 80.01)
 		(uuid "1a357e52-ea2a-490c-a03b-618ff4020e2c")
 	)
 	(no_connect
@@ -3779,83 +3171,91 @@
 		(uuid "1a793f8e-a293-4246-9cd6-cc4c077e07bb")
 	)
 	(no_connect
-		(at 134.62 100.33)
+		(at 134.62 102.87)
 		(uuid "1d696bc9-15cb-404b-896f-347070df2cd2")
 	)
 	(no_connect
-		(at 165.1 77.47)
+		(at 165.1 64.77)
 		(uuid "1d7d1dea-f514-48e0-961f-a38b42b5a78b")
 	)
 	(no_connect
-		(at 134.62 90.17)
+		(at 134.62 95.25)
 		(uuid "1e16707b-d724-46b3-945e-bc5e0582638c")
 	)
 	(no_connect
-		(at 134.62 95.25)
-		(uuid "3e3280b2-5b3d-4655-aa0d-f015611950be")
-	)
-	(no_connect
-		(at 52.07 57.15)
-		(uuid "4665625e-df50-41df-9fd0-f20922e07d05")
-	)
-	(no_connect
-		(at 255.27 102.87)
-		(uuid "7111fad5-6012-44ff-b816-a53ae82cf514")
-	)
-	(no_connect
-		(at 134.62 107.95)
-		(uuid "787acad6-a161-46bf-bd97-850e7a4dce89")
+		(at 67.31 20.32)
+		(uuid "2e02c0bd-cdf7-41f3-82b0-d449fbb7b455")
 	)
 	(no_connect
 		(at 134.62 97.79)
-		(uuid "8052bec9-5d31-4b26-822f-a571bcf2ea75")
-	)
-	(no_connect
-		(at 134.62 102.87)
-		(uuid "839e5e8f-052e-4246-8cc6-d68bd674c2a8")
-	)
-	(no_connect
-		(at 165.1 67.31)
-		(uuid "8be515f6-4bae-4ba6-913b-945cc51e60fc")
-	)
-	(no_connect
-		(at 134.62 82.55)
-		(uuid "99efed05-0229-45ca-93b4-2dabe892e53f")
+		(uuid "3e3280b2-5b3d-4655-aa0d-f015611950be")
 	)
 	(no_connect
 		(at 134.62 110.49)
-		(uuid "a7c811dd-3d6a-470b-8e92-f534d94e195b")
-	)
-	(no_connect
-		(at 134.62 105.41)
-		(uuid "a8bfcbf0-5b35-4617-af1b-808030982150")
-	)
-	(no_connect
-		(at 134.62 115.57)
-		(uuid "b203d862-834b-4176-bbac-ab0f0c5f38a6")
-	)
-	(no_connect
-		(at 134.62 80.01)
-		(uuid "ba018db0-0b8a-4299-9893-08b5abc28fc0")
-	)
-	(no_connect
-		(at 255.27 105.41)
-		(uuid "bf91ff45-1851-42ef-8b16-76e88475a9f6")
+		(uuid "787acad6-a161-46bf-bd97-850e7a4dce89")
 	)
 	(no_connect
 		(at 134.62 92.71)
-		(uuid "e66bc3c9-353d-4fad-88f1-f4c789865aaa")
+		(uuid "8052bec9-5d31-4b26-822f-a571bcf2ea75")
 	)
 	(no_connect
-		(at 165.1 64.77)
-		(uuid "e9dc6ca4-7c1e-4b2d-bfe2-3eabfdfad5b8")
+		(at 134.62 105.41)
+		(uuid "839e5e8f-052e-4246-8cc6-d68bd674c2a8")
+	)
+	(no_connect
+		(at 134.62 67.31)
+		(uuid "8be515f6-4bae-4ba6-913b-945cc51e60fc")
+	)
+	(no_connect
+		(at 134.62 90.17)
+		(uuid "99efed05-0229-45ca-93b4-2dabe892e53f")
+	)
+	(no_connect
+		(at 107.95 20.32)
+		(uuid "9bca5dd9-c9e1-4354-adb5-f9497a44fbd9")
 	)
 	(no_connect
 		(at 134.62 113.03)
+		(uuid "a7c811dd-3d6a-470b-8e92-f534d94e195b")
+	)
+	(no_connect
+		(at 134.62 107.95)
+		(uuid "a8bfcbf0-5b35-4617-af1b-808030982150")
+	)
+	(no_connect
+		(at 165.1 77.47)
+		(uuid "acf4e0d6-274e-4dfa-84d7-2ae9f41e40d4")
+	)
+	(no_connect
+		(at 165.1 72.39)
+		(uuid "b203d862-834b-4176-bbac-ab0f0c5f38a6")
+	)
+	(no_connect
+		(at 87.63 20.32)
+		(uuid "b82a3e6f-8f1e-4026-9e60-d8ef22fd86c8")
+	)
+	(no_connect
+		(at 134.62 82.55)
+		(uuid "ba018db0-0b8a-4299-9893-08b5abc28fc0")
+	)
+	(no_connect
+		(at 147.32 20.32)
+		(uuid "c28e96fc-c2b2-43e8-984a-2071ba0b2abb")
+	)
+	(no_connect
+		(at 134.62 100.33)
+		(uuid "e66bc3c9-353d-4fad-88f1-f4c789865aaa")
+	)
+	(no_connect
+		(at 165.1 67.31)
+		(uuid "e9dc6ca4-7c1e-4b2d-bfe2-3eabfdfad5b8")
+	)
+	(no_connect
+		(at 134.62 115.57)
 		(uuid "eab03edd-49ce-435a-930c-69815adf7dbe")
 	)
-	(label "BOOT"
-		(at 245.11 149.86 0)
+	(label "OUT_G"
+		(at 185.42 176.53 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3864,58 +3264,18 @@
 		)
 		(uuid "0234692c-0b21-4b33-abb3-baa6d610d578")
 	)
-	(label "COIL_B"
-		(at 80.01 73.66 90)
+	(label "VIN"
+		(at 52.07 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
-		)
-		(uuid "04cac244-ede8-4837-8032-a44db8818b55")
-	)
-	(label "VBUS"
-		(at 255.27 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0693a0ec-0561-438a-a85c-4be290416b3f")
 	)
-	(label "VBUS"
-		(at 260.35 110.49 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "071a2fff-4050-4370-a7ab-f1fc6bc85553")
-	)
-	(label "VBUS"
-		(at 255.27 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "08048248-c687-49e7-ab4f-938338959304")
-	)
-	(label "USB_DP"
-		(at 275.59 146.05 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "085a61de-f185-443a-93de-887d3559334a")
-	)
-	(label "USB_DM"
-		(at 165.1 72.39 0)
+	(label "PC17"
+		(at 165.1 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3923,6 +3283,26 @@
 			(justify left bottom)
 		)
 		(uuid "089ba744-f808-41d1-bf9a-68cbcd8e492e")
+	)
+	(label "GND"
+		(at 15.24 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d0bec1b-fd1e-4780-aef1-a69386ed665d")
+	)
+	(label "VIN"
+		(at 44.45 146.05 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fe21ca5-5676-4953-95a2-c301e21611fc")
 	)
 	(label "GND"
 		(at 149.86 120.65 90)
@@ -3934,38 +3314,28 @@
 		)
 		(uuid "10c93755-ac2f-4d0b-89a1-e45bc81343a9")
 	)
-	(label "LED_A"
-		(at 218.44 199.39 0)
+	(label "GND"
+		(at 30.48 72.39 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "123ab99b-8f81-4f7b-bbc0-37c36dd68054")
+		(uuid "135869ed-63a4-4ced-9f49-2cb8a1fff34c")
 	)
 	(label "GND"
-		(at 90.17 83.82 90)
+		(at 92.71 20.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "13b1b4f2-271a-43ca-84ec-7d84c2d4415b")
+		(uuid "153dacc1-8df5-4ce4-a744-a1cea4f1e2bf")
 	)
-	(label "GND"
-		(at 119.38 133.35 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "162b3b04-f3b2-4786-98d4-cb55f1b81959")
-	)
-	(label "VBUS"
-		(at 255.27 74.93 0)
+	(label "+3V3"
+		(at 67.31 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3975,17 +3345,7 @@
 		(uuid "19f3d855-c81d-47d4-b95b-85f9712e318a")
 	)
 	(label "GND"
-		(at 39.37 83.82 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1b639cd0-6cbc-43ca-a55a-644a25f239ae")
-	)
-	(label "12V_F"
-		(at 119.38 166.37 90)
+		(at 80.01 153.67 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3994,48 +3354,38 @@
 		)
 		(uuid "1bbd8aa1-98ae-448f-b9ec-1e5845c528c5")
 	)
-	(label "GND"
-		(at 240.03 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "27b0aee9-70c9-4461-ac42-d30f2c102916")
-	)
-	(label "+3V3"
-		(at 54.61 49.53 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2e02c0bd-cdf7-41f3-82b0-d449fbb7b455")
-	)
-	(label "GND"
-		(at 74.93 63.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2e2e4be8-dd17-45f7-9824-a430dd6176a3")
-	)
-	(label "GND"
-		(at 210.82 199.39 180)
+	(label "SWCLK"
+		(at 234.95 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
+		(uuid "1cc4df0e-a8f9-477e-9999-e857af587191")
+	)
+	(label "COIL_B"
+		(at 64.77 96.52 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a5b267e-9ae5-4bb5-98ab-c69d802ccdd7")
+	)
+	(label "GND"
+		(at 44.45 153.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
 		(uuid "302c5023-cf0c-4eae-943b-c037bfc27a83")
 	)
-	(label "+3V3"
-		(at 80.01 146.05 90)
+	(label "OSC"
+		(at 100.33 63.5 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4044,25 +3394,15 @@
 		)
 		(uuid "36f895bc-9005-42d4-8739-5eb24b847a29")
 	)
-	(label "12V_F"
-		(at 11.43 149.86 180)
+	(label "OSC_Y"
+		(at 59.69 43.18 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "416e7a39-2648-4b27-93a4-aa89b0c3af82")
-	)
-	(label "+3V3"
-		(at 234.95 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "41cbaffc-1abc-4b4f-9e25-7508643ce8ec")
 	)
 	(label "SWDIO"
 		(at 165.1 80.01 0)
@@ -4074,23 +3414,13 @@
 		)
 		(uuid "4497c4d7-a30b-4a00-9ba2-3f1bd9cc7308")
 	)
-	(label "GND"
-		(at 134.62 173.99 90)
+	(label "+12V"
+		(at 44.45 193.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
-		)
-		(uuid "462511a3-2541-4ca4-a132-90fc979028e8")
-	)
-	(label "COIL_A"
-		(at 39.37 76.2 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4897eac4-aec1-4f4b-9c88-7a0e28dc8e33")
 	)
@@ -4104,8 +3434,8 @@
 		)
 		(uuid "4a3e27f7-a612-44ca-9a8c-0ad82c51625c")
 	)
-	(label "VIN"
-		(at 44.45 146.05 90)
+	(label "COIL_B"
+		(at 80.01 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4115,44 +3445,14 @@
 		(uuid "4a558a84-cefc-4ce8-8c0a-df13cb3e26d2")
 	)
 	(label "GND"
-		(at 185.42 184.15 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4cbb1678-50d3-4d03-ad21-233e60689140")
-	)
-	(label "USB_DP"
-		(at 260.35 153.67 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5555fb27-f2d4-4121-98f0-33a647394c9f")
-	)
-	(label "OUT_G"
-		(at 194.31 170.18 180)
+		(at 44.45 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "599fde90-2e68-40d7-a3cf-bec4e15131fc")
-	)
-	(label "CC1"
-		(at 255.27 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b6d1df0-6e4e-4fa7-93e8-a58619f793b9")
+		(uuid "50799a61-2208-4a4d-b9dd-573efadd7dd2")
 	)
 	(label "LED_DRV"
 		(at 199.39 195.58 90)
@@ -4162,57 +3462,77 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5cc1faa8-230a-43e8-94c9-2767ebb2e4fd")
+		(uuid "5555fb27-f2d4-4121-98f0-33a647394c9f")
+	)
+	(label "+12V"
+		(at 30.48 120.65 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "599fde90-2e68-40d7-a3cf-bec4e15131fc")
 	)
 	(label "GND"
-		(at 240.03 113.03 90)
+		(at 19.05 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "5dced629-45c4-4f67-a439-892f09de1b2a")
-	)
-	(label "VBUS"
-		(at 34.29 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5e75f609-0a30-4d54-8d7b-f5feac718824")
-	)
-	(label "VBUS"
-		(at 255.27 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5f83f9e1-715c-45fa-8f92-69c2b7ab0290")
+		(uuid "5cc1faa8-230a-43e8-94c9-2767ebb2e4fd")
 	)
 	(label "COIL_A"
-		(at 44.45 59.69 180)
+		(at 39.37 76.2 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62267f0b-54b2-4996-896b-237a876db352")
+	)
+	(label "VIN"
+		(at 26.67 139.7 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "610c8554-453c-4e71-bdc6-05d50c8bf1bc")
+		(uuid "64c3e16c-873a-4193-92b2-f0363f1d1dda")
 	)
-	(label "12V_F"
-		(at 30.48 128.27 90)
+	(label "OSC_Y"
+		(at 100.33 55.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6f4232da-4723-42d2-9996-1c307c2c73ac")
+		(uuid "6bbf1884-46d9-4186-8bf7-8b7e90e9d99c")
+	)
+	(label "OSC_Y"
+		(at 67.31 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6de41ee5-59a2-4a6b-96fc-47b06df7a2a8")
+	)
+	(label "OUT_G"
+		(at 194.31 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7111fad5-6012-44ff-b816-a53ae82cf514")
 	)
 	(label "VSENSE"
 		(at 134.62 74.93 180)
@@ -4224,8 +3544,8 @@
 		)
 		(uuid "74b7aab0-f3bd-4d5c-9eae-23e7cf218bd7")
 	)
-	(label "OUT_G"
-		(at 185.42 176.53 90)
+	(label "12V_F"
+		(at 34.29 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4234,25 +3554,15 @@
 		)
 		(uuid "754ef3d7-3e19-4a31-b637-c9bf2c89add0")
 	)
-	(label "CC2"
-		(at 294.64 125.73 90)
+	(label "+3V3"
+		(at 74.93 55.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "779e7a4a-ab88-4945-b252-77366cfbc330")
-	)
-	(label "GND"
-		(at 15.24 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "77a19335-4a23-4ab0-a4d1-e4cbaa879c0b")
+		(uuid "76006ca5-8244-4309-9d69-3501824b1b4e")
 	)
 	(label "OUT_G"
 		(at 134.62 72.39 180)
@@ -4263,36 +3573,6 @@
 			(justify right bottom)
 		)
 		(uuid "78a48a58-addc-459c-a70d-f79c35c832ba")
-	)
-	(label "GND"
-		(at 44.45 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7b22a18c-6d33-4eb5-b38e-f3d96f1e50fe")
-	)
-	(label "COIL_B"
-		(at 64.77 96.52 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "80c810de-2d01-4793-b738-d36f3760c5bc")
-	)
-	(label "+12V"
-		(at 15.24 134.62 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "820528d7-99e2-45df-8083-2bbe0f23710e")
 	)
 	(label "SWCLK"
 		(at 165.1 82.55 0)
@@ -4305,54 +3585,24 @@
 		(uuid "82846668-baf4-44a7-865e-eede8cb65f01")
 	)
 	(label "GND"
-		(at 240.03 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "87a18b0a-1391-4ea0-acb1-4beeb02a2b82")
-	)
-	(label "SW"
-		(at 224.79 180.34 180)
+		(at 234.95 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "88a5ca06-1624-4532-8a7f-05328ef67131")
+		(uuid "8393a55f-855e-4056-97db-781c1bbdff32")
 	)
-	(label "GND"
-		(at 294.64 133.35 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8dffc25c-b1a1-4a1d-9550-5e3c6f02618e")
-	)
-	(label "+3V3"
-		(at 114.3 36.83 180)
+	(label "SWDIO"
+		(at 234.95 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "8e1625be-e699-4e98-8f18-ade8ca811639")
-	)
-	(label "VIN"
-		(at 52.07 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8f76ba1c-e37d-4550-9320-334a1f2705b7")
+		(uuid "874a8e09-5325-4551-9c9f-4eba1034b253")
 	)
 	(label "GND"
 		(at 59.69 154.94 90)
@@ -4362,7 +3612,37 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8fe6fe26-f0cf-4a0c-8a5e-7792c01d6aa1")
+		(uuid "87a18b0a-1391-4ea0-acb1-4beeb02a2b82")
+	)
+	(label "VSENSE"
+		(at 134.62 166.37 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dffc25c-b1a1-4a1d-9550-5e3c6f02618e")
+	)
+	(label "GND"
+		(at 72.39 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "950a6a81-a275-4e2f-9a1c-314905760d58")
+	)
+	(label "GND"
+		(at 90.17 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a362641-3419-47f7-b3e6-3981b633114c")
 	)
 	(label "+12V"
 		(at 15.24 193.04 180)
@@ -4372,107 +3652,47 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "90cddc94-6610-4910-b319-2cb18844a63c")
-	)
-	(label "12V_F"
-		(at 34.29 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "91ed033f-fdcf-4054-a361-97502f830542")
-	)
-	(label "USB_DM"
-		(at 255.27 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9397f2cf-28c7-4bd8-bf33-eded3c217c8b")
-	)
-	(label "LED_A"
-		(at 199.39 203.2 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "972f0857-2ab7-4d3e-9bc7-b518e04e9e46")
-	)
-	(label "VIN"
-		(at 26.67 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9a362641-3419-47f7-b3e6-3981b633114c")
-	)
-	(label "+3V3"
-		(at 74.93 55.88 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
 		(uuid "9c574a3a-0e5f-401e-a2bd-a6d19ef657da")
 	)
-	(label "SWDIO"
-		(at 114.3 39.37 180)
+	(label "GND"
+		(at 111.76 20.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "9d544f1f-3a25-4870-9717-51de2c1b5af4")
-	)
-	(label "SW"
-		(at 201.93 165.1 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a0af1f97-50a5-4153-98dd-b8fd07594e0b")
-	)
-	(label "OSC_Y"
-		(at 100.33 55.88 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a4471e99-b7df-4a25-a551-7e092fa5c4c9")
+		(uuid "9e860203-6b37-4c6d-a80d-acca05815325")
 	)
 	(label "GND"
-		(at 240.03 113.03 90)
+		(at 39.37 83.82 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "a4f22a4a-0cbc-4b94-aa2b-c494046d7547")
+		(uuid "a5e9b107-af22-415d-9836-4e395ccf5ae4")
 	)
-	(label "VIN"
-		(at 26.67 139.7 180)
+	(label "+3V3"
+		(at 80.01 146.05 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6627bbb-f2fa-4fbf-b912-2d7816920a89")
+	)
+	(label "SW"
+		(at 224.79 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "a5e9b107-af22-415d-9836-4e395ccf5ae4")
+		(uuid "a6adabb0-743e-4f7d-9ddf-b6ef897f7c95")
 	)
 	(label "LED_DRV"
 		(at 134.62 77.47 180)
@@ -4492,17 +3712,97 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "aba83ba7-744a-4308-bed7-5d097db0a541")
+		(uuid "a8cf7c3e-c43b-4bb5-89eb-e221b9ab95e4")
 	)
-	(label "USB_DP"
-		(at 165.1 69.85 0)
+	(label "LED_A"
+		(at 199.39 203.2 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "acf4e0d6-274e-4dfa-84d7-2ae9f41e40d4")
+		(uuid "ac8498d1-918a-47dd-a5e1-1775a366f35f")
+	)
+	(label "12V_F"
+		(at 30.48 128.27 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae446f5f-b022-4c6b-bbf7-053c34f683ef")
+	)
+	(label "SW"
+		(at 201.93 165.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2bdb7b4-bef0-4ca7-bb28-0077c9257078")
+	)
+	(label "12V_F"
+		(at 11.43 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b5d5bdba-829d-4711-8fc6-6c571c487ce7")
+	)
+	(label "VIN"
+		(at 44.45 134.62 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7c4ae9e-11b6-4ad2-a75b-8da0ef055d31")
+	)
+	(label "VSENSE"
+		(at 119.38 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8cf324d-b6fd-496d-b000-e1e1c3f91af7")
+	)
+	(label "PC17"
+		(at 240.03 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9fe8d10-389e-4144-8bc9-a9d6736052c0")
+	)
+	(label "GND"
+		(at 132.08 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba26ba3a-3229-4193-b708-f7af67a2a04e")
+	)
+	(label "LED_A"
+		(at 218.44 199.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be3c5718-3259-4b8a-8916-64cb189ca265")
 	)
 	(label "GND"
 		(at 201.93 175.26 90)
@@ -4512,47 +3812,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ae446f5f-b022-4c6b-bbf7-053c34f683ef")
-	)
-	(label "OSC_Y"
-		(at 80.01 66.04 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aef4e26a-0861-446b-b3a1-1fb3eeaa1535")
-	)
-	(label "SWCLK"
-		(at 114.3 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b04b746b-d75c-4ee3-a3d3-117f8af6671d")
-	)
-	(label "GND"
-		(at 114.3 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b68d9344-04d8-44b0-9a5a-7ac132b34ea3")
-	)
-	(label "CC2"
-		(at 255.27 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b9fe8d10-389e-4144-8bc9-a9d6736052c0")
+		(uuid "bf91ff45-1851-42ef-8b16-76e88475a9f6")
 	)
 	(label "+3V3"
 		(at 149.86 59.69 90)
@@ -4564,35 +3824,15 @@
 		)
 		(uuid "c2e352ae-bc48-4971-97a4-6c3b3ae1e98f")
 	)
-	(label "VSENSE"
-		(at 119.38 173.99 90)
+	(label "GND"
+		(at 185.42 184.15 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c2ee28ab-1263-47ef-949d-092531c1b2f3")
-	)
-	(label "+3V3"
-		(at 119.38 125.73 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c4e2fe1a-c33d-4cb2-a8cf-fe5d0472f2fd")
-	)
-	(label "OSC_Y"
-		(at 72.39 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c74480f9-f1b8-47f5-bf59-cbdd13f9a068")
+		(uuid "c3cc77e5-7134-4810-9283-e6817e2af011")
 	)
 	(label "COIL_B"
 		(at 90.17 76.2 90)
@@ -4602,107 +3842,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cde16fd2-9d02-477d-b353-90f387e5fa62")
-	)
-	(label "GND"
-		(at 15.24 175.26 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cf47f942-0249-4696-bb1f-e363b67dfd63")
-	)
-	(label "OSC_Y"
-		(at 59.69 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3396bd7-daff-4da7-95a9-2949777a4ec3")
-	)
-	(label "CC1"
-		(at 279.4 125.73 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dc7de5d9-d22b-49ea-b0e0-ad1aa5778ec6")
-	)
-	(label "+12V"
-		(at 44.45 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ddf5ee52-3b51-45e1-8f2f-c5a3d93ad13c")
-	)
-	(label "GND"
-		(at 224.79 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "deb6e9e8-6ec9-4e52-9354-8945c9ae2f6e")
-	)
-	(label "VIN"
-		(at 44.45 134.62 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e0238086-228f-4bc9-bc4b-7912a64228e6")
-	)
-	(label "BOOT"
-		(at 260.35 146.05 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e2349837-5693-4c59-a244-3edacebea04a")
-	)
-	(label "GND"
-		(at 279.4 133.35 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e420f338-54e9-4519-a3a2-6f6c0dc74e3f")
-	)
-	(label "GND"
-		(at 44.45 153.67 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e51788a3-848d-4324-afad-0c13ed4a8a97")
-	)
-	(label "USB_DP"
-		(at 255.27 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e5d43261-7704-44f2-8601-2234dbe2ec1f")
+		(uuid "c4205f21-ec70-444f-8a50-a960e2964562")
 	)
 	(label "COIL_A"
 		(at 64.77 104.14 90)
@@ -4712,20 +3852,90 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e7b2ea0a-8a0c-43b2-aaf4-63f70c5e5bc7")
+		(uuid "c4e2fe1a-c33d-4cb2-a8cf-fe5d0472f2fd")
 	)
-	(label "USB_DM"
-		(at 255.27 90.17 0)
+	(label "GND"
+		(at 52.07 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c74480f9-f1b8-47f5-bf59-cbdd13f9a068")
+	)
+	(label "GND"
+		(at 224.79 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cde16fd2-9d02-477d-b353-90f387e5fa62")
+	)
+	(label "COIL_A"
+		(at 52.07 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfd9eb3a-17a1-4387-88de-75932634ad83")
+	)
+	(label "+3V3"
+		(at 234.95 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3396bd7-daff-4da7-95a9-2949777a4ec3")
+	)
+	(label "+12V"
+		(at 15.24 134.62 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "e84f664f-5b11-44dd-b8e3-4c0497120caa")
+		(uuid "dcdb2ac2-952e-413a-b40e-2541a8292eb4")
 	)
-	(label "+12V"
-		(at 30.48 120.65 90)
+	(label "12V_F"
+		(at 119.38 166.37 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e420f338-54e9-4519-a3a2-6f6c0dc74e3f")
+	)
+	(label "GND"
+		(at 240.03 114.3 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5d43261-7704-44f2-8601-2234dbe2ec1f")
+	)
+	(label "OSC_Y"
+		(at 80.01 66.04 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e62cedaa-e7e4-4c93-8cd4-217275a4f63d")
+	)
+	(label "GND"
+		(at 74.93 63.5 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4734,13 +3944,23 @@
 		)
 		(uuid "e9572a7b-a2c6-4a9d-866d-6a54315ce093")
 	)
-	(label "GND"
-		(at 275.59 153.67 90)
+	(label "+3V3"
+		(at 30.48 46.99 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
+		)
+		(uuid "eab7cbc2-b248-4aff-ae29-1a8c03c1a894")
+	)
+	(label "GND"
+		(at 210.82 199.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "ed6d050f-5966-4915-a893-6381eadc5521")
 	)
@@ -4755,37 +3975,7 @@
 		(uuid "f000392a-1951-46dc-9d77-194f109d01ed")
 	)
 	(label "GND"
-		(at 54.61 69.85 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f19195a2-8a93-4431-85d7-35ce96e8079b")
-	)
-	(label "GND"
-		(at 232.41 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f1d84fcd-33a7-4c57-a061-8a9eeb7fd9f3")
-	)
-	(label "GND"
-		(at 80.01 153.67 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f28dd66c-4892-4033-8ebf-1a7784eadb64")
-	)
-	(label "VSENSE"
-		(at 134.62 166.37 90)
+		(at 119.38 133.35 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4795,37 +3985,17 @@
 		(uuid "f48b8464-fe9d-46fd-9d7d-f233bf7c999a")
 	)
 	(label "GND"
-		(at 19.05 149.86 0)
+		(at 134.62 173.99 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f5cbf3df-7f68-4fff-8b41-8ab7b9d7e278")
+		(uuid "f6ab001c-1256-4eee-ab94-fb3667b5f676")
 	)
-	(label "USB_DP"
-		(at 255.27 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f611e8d3-7ac7-40fc-875b-505ea945d4b5")
-	)
-	(label "+3V3"
-		(at 67.31 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f9a2d99d-2ddb-4a96-9db5-a9f8dac2f553")
-	)
-	(label "OSC"
-		(at 100.33 63.5 90)
+	(label "GND"
+		(at 15.24 175.26 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4834,19 +4004,29 @@
 		)
 		(uuid "fb4a84e8-97eb-473f-b36e-abedd929abec")
 	)
+	(label "+3V3"
+		(at 119.38 125.73 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffea613f-75bc-4d08-afbe-8a376e01fd06")
+	)
 	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 30.48 124.46 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 292.1 199.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "040c4493-3239-4ca4-bf6b-3254ef03c564")
-		(property "Reference" "F1"
-			(at 30.48 108.46 0)
+		(uuid "04cac244-ede8-4837-8032-a44db8818b55")
+		(property "Reference" "H2"
+			(at 292.1 183.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4855,8 +4035,8 @@
 				)
 			)
 		)
-		(property "Value" "PTC 50 mA"
-			(at 30.48 140.46 0)
+		(property "Value" "M3"
+			(at 292.1 215.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4865,8 +4045,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 30.48 124.46 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 292.1 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4877,7 +4057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 124.46 0)
+			(at 292.1 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4888,7 +4068,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 30.48 124.46 0)
+			(at 292.1 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4896,50 +4076,11 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "MPN" "BSMD1206-005-60V"
-			(at 30.48 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "BHFUSE 50 mA hold, ~150 mA trip, 60 V: limits a fault on this board (the chain is fused at its source)"
-			(at 30.48 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C883115"
-			(at 30.48 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d946eaad-3c4a-4602-9358-423b89700e0f")
-		)
-		(pin "2"
-			(uuid "76006ca5-8244-4309-9d69-3501824b1b4e")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "F1")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -4947,7 +4088,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.38 170.18 0)
+		(at 240.03 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4955,9 +4096,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "083dbeaf-7ae3-4bda-b28b-ac362ded3b50")
-		(property "Reference" "R10"
-			(at 119.38 154.18 0)
+		(uuid "08048248-c687-49e7-ab4f-938338959304")
+		(property "Reference" "R12"
+			(at 240.03 94.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4967,7 +4108,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 119.38 186.18 0)
+			(at 240.03 126.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4977,7 +4118,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 119.38 170.18 0)
+			(at 240.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,7 +4129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 170.18 0)
+			(at 240.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4999,7 +4140,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 170.18 0)
+			(at 240.03 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5009,7 +4150,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 119.38 170.18 0)
+			(at 240.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5020,7 +4161,7 @@
 			)
 		)
 		(property "Note" "1 %"
-			(at 119.38 170.18 0)
+			(at 240.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +4172,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 119.38 170.18 0)
+			(at 240.03 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5042,1065 +4183,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "557edcd7-7714-43e3-adcd-a2472247a814")
+			(uuid "5f83f9e1-715c-45fa-8f92-69c2b7ab0290")
 		)
 		(pin "2"
-			(uuid "a6627bbb-f2fa-4fbf-b912-2d7816920a89")
+			(uuid "5b6d1df0-6e4e-4fa7-93e8-a58619f793b9")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 30.48 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "101e56b3-f790-4324-9517-0c35afbbe299")
-		(property "Reference" "D2"
-			(at 30.48 144.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS14"
-			(at 30.48 176.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 30.48 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 30.48 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SS14"
-			(at 30.48 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 A 40 V Schottky"
-			(at 30.48 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2480"
-			(at 30.48 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "82d272f2-f63d-4b64-afb3-f3563527b01a")
-		)
-		(pin "2"
-			(uuid "c4205f21-ec70-444f-8a50-a960e2964562")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 80.01 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "128e6790-01bb-4ee8-af9c-7534813c4cec")
-		(property "Reference" "C4"
-			(at 80.01 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF 25V"
-			(at 80.01 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 80.01 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 80.01 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 80.01 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "X5R 25 V"
-			(at 80.01 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 80.01 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c60f084a-b7c0-4f89-b583-682a54a135eb")
-		)
-		(pin "2"
-			(uuid "6bbf1884-46d9-4186-8bf7-8b7e90e9d99c")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 74.93 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13b99f50-b42f-4cd9-a95c-7e646d7607a4")
-		(property "Reference" "C6"
-			(at 74.93 43.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 74.93 75.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 74.93 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 74.93 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "X7R 50 V"
-			(at 74.93 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 74.93 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d2a20ee-c415-4e7d-80be-8ae40a7d49dd")
-		)
-		(pin "2"
-			(uuid "0d0bec1b-fd1e-4780-aef1-a69386ed665d")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 119.38 39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "141ee447-e272-4d6f-a079-c7a0059623b1")
-		(property "Reference" "J5"
-			(at 119.38 23.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWD"
-			(at 119.38 55.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x04_P1.27mm_Vertical"
-			(at 119.38 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "-"
-			(at 119.38 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "pads only: 3V3, DIO, CLK, GND"
-			(at 119.38 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 119.38 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67244568-d464-4f72-9a6e-f9651f3ba6e5")
-		)
-		(pin "2"
-			(uuid "219d01b4-e215-45d3-86ad-010b2c001a92")
-		)
-		(pin "3"
-			(uuid "87a8d242-f8b9-43fc-9d52-34e40af78a65")
-		)
-		(pin "4"
-			(uuid "e31870c5-dc30-4ca4-9578-7dc47a2627e4")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 44.45 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "142f3cb6-39b2-4d71-97b5-814c6f63ad21")
-		(property "Reference" "#FLG02"
-			(at 44.45 118.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 44.45 150.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.45 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 44.45 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b324a1e-1152-4935-ab42-b080318525fd")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 240.03 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "153dacc1-8df5-4ce4-a744-a1cea4f1e2bf")
-		(property "Reference" "J3"
-			(at 240.03 74.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB-C"
-			(at 240.03 106.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
-			(at 240.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TYPE-C-31-M-12"
-			(at 240.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "HRO 16-pin USB 2.0 receptacle"
-			(at 240.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C165948"
-			(at 240.03 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A1"
-			(uuid "9bca5dd9-c9e1-4354-adb5-f9497a44fbd9")
-		)
-		(pin "A4"
-			(uuid "3d11439d-d249-40d3-a86d-4f241a27a353")
-		)
-		(pin "A5"
-			(uuid "d42ce50e-7702-493e-b260-1319464c3da5")
-		)
-		(pin "A6"
-			(uuid "c253dcbe-9882-4f26-933f-cc609a090168")
-		)
-		(pin "A7"
-			(uuid "9e860203-6b37-4c6d-a80d-acca05815325")
-		)
-		(pin "A8"
-			(uuid "0498d1dd-369c-4bc1-b3dc-fdfa2d65f715")
-		)
-		(pin "A9"
-			(uuid "ce8534df-1b27-4265-b963-8978bfdaf97d")
-		)
-		(pin "A12"
-			(uuid "96bd43f9-f158-4701-ace5-4588699e53f3")
-		)
-		(pin "B1"
-			(uuid "c098549e-70e4-4191-ba01-1baec2eb1142")
-		)
-		(pin "B4"
-			(uuid "ba26ba3a-3229-4193-b708-f7af67a2a04e")
-		)
-		(pin "B5"
-			(uuid "c28e96fc-c2b2-43e8-984a-2071ba0b2abb")
-		)
-		(pin "B6"
-			(uuid "a000b8d8-b0c9-4260-915a-42d38a311223")
-		)
-		(pin "B7"
-			(uuid "53dd9e22-16c1-438a-bf21-cc3249357f2e")
-		)
-		(pin "B8"
-			(uuid "e78e2a03-29c9-463b-8c10-cc63b423faa8")
-		)
-		(pin "B9"
-			(uuid "135869ed-63a4-4ced-9f49-2cb8a1fff34c")
-		)
-		(pin "B12"
-			(uuid "eab7cbc2-b248-4aff-ae29-1a8c03c1a894")
-		)
-		(pin "SH"
-			(uuid "63704d3f-dca2-4121-a0c3-9220e889f41d")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 90.17 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "23f3be93-c216-4425-97af-ad77456108d4")
-		(property "Reference" "C2"
-			(at 90.17 64.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1nF C0G"
-			(at 90.17 96.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 90.17 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 90.17 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10C102JB8NNNC"
-			(at 90.17 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "C0G 50 V: the tank (C0G: no temperature drift or microphonics to speak of)"
-			(at 90.17 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C163508"
-			(at 90.17 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7338867d-3322-47bc-9a7b-e74d1fa8f70f")
-		)
-		(pin "2"
-			(uuid "a6adabb0-743e-4f7d-9ddf-b6ef897f7c95")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 316.23 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2986a0c8-5717-4d5c-aa0b-cdc12597b3b4")
-		(property "Reference" "H4"
-			(at 316.23 183.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3"
-			(at 316.23 215.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 316.23 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 316.23 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 316.23 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 64.77 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2edb7630-7851-4675-8244-66dbf1d58c53")
-		(property "Reference" "R1"
-			(at 64.77 84.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 64.77 116.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 64.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF0000T5E"
-			(at 64.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "link at the coil centre, between the two spiral layers"
-			(at 64.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C21189"
-			(at 64.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16dad75a-bbc4-4ed0-94c3-607773124413")
-		)
-		(pin "2"
-			(uuid "b7c4ae9e-11b6-4ad2-a75b-8da0ef055d31")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 15.24 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "31d41701-7e28-418f-8f49-17dec6e90e85")
-		(property "Reference" "#FLG01"
-			(at 15.24 159.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 15.24 191.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 15.24 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 15.24 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 15.24 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db03a492-ae59-4ca4-8c04-0c8344f18722")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "#FLG01")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -6116,7 +4207,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "375af9b1-85b8-48f9-8156-5d47408cc66b")
+		(uuid "0d131e91-3461-4ca2-94c2-6575d60a0bf8")
 		(property "Reference" "R9"
 			(at 199.39 183.39 0)
 			(show_name no)
@@ -6203,10 +4294,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9d9d0667-59c4-4ed3-a291-e31688529936")
+			(uuid "8f6b3d29-0d87-4156-bec1-f9d0947beb2d")
 		)
 		(pin "2"
-			(uuid "b5d5bdba-829d-4711-8fc6-6c571c487ce7")
+			(uuid "e2349837-5693-4c59-a244-3edacebea04a")
 		)
 		(instances
 			(project "proximity-rollover-switch"
@@ -6218,233 +4309,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:HT75xx-1-SOT89")
-		(at 59.69 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3ad7d584-a591-4265-b49c-15134b8327c5")
-		(property "Reference" "U3"
-			(at 59.69 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "HT7533-1"
-			(at 59.69 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 59.69 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HT7533-1"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "Holtek 3.3 V, 100 mA, up to 24 V in"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14289"
-			(at 59.69 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2ad1942b-4119-4fd0-be61-fe6f52bbafff")
-		)
-		(pin "2"
-			(uuid "950a6a81-a275-4e2f-9a1c-314905760d58")
-		)
-		(pin "3"
-			(uuid "b82a3e6f-8f1e-4026-9e60-d8ef22fd86c8")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 15.24 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e367868-a03e-4cc3-81b1-6f9a4885c0a6")
-		(property "Reference" "D3"
-			(at 15.24 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SMAJ15A"
-			(at 15.24 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 15.24 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 15.24 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 15.24 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMAJ15A"
-			(at 15.24 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "clamps spikes and wrong voltages after F1: a sustained one trips F1 instead of reaching the regulator"
-			(at 15.24 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C113958"
-			(at 15.24 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1fdcf4da-812e-4629-b8ce-638e68f01c8a")
-		)
-		(pin "2"
-			(uuid "a8cf7c3e-c43b-4bb5-89eb-e221b9ab95e4")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 119.38 129.54 0)
+		(at 80.01 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6452,600 +4318,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "54d90a7d-11ef-4af2-be66-9a1c938eebab")
-		(property "Reference" "C5"
-			(at 119.38 113.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 119.38 145.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "X7R 50 V"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 119.38 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a1cea78-125d-4fcd-a9f6-0a0ddded9878")
-		)
-		(pin "2"
-			(uuid "2a5b267e-9ae5-4bb5-98ab-c69d802ccdd7")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 185.42 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6fc19b64-f835-470e-a154-a3c859ce355d")
-		(property "Reference" "R8"
-			(at 185.42 164.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 185.42 196.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 185.42 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 185.42 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1003T5E"
-			(at 185.42 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %"
-			(at 185.42 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25803"
-			(at 185.42 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e435dd4f-09d3-4cba-b97c-55d46ef43c18")
-		)
-		(pin "2"
-			(uuid "64c3e16c-873a-4193-92b2-f0363f1d1dda")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 80.01 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "874a8e09-5325-4551-9c9f-4eba1034b253")
-		(property "Reference" "R3"
-			(at 80.01 53.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 80.01 85.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 80.01 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %"
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C21190"
-			(at 80.01 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1cc4df0e-a8f9-477e-9999-e857af587191")
-		)
-		(pin "2"
-			(uuid "8393a55f-855e-4056-97db-781c1bbdff32")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 279.4 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "892bca53-d438-49c2-a172-ad66f35785e3")
-		(property "Reference" "H1"
-			(at 279.4 183.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3"
-			(at 279.4 215.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 279.4 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 279.4 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 279.4 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 229.87 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8f6958c0-3178-4071-96f9-e09f1d571a47")
-		(property "Reference" "J4"
-			(at 229.87 164.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW, GND"
-			(at 229.87 196.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 229.87 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 229.87 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B2B-XH-A"
-			(at 229.87 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "JST XH 2-pin; hand-fitted"
-			(at 229.87 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C158012"
-			(at 229.87 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "00d3c030-5648-430c-9dd3-337eea62f468")
-		)
-		(pin "2"
-			(uuid "ea1d6023-2e02-49d7-a926-164407277203")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 260.35 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "984f9aa5-d983-480d-be1b-c8f1deffb83f")
-		(property "Reference" "#FLG04"
-			(at 260.35 94.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 260.35 126.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 260.35 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 260.35 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7b828a9-b618-4500-85b3-659505f61799")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 44.45 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a4c4ef92-795c-4495-bd80-c1dc3618ca9a")
-		(property "Reference" "C3"
-			(at 44.45 133.86 0)
+		(uuid "123ab99b-8f81-4f7b-bbc0-37c36dd68054")
+		(property "Reference" "C4"
+			(at 80.01 133.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7055,7 +4330,7 @@
 			)
 		)
 		(property "Value" "10uF 25V"
-			(at 44.45 165.86 0)
+			(at 80.01 165.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7065,7 +4340,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 44.45 149.86 0)
+			(at 80.01 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7076,7 +4351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 149.86 0)
+			(at 80.01 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7087,7 +4362,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 149.86 0)
+			(at 80.01 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7097,7 +4372,7 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
-			(at 44.45 149.86 0)
+			(at 80.01 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7108,7 +4383,7 @@
 			)
 		)
 		(property "Note" "X5R 25 V"
-			(at 44.45 149.86 0)
+			(at 80.01 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7119,7 +4394,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 44.45 149.86 0)
+			(at 80.01 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7130,33 +4405,33 @@
 			)
 		)
 		(pin "1"
-			(uuid "9fd326b4-89e7-466e-9675-40d77726c233")
+			(uuid "083dbeaf-7ae3-4bda-b28b-ac362ded3b50")
 		)
 		(pin "2"
-			(uuid "e62cedaa-e7e4-4c93-8cd4-217275a4f63d")
+			(uuid "557edcd7-7714-43e3-adcd-a2472247a814")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 275.59 149.86 0)
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 240.03 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
-		(uuid "ac8498d1-918a-47dd-a5e1-1775a366f35f")
-		(property "Reference" "R12"
-			(at 275.59 133.86 0)
+		(dnp yes)
+		(uuid "13b1b4f2-271a-43ca-84ec-7d84c2d4415b")
+		(property "Reference" "J5"
+			(at 240.03 53.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7165,8 +4440,8 @@
 				)
 			)
 		)
-		(property "Value" "100k"
-			(at 275.59 165.86 0)
+		(property "Value" "SWD"
+			(at 240.03 85.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7175,8 +4450,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 275.59 149.86 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 240.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7187,7 +4462,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 149.86 0)
+			(at 240.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7198,7 +4473,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 275.59 149.86 0)
+			(at 240.03 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7207,8 +4482,8 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1003T5E"
-			(at 275.59 149.86 0)
+		(property "MPN" "-"
+			(at 240.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7218,8 +4493,8 @@
 				)
 			)
 		)
-		(property "Note" "1 %"
-			(at 275.59 149.86 0)
+		(property "Note" "holes only, 2.54 mm: 3V3, DIO, CLK, GND for a WCH-LinkE (flashing, commands, live readings)"
+			(at 240.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7229,8 +4504,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
-			(at 275.59 149.86 0)
+		(property "LCSC" ""
+			(at 240.03 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7241,1059 +4516,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "c8a96343-422b-44ee-a326-ffc24d412b78")
+			(uuid "ca52456d-0f7a-485e-bb8d-92865ed30f50")
 		)
 		(pin "2"
-			(uuid "b228dfb2-08df-43a8-a685-45538371026c")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 303.53 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b1416520-d121-447f-a286-6285ee4d7169")
-		(property "Reference" "H3"
-			(at 303.53 183.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3"
-			(at 303.53 215.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 303.53 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 303.53 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 303.53 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 240.03 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b2bdb7b4-bef0-4ca7-bb28-0077c9257078")
-		(property "Reference" "SW1"
-			(at 240.03 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BOOT"
-			(at 240.03 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
-			(at 240.03 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 240.03 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS-1187A-B-A-B"
-			(at 240.03 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "XKB 5.1 mm tact switch"
-			(at 240.03 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C318884"
-			(at 240.03 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "178f9a3a-7895-4488-9c8f-8c025ba868c7")
-		)
-		(pin "2"
-			(uuid "a2126bae-f137-4444-83d3-963eae6c7d8b")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 294.64 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b8cf324d-b6fd-496d-b000-e1e1c3f91af7")
-		(property "Reference" "R7"
-			(at 294.64 113.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 294.64 145.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 294.64 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 294.64 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 294.64 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF5101T5E"
-			(at 294.64 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %: USB-C sink"
-			(at 294.64 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23186"
-			(at 294.64 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "801e2721-8df9-4981-99cf-2b66a485552f")
-		)
-		(pin "2"
-			(uuid "613a63aa-c866-4447-967a-e5ecf03cc480")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G04")
-		(at 59.69 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "baa563ea-8ddc-4166-bff3-0ed1b6703d81")
-		(property "Reference" "U2"
-			(at 59.69 43.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LVC1G04"
-			(at 59.69 75.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 59.69 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 59.69 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SN74LVC1G04DBVR"
-			(at 59.69 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "TI single inverter: the oscillator"
-			(at 59.69 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C7827"
-			(at 59.69 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1cb62b1b-3b62-4d2c-acd3-9d88fcd7f205")
-		)
-		(pin "2"
-			(uuid "1a28a4e0-4f0f-46c1-a559-b49ae0fae783")
-		)
-		(pin "3"
-			(uuid "cfd9eb3a-17a1-4387-88de-75932634ad83")
-		)
-		(pin "4"
-			(uuid "6de41ee5-59a2-4a6b-96fc-47b06df7a2a8")
-		)
-		(pin "5"
-			(uuid "5721fb1c-b32d-4177-a69c-e51ff939d6ba")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 279.4 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "be3c5718-3259-4b8a-8916-64cb189ca265")
-		(property "Reference" "R6"
-			(at 279.4 113.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 279.4 145.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 279.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 279.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 279.4 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF5101T5E"
-			(at 279.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %: USB-C sink"
-			(at 279.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23186"
-			(at 279.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40ace001-b224-4d8c-aece-c8cad0b96776")
-		)
-		(pin "2"
-			(uuid "d508ee3b-0fb7-4847-9017-efe2aec146c6")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 260.35 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3cc77e5-7134-4810-9283-e6817e2af011")
-		(property "Reference" "R4"
-			(at 260.35 133.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 260.35 165.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 260.35 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 260.35 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF4701T5E"
-			(at 260.35 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %"
-			(at 260.35 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23162"
-			(at 260.35 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d131e91-3461-4ca2-94c2-6575d60a0bf8")
-		)
-		(pin "2"
-			(uuid "8f6b3d29-0d87-4156-bec1-f9d0947beb2d")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 59.69 39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca52456d-0f7a-485e-bb8d-92865ed30f50")
-		(property "Reference" "R2"
-			(at 59.69 23.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1M"
-			(at 59.69 55.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 59.69 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 59.69 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1004T5E"
-			(at 59.69 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %"
-			(at 59.69 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22935"
-			(at 59.69 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
 			(uuid "5cc4f40e-2a71-40e6-a0f2-409584dd4769")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "db919531-8e93-4fad-b3b4-1043ea5ff6da")
 		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 15.24 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d2b139c3-d889-477b-b826-be5c3ca982ab")
-		(property "Reference" "#FLG03"
-			(at 15.24 118.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 15.24 150.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 15.24 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 15.24 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 15.24 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71987318-8850-405d-b87e-3a7fb1b39129")
+		(pin "4"
+			(uuid "aba83ba7-744a-4308-bed7-5d097db0a541")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 214.63 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d528d71b-5a71-42f4-a98f-eb07b6d5d424")
-		(property "Reference" "D4"
-			(at 214.63 183.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "red"
-			(at 214.63 215.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 214.63 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 214.63 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KT-0603R"
-			(at 214.63 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "0603 red: ball seen"
-			(at 214.63 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2286"
-			(at 214.63 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d12348e-96e7-4841-a197-0f09a80ba4f0")
-		)
-		(pin "2"
-			(uuid "0fe21ca5-5676-4953-95a2-c301e21611fc")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 134.62 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d86aa158-0afa-4946-8098-2570efdbd14f")
-		(property "Reference" "R11"
-			(at 134.62 154.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 134.62 186.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 134.62 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1002T5E"
-			(at 134.62 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "1 %"
-			(at 134.62 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 134.62 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9d1650d-ab3b-4678-a928-cbb34cfd89ba")
-		)
-		(pin "2"
-			(uuid "ffea613f-75bc-4d08-afbe-8a376e01fd06")
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R11")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -8309,7 +4546,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dcdb2ac2-952e-413a-b40e-2541a8292eb4")
+		(uuid "162b3b04-f3b2-4786-98d4-cb55f1b81959")
 		(property "Reference" "J1"
 			(at 20.32 174.5 0)
 			(show_name no)
@@ -8396,16 +4633,2311 @@
 			)
 		)
 		(pin "1"
-			(uuid "58e58574-9572-4af7-b1b5-05aa15fd9d06")
+			(uuid "13b99f50-b42f-4cd9-a95c-7e646d7607a4")
 		)
 		(pin "2"
-			(uuid "2a31e0c6-e435-4843-8342-313e29fdf691")
+			(uuid "3d2a20ee-c415-4e7d-80be-8ae40a7d49dd")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
 					(reference "J1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 185.42 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "178f9a3a-7895-4488-9c8f-8c025ba868c7")
+		(property "Reference" "R8"
+			(at 185.42 164.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 185.42 196.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 185.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 185.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "1 %"
+			(at 185.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 185.42 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2126bae-f137-4444-83d3-963eae6c7d8b")
+		)
+		(pin "2"
+			(uuid "41cbaffc-1abc-4b4f-9e25-7508643ce8ec")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 229.87 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b639cd0-6cbc-43ca-a55a-644a25f239ae")
+		(property "Reference" "J4"
+			(at 229.87 164.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW, GND"
+			(at 229.87 196.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+			(at 229.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 229.87 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 229.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "JST XH 2-pin; hand-fitted"
+			(at 229.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C158012"
+			(at 229.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23f3be93-c216-4425-97af-ad77456108d4")
+		)
+		(pin "2"
+			(uuid "7338867d-3322-47bc-9a7b-e74d1fa8f70f")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 49.53 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2e2e4be8-dd17-45f7-9824-a430dd6176a3")
+		(property "Reference" "J2"
+			(at 49.53 174.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XT30 female (12 V OUT)"
+			(at 49.53 206.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
+			(at 49.53 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 49.53 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XT30UPB-F"
+			(at 49.53 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Amass, vertical PCB; hand-fitted"
+			(at 49.53 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C108769"
+			(at 49.53 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e583a6f1-2843-42a7-b663-9716f4307633")
+		)
+		(pin "2"
+			(uuid "e5f09769-f292-4b5c-a574-f07d20f67e21")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 44.45 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2edb7630-7851-4675-8244-66dbf1d58c53")
+		(property "Reference" "#FLG02"
+			(at 44.45 118.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 44.45 150.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16dad75a-bbc4-4ed0-94c3-607773124413")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 119.38 20.32 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d11439d-d249-40d3-a86d-4f241a27a353")
+		(property "Reference" "U2"
+			(at 119.38 4.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 119.38 36.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 119.38 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 119.38 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 119.38 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 119.38 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "d42ce50e-7702-493e-b260-1319464c3da5")
+		)
+		(pin "11"
+			(uuid "c253dcbe-9882-4f26-933f-cc609a090168")
+		)
+		(pin "1"
+			(uuid "004f66cb-5416-44d8-9c7a-f0bb6ab89a5e")
+		)
+		(pin "2"
+			(uuid "45169740-4daf-454f-805c-2b8d711c5f49")
+		)
+		(pin "3"
+			(uuid "2a013c9b-63e6-407f-b17d-189e6e76e6c0")
+		)
+		(pin "4"
+			(uuid "774e659c-d7e7-4380-adf3-45d7dc15ee65")
+		)
+		(pin "5"
+			(uuid "e74b7b83-429e-4a32-b055-3739bf690de6")
+		)
+		(pin "6"
+			(uuid "ecdc235a-847d-4141-854a-3f2debe81feb")
+		)
+		(pin "8"
+			(uuid "fb74a9b1-1585-4518-910a-45a66489dc98")
+		)
+		(pin "9"
+			(uuid "be0705f6-5ede-4ab1-af2c-dcda801f9e13")
+		)
+		(pin "12"
+			(uuid "385defb3-917e-48a9-9fab-189332851d93")
+		)
+		(pin "13"
+			(uuid "401deaad-39ec-4e10-9aa7-74dfc64d141e")
+		)
+		(pin "7"
+			(uuid "c5a79ca1-4c3b-4a14-8b5e-f9da162c02ba")
+		)
+		(pin "14"
+			(uuid "81e3c29b-c653-4376-9665-571381de8a05")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U2")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 119.38 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40ace001-b224-4d8c-aece-c8cad0b96776")
+		(property "Reference" "R10"
+			(at 119.38 154.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 119.38 186.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 119.38 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 119.38 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "1 %"
+			(at 119.38 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 119.38 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d508ee3b-0fb7-4847-9017-efe2aec146c6")
+		)
+		(pin "2"
+			(uuid "dc7de5d9-d22b-49ea-b0e0-ad1aa5778ec6")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 74.93 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "462511a3-2541-4ca4-a132-90fc979028e8")
+		(property "Reference" "C6"
+			(at 74.93 43.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 74.93 75.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "X7R 50 V"
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "040c4493-3239-4ca4-bf6b-3254ef03c564")
+		)
+		(pin "2"
+			(uuid "d946eaad-3c4a-4602-9358-423b89700e0f")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 80.01 20.32 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4665625e-df50-41df-9fd0-f20922e07d05")
+		(property "Reference" "U2"
+			(at 80.01 4.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 80.01 36.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 80.01 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "3ad7d584-a591-4265-b49c-15134b8327c5")
+		)
+		(pin "6"
+			(uuid "2ad1942b-4119-4fd0-be61-fe6f52bbafff")
+		)
+		(pin "1"
+			(uuid "097234da-f244-4215-a636-ab033b07185a")
+		)
+		(pin "2"
+			(uuid "bf3cddf7-0460-49ee-a9b5-e5f0fe968f67")
+		)
+		(pin "3"
+			(uuid "43d6d9f4-5a2f-4639-b854-b37a4801f0b5")
+		)
+		(pin "4"
+			(uuid "4b7530d0-ba9c-4188-806f-9a0c98f23fcd")
+		)
+		(pin "8"
+			(uuid "5673ed27-8b74-4721-a85a-66d885469016")
+		)
+		(pin "9"
+			(uuid "0f538de3-ce01-42f4-b9f8-8b54a2e30f96")
+		)
+		(pin "10"
+			(uuid "ee1f1df9-5475-427b-b9ea-ff451fbcdc67")
+		)
+		(pin "11"
+			(uuid "1f8151b4-da7a-4d5f-b841-46f8e1177fc0")
+		)
+		(pin "12"
+			(uuid "3efb1a32-a695-4c94-ba80-943ec1a532d0")
+		)
+		(pin "13"
+			(uuid "9cb79db2-8d7a-4151-8746-c50d6517eb92")
+		)
+		(pin "7"
+			(uuid "e5d82544-d66e-4ff1-93a6-d1039500b5a4")
+		)
+		(pin "14"
+			(uuid "7d32a473-8bb9-402c-8eaa-bf910e24d266")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U2")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 15.24 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46c5cd17-f5c6-4330-8b6e-847b0477ddfd")
+		(property "Reference" "#FLG01"
+			(at 15.24 159.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 15.24 191.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 15.24 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 15.24 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4471e99-b7df-4a25-a551-7e092fa5c4c9")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 15.24 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4cbb1678-50d3-4d03-ad21-233e60689140")
+		(property "Reference" "D3"
+			(at 15.24 133.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMAJ15A"
+			(at 15.24 165.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 15.24 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 15.24 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ15A (Hongjiacheng)"
+			(at 15.24 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "clamps spikes and wrong voltages after F1: a sustained one trips F1 instead of reaching the regulator; JLC preferred part (no extended fee)"
+			(at 15.24 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19077535"
+			(at 15.24 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "375af9b1-85b8-48f9-8156-5d47408cc66b")
+		)
+		(pin "2"
+			(uuid "9d9d0667-59c4-4ed3-a291-e31688529936")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 59.69 20.32 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5721fb1c-b32d-4177-a69c-e51ff939d6ba")
+		(property "Reference" "U2"
+			(at 59.69 4.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 59.69 36.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 59.69 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "610c8554-453c-4e71-bdc6-05d50c8bf1bc")
+		)
+		(pin "4"
+			(uuid "f19195a2-8a93-4431-85d7-35ce96e8079b")
+		)
+		(pin "1"
+			(uuid "266fd18c-1974-4155-98ca-0fa7f3e63713")
+		)
+		(pin "2"
+			(uuid "5e5d830f-8573-465d-babd-86041c5e96f9")
+		)
+		(pin "5"
+			(uuid "3e8d7e0f-5e65-4ea0-aa98-4105762752e2")
+		)
+		(pin "6"
+			(uuid "dadce1dd-9510-48e5-bdd5-5c34c6465902")
+		)
+		(pin "8"
+			(uuid "cf7d9966-a505-41dd-8bc1-ce4b1f89d682")
+		)
+		(pin "9"
+			(uuid "137e8672-8bff-4431-a07e-c7ffaa24de35")
+		)
+		(pin "10"
+			(uuid "c4b6397d-9463-48ca-9951-03b8acc55a65")
+		)
+		(pin "11"
+			(uuid "946e3bed-152e-4372-829f-e99307e93be1")
+		)
+		(pin "12"
+			(uuid "2b4917ec-d82d-4866-a7cd-e4dc5f13c5da")
+		)
+		(pin "13"
+			(uuid "890260d1-bb11-4aea-ba5d-0a96efa425e5")
+		)
+		(pin "7"
+			(uuid "0f4a7118-7f50-4e00-8d13-8ad5b669f9f1")
+		)
+		(pin "14"
+			(uuid "8e288fa4-0c5b-4bff-a292-e44c37e18e49")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 59.69 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e75f609-0a30-4d54-8d7b-f5feac718824")
+		(property "Reference" "R2"
+			(at 59.69 23.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 59.69 55.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 59.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 59.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "1 %"
+			(at 59.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
+			(at 59.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e367868-a03e-4cc3-81b1-6f9a4885c0a6")
+		)
+		(pin "2"
+			(uuid "1fdcf4da-812e-4629-b8ce-638e68f01c8a")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:HT75xx-1-SOT89")
+		(at 59.69 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63704d3f-dca2-4121-a0c3-9220e889f41d")
+		(property "Reference" "U3"
+			(at 59.69 133.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HT7533-1"
+			(at 59.69 165.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HT7533-1"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Holtek 3.3 V, 100 mA, up to 24 V in"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14289"
+			(at 59.69 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dced629-45c4-4f67-a439-892f09de1b2a")
+		)
+		(pin "2"
+			(uuid "a4f22a4a-0cbc-4b94-aa2b-c494046d7547")
+		)
+		(pin "3"
+			(uuid "27b0aee9-70c9-4461-ac42-d30f2c102916")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 39.37 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f4232da-4723-42d2-9996-1c307c2c73ac")
+		(property "Reference" "C1"
+			(at 39.37 64.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2nF C0G"
+			(at 39.37 96.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 39.37 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 39.37 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21C222JBFNNNE"
+			(at 39.37 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "C0G 50 V: the tank (C0G: no temperature drift or microphonics to speak of); JLC basic part (the 1 nF C0G is extended)"
+			(at 39.37 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28260"
+			(at 39.37 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dcf735dc-91bb-45c9-af00-512879852a76")
+		)
+		(pin "2"
+			(uuid "6f93d28c-5524-42e4-afef-eb98ebe30a26")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "801e2721-8df9-4981-99cf-2b66a485552f")
+		(property "Reference" "R11"
+			(at 134.62 154.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 134.62 186.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "1 %"
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 134.62 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "613a63aa-c866-4447-967a-e5ecf03cc480")
+		)
+		(pin "2"
+			(uuid "779e7a4a-ab88-4945-b252-77366cfbc330")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 15.24 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80c810de-2d01-4793-b738-d36f3760c5bc")
+		(property "Reference" "#FLG03"
+			(at 15.24 118.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 15.24 150.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 15.24 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 15.24 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 15.24 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7b2ea0a-8a0c-43b2-aaf4-63f70c5e5bc7")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 100.33 20.32 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fe6fe26-f0cf-4a0c-8a5e-7792c01d6aa1")
+		(property "Reference" "U2"
+			(at 100.33 4.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 100.33 36.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 100.33 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 100.33 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 100.33 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 100.33 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "8f76ba1c-e37d-4550-9320-334a1f2705b7")
+		)
+		(pin "9"
+			(uuid "f9a2d99d-2ddb-4a96-9db5-a9f8dac2f553")
+		)
+		(pin "1"
+			(uuid "f96705fb-13e3-4eed-9e50-4e4c87bda803")
+		)
+		(pin "2"
+			(uuid "0183da02-600f-41e0-a80f-96eab2375e18")
+		)
+		(pin "3"
+			(uuid "fe62d36c-1766-4c87-b939-0505f191982a")
+		)
+		(pin "4"
+			(uuid "3e3aa120-f110-47bc-ac81-8307583f7ec6")
+		)
+		(pin "5"
+			(uuid "0cb40a9d-64bb-49cf-b799-38e9787dc06d")
+		)
+		(pin "6"
+			(uuid "4257447e-e93a-4dc9-98fa-4eb2a5073e78")
+		)
+		(pin "10"
+			(uuid "d483aba3-aae1-48cb-a0bd-a1819621b178")
+		)
+		(pin "11"
+			(uuid "e78a63bc-c1a5-4a2e-8285-18773e0cec7e")
+		)
+		(pin "12"
+			(uuid "8ea92443-cdc6-49b1-af16-6dd71c0e2f16")
+		)
+		(pin "13"
+			(uuid "ddbc3131-ad83-4e99-8ed9-f57f64df7ff8")
+		)
+		(pin "7"
+			(uuid "7ff884f9-c51a-4e05-aa83-bf9abf0d7ccf")
+		)
+		(pin "14"
+			(uuid "2e9d4493-246c-4107-b13d-ad7b385ae565")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U2")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 90.17 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91ed033f-fdcf-4054-a361-97502f830542")
+		(property "Reference" "C2"
+			(at 90.17 64.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2nF C0G"
+			(at 90.17 96.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 90.17 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21C222JBFNNNE"
+			(at 90.17 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "C0G 50 V: the tank (C0G: no temperature drift or microphonics to speak of); JLC basic part (the 1 nF C0G is extended)"
+			(at 90.17 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28260"
+			(at 90.17 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "101e56b3-f790-4324-9517-0c35afbbe299")
+		)
+		(pin "2"
+			(uuid "82d272f2-f63d-4b64-afb3-f3563527b01a")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "972f0857-2ab7-4d3e-9bc7-b518e04e9e46")
+		(property "Reference" "C3"
+			(at 44.45 133.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF 25V"
+			(at 44.45 165.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 44.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 44.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "X5R 25 V"
+			(at 44.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 44.45 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d528d71b-5a71-42f4-a98f-eb07b6d5d424")
+		)
+		(pin "2"
+			(uuid "6d12348e-96e7-4841-a197-0f09a80ba4f0")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 30.48 59.69 0)
+		(unit 7)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a000b8d8-b0c9-4260-915a-42d38a311223")
+		(property "Reference" "U2"
+			(at 30.48 43.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 30.48 75.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "53dd9e22-16c1-438a-bf21-cc3249357f2e")
+		)
+		(pin "14"
+			(uuid "e78e2a03-29c9-463b-8c10-cc63b423faa8")
+		)
+		(pin "1"
+			(uuid "50a2a617-47a7-4db3-bc0d-a8912b923c1c")
+		)
+		(pin "2"
+			(uuid "01a4b511-b798-42bc-beee-8806f4b7d63c")
+		)
+		(pin "3"
+			(uuid "e1623531-22f7-438a-98ea-7d5fc4d13f4f")
+		)
+		(pin "4"
+			(uuid "f538215f-e233-4973-b80e-67f7709e3e70")
+		)
+		(pin "5"
+			(uuid "3eab2bb5-877d-4ce4-95e8-a0777c76c2df")
+		)
+		(pin "6"
+			(uuid "ae2f5581-7172-44cf-be49-537499e6669e")
+		)
+		(pin "8"
+			(uuid "3e22e1a5-c72e-46f9-820e-5e9503c9f988")
+		)
+		(pin "9"
+			(uuid "324664e6-2269-4f9a-83e3-b4971c416f26")
+		)
+		(pin "10"
+			(uuid "26de543e-1697-49bf-9afe-bac6987c339f")
+		)
+		(pin "11"
+			(uuid "48a0fec7-6fc8-4598-910a-02419bac3d4d")
+		)
+		(pin "12"
+			(uuid "74f85186-8a20-4c85-979d-b31ee09396cf")
+		)
+		(pin "13"
+			(uuid "29f2c0c8-697c-4814-b8cb-a647c9af5b9b")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U2")
+					(unit 7)
 				)
 			)
 		)
@@ -8420,7 +6952,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dcf735dc-91bb-45c9-af00-512879852a76")
+		(uuid "a0af1f97-50a5-4153-98dd-b8fd07594e0b")
 		(property "Reference" "D1"
 			(at 30.48 123.7 0)
 			(show_name no)
@@ -8507,10 +7039,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6f93d28c-5524-42e4-afef-eb98ebe30a26")
+			(uuid "6fc19b64-f835-470e-a154-a3c859ce355d")
 		)
 		(pin "2"
-			(uuid "62267f0b-54b2-4996-896b-237a876db352")
+			(uuid "e435dd4f-09d3-4cba-b97c-55d46ef43c18")
 		)
 		(instances
 			(project "proximity-rollover-switch"
@@ -8522,18 +7054,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 100.33 59.69 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 279.4 199.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "de49dfe6-014c-4446-96e9-562610a5b8d4")
-		(property "Reference" "R5"
-			(at 100.33 43.69 0)
+		(uuid "aef4e26a-0861-446b-b3a1-1fb3eeaa1535")
+		(property "Reference" "H1"
+			(at 279.4 183.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8542,8 +7074,8 @@
 				)
 			)
 		)
-		(property "Value" "100R"
-			(at 100.33 75.69 0)
+		(property "Value" "M3"
+			(at 279.4 215.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8552,8 +7084,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 100.33 59.69 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 279.4 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8564,7 +7096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 59.69 0)
+			(at 279.4 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +7107,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 59.69 0)
+			(at 279.4 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8584,8 +7116,48 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1000T5E"
-			(at 100.33 59.69 0)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 59.69 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "baa563ea-8ddc-4166-bff3-0ed1b6703d81")
+		(property "Reference" "U2"
+			(at 59.69 43.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 59.69 75.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 59.69 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8595,8 +7167,8 @@
 				)
 			)
 		)
-		(property "Note" "1 %"
-			(at 100.33 59.69 0)
+		(property "Datasheet" ""
+			(at 59.69 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8606,8 +7178,40 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
-			(at 100.33 59.69 0)
+		(property "Description" ""
+			(at 59.69 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 59.69 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 59.69 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 59.69 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8618,15 +7222,675 @@
 			)
 		)
 		(pin "1"
-			(uuid "bedb871e-156e-477e-afb9-fe2b17304c5b")
+			(uuid "1cb62b1b-3b62-4d2c-acd3-9d88fcd7f205")
 		)
 		(pin "2"
-			(uuid "46c5cd17-f5c6-4330-8b6e-847b0477ddfd")
+			(uuid "1a28a4e0-4f0f-46c1-a559-b49ae0fae783")
+		)
+		(pin "3"
+			(uuid "b4cd01e7-ed08-40a6-b688-629a9928ece0")
+		)
+		(pin "4"
+			(uuid "6a9d2417-82d9-4f3c-b2d9-e2505b9751a4")
+		)
+		(pin "5"
+			(uuid "f068e7a2-128e-476f-89e0-acfeaa944471")
+		)
+		(pin "6"
+			(uuid "93f0dc96-c4a1-41be-96ae-552c88ce1485")
+		)
+		(pin "8"
+			(uuid "1e21fd71-61b0-45f2-a4de-3df0c57f5d37")
+		)
+		(pin "9"
+			(uuid "0acd066e-1ca0-493b-bec1-a832f9d44e87")
+		)
+		(pin "10"
+			(uuid "294a2a15-d278-4d64-8f05-56a7d5f05ad1")
+		)
+		(pin "11"
+			(uuid "430e4d1e-99b1-4bee-8326-9f3f1ebda110")
+		)
+		(pin "12"
+			(uuid "6498c8ce-5ac1-491d-9704-0354ceae3c07")
+		)
+		(pin "13"
+			(uuid "5778abaa-28be-4182-95cc-922382b28f27")
+		)
+		(pin "7"
+			(uuid "db706aaa-4dfc-4348-ae3e-1fafcd5cd66b")
+		)
+		(pin "14"
+			(uuid "fc8338c6-3a97-4c99-9ef7-1fe171a2ae4c")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "R5")
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 316.23 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bedb871e-156e-477e-afb9-fe2b17304c5b")
+		(property "Reference" "H4"
+			(at 316.23 183.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 316.23 215.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 316.23 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 119.38 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2ee28ab-1263-47ef-949d-092531c1b2f3")
+		(property "Reference" "C5"
+			(at 119.38 113.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 119.38 145.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "X7R 50 V"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d86aa158-0afa-4946-8098-2570efdbd14f")
+		)
+		(pin "2"
+			(uuid "f9d1650d-ab3b-4678-a928-cbb34cfd89ba")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 214.63 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8a96343-422b-44ee-a326-ffc24d412b78")
+		(property "Reference" "D4"
+			(at 214.63 183.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "red"
+			(at 214.63 215.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 214.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603R"
+			(at 214.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "0603 red: ball seen"
+			(at 214.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 214.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b228dfb2-08df-43a8-a685-45538371026c")
+		)
+		(pin "2"
+			(uuid "085a61de-f185-443a-93de-887d3559334a")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS04")
+		(at 139.7 20.32 0)
+		(unit 6)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce8534df-1b27-4265-b963-8978bfdaf97d")
+		(property "Reference" "U2"
+			(at 139.7 4.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC04"
+			(at 139.7 36.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC04D,653"
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Nexperia hex inverter: gate 1 is the oscillator, 2 to 6 unused (inputs to ground); JLC preferred part"
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5590"
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "12"
+			(uuid "96bd43f9-f158-4701-ace5-4588699e53f3")
+		)
+		(pin "13"
+			(uuid "c098549e-70e4-4191-ba01-1baec2eb1142")
+		)
+		(pin "1"
+			(uuid "85765cca-7a3f-40b7-ba3c-1b2a227d6923")
+		)
+		(pin "2"
+			(uuid "bf5fb30c-50f5-4b74-abf0-cb92acae09e9")
+		)
+		(pin "3"
+			(uuid "8cbb801b-51e6-4b01-86ca-2f35b72b680a")
+		)
+		(pin "4"
+			(uuid "0e5ef953-dfae-480f-96a9-f97969813d31")
+		)
+		(pin "5"
+			(uuid "b93bf5be-0d1b-4474-bae0-6d6cbbf35960")
+		)
+		(pin "6"
+			(uuid "52d3aeb1-98dc-4407-8e9f-a3b929ee1c45")
+		)
+		(pin "8"
+			(uuid "84b779ef-cfb4-4d65-894f-40ee2ca9475f")
+		)
+		(pin "9"
+			(uuid "f0a868b8-232d-4d07-be21-9f1d7b8f22f9")
+		)
+		(pin "10"
+			(uuid "7c261268-9c17-46e5-86a3-be77e01d39a8")
+		)
+		(pin "11"
+			(uuid "672d81b4-7cc0-4b5a-9f8d-908058f8a3d9")
+		)
+		(pin "7"
+			(uuid "824692f7-bee8-428c-8031-06698267be7d")
+		)
+		(pin "14"
+			(uuid "f510ade8-3358-4cbd-ad49-db458633ca01")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "U2")
+					(unit 6)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 30.48 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7655d91-1266-47b3-a27a-8fc221ca6727")
+		(property "Reference" "F1"
+			(at 30.48 108.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTC 50 mA"
+			(at 30.48 140.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 30.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BSMD1206-005-60V"
+			(at 30.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "BHFUSE 50 mA hold, ~150 mA trip, 60 V: limits a fault on this board (the chain is fused at its source)"
+			(at 30.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C883115"
+			(at 30.48 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ff1b6f9-88e8-41ed-83aa-d8eb20698eb3")
+		)
+		(pin "2"
+			(uuid "1e94416a-c4b2-4dc2-8e2a-a944a384b899")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 303.53 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de49dfe6-014c-4446-96e9-562610a5b8d4")
+		(property "Reference" "H3"
+			(at 303.53 183.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 303.53 215.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 303.53 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 303.53 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 303.53 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -8706,7 +7970,7 @@
 				)
 			)
 		)
-		(property "Note" "WCH RISC-V, USB without a crystal"
+		(property "Note" "WCH RISC-V, internal 48 MHz clock"
 			(at 149.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8825,8 +8089,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 39.37 80.01 0)
+		(lib_id "Device:R")
+		(at 100.33 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8834,9 +8098,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e583a6f1-2843-42a7-b663-9716f4307633")
-		(property "Reference" "C1"
-			(at 39.37 64.01 0)
+		(uuid "e51788a3-848d-4324-afad-0c13ed4a8a97")
+		(property "Reference" "R5"
+			(at 100.33 43.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8845,8 +8109,8 @@
 				)
 			)
 		)
-		(property "Value" "1nF C0G"
-			(at 39.37 96.01 0)
+		(property "Value" "100R"
+			(at 100.33 75.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8855,8 +8119,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 39.37 80.01 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 100.33 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8867,7 +8131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 80.01 0)
+			(at 100.33 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +8142,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 80.01 0)
+			(at 100.33 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8887,8 +8151,8 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C102JB8NNNC"
-			(at 39.37 80.01 0)
+		(property "MPN" "0603WAF1000T5E"
+			(at 100.33 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8898,8 +8162,8 @@
 				)
 			)
 		)
-		(property "Note" "C0G 50 V: the tank (C0G: no temperature drift or microphonics to speak of)"
-			(at 39.37 80.01 0)
+		(property "Note" "1 %"
+			(at 100.33 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8909,8 +8173,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C163508"
-			(at 39.37 80.01 0)
+		(property "LCSC" "C22775"
+			(at 100.33 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8921,23 +8185,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "e5f09769-f292-4b5c-a574-f07d20f67e21")
+			(uuid "128e6790-01bb-4ee8-af9c-7534813c4cec")
 		)
 		(pin "2"
-			(uuid "50799a61-2208-4a4d-b9dd-573efadd7dd2")
+			(uuid "c60f084a-b7c0-4f89-b583-682a54a135eb")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "C1")
+					(reference "R5")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 49.53 190.5 0)
+		(lib_id "Device:R")
+		(at 64.77 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8945,9 +8209,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e5ae64f1-9e43-4e54-bf80-6df78f519645")
-		(property "Reference" "J2"
-			(at 49.53 174.5 0)
+		(uuid "f28dd66c-4892-4033-8ebf-1a7784eadb64")
+		(property "Reference" "R1"
+			(at 64.77 84.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8956,8 +8220,8 @@
 				)
 			)
 		)
-		(property "Value" "XT30 female (12 V OUT)"
-			(at 49.53 206.5 0)
+		(property "Value" "0R"
+			(at 64.77 116.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8966,8 +8230,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
-			(at 49.53 190.5 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8978,7 +8242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 190.5 0)
+			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8989,7 +8253,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 49.53 190.5 0)
+			(at 64.77 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8998,8 +8262,8 @@
 				)
 			)
 		)
-		(property "MPN" "XT30UPB-F"
-			(at 49.53 190.5 0)
+		(property "MPN" "0603WAF0000T5E"
+			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9009,8 +8273,8 @@
 				)
 			)
 		)
-		(property "Note" "Amass, vertical PCB; hand-fitted"
-			(at 49.53 190.5 0)
+		(property "Note" "link at the coil centre, between the two spiral layers"
+			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9020,8 +8284,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C108769"
-			(at 49.53 190.5 0)
+		(property "LCSC" "C21189"
+			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9032,15 +8296,126 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0c0215d-4248-471a-b04a-279e09c2755c")
+			(uuid "54d90a7d-11ef-4af2-be66-9a1c938eebab")
 		)
 		(pin "2"
-			(uuid "f720b4ab-c52d-47c2-95ef-356d57cb8b7a")
+			(uuid "0a1cea78-125d-4fcd-a9f6-0a0ddded9878")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "J2")
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 80.01 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5cbf3df-7f68-4fff-8b41-8ab7b9d7e278")
+		(property "Reference" "R3"
+			(at 80.01 53.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 80.01 85.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "1 %"
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4c4ef92-795c-4495-bd80-c1dc3618ca9a")
+		)
+		(pin "2"
+			(uuid "9fd326b4-89e7-466e-9675-40d77726c233")
+		)
+		(instances
+			(project "proximity-rollover-switch"
+				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9056,7 +8431,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f6ab001c-1256-4eee-ab94-fb3667b5f676")
+		(uuid "f611e8d3-7ac7-40fc-875b-505ea945d4b5")
 		(property "Reference" "Q1"
 			(at 199.39 154.18 0)
 			(show_name no)
@@ -9143,90 +8518,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "d7655d91-1266-47b3-a27a-8fc221ca6727")
+			(uuid "9397f2cf-28c7-4bd8-bf33-eded3c217c8b")
 		)
 		(pin "2"
-			(uuid "6ff1b6f9-88e8-41ed-83aa-d8eb20698eb3")
+			(uuid "e84f664f-5b11-44dd-b8e3-4c0497120caa")
 		)
 		(pin "3"
-			(uuid "1e94416a-c4b2-4dc2-8e2a-a944a384b899")
+			(uuid "f1d84fcd-33a7-4c57-a061-8a9eeb7fd9f3")
 		)
 		(instances
 			(project "proximity-rollover-switch"
 				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 292.1 199.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "faf01298-27ef-4ffa-9c54-fc99abcee5da")
-		(property "Reference" "H2"
-			(at 292.1 183.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3"
-			(at 292.1 215.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 292.1 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 292.1 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 292.1 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "proximity-rollover-switch"
-				(path "/27307eeb-f605-4fd1-95d6-ea8760ed8a08"
-					(reference "H2")
 					(unit 1)
 				)
 			)

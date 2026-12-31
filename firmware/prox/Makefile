@@ -2,7 +2,8 @@
 #   make deps     fetch ch32fun (MIT) at the version this was written against, into ./ch32fun
 #   make          build prox.bin (needs a RISC-V GCC: see README.md)
 #   make test     the detection tests, on this computer (no RISC-V GCC needed)
-#   make flash    flash a board over USB (tools/prox_flash.py, which runs wchisp)
+#   make tool     build minichlink, ch32fun's flashing program (needs libusb: see README.md)
+#   make flash    flash a board through a WCH-LinkE (tools/prox_flash.py, which runs minichlink)
 CH32FUN_REPO := https://github.com/cnlohr/ch32fun.git
 CH32FUN_REV  := b199fa5163743c5fdc7105207fcb2e3ec694a434
 CH32FUN_DIR  ?= $(CURDIR)/ch32fun
@@ -10,7 +11,7 @@ CH32FUN_DIR  ?= $(CURDIR)/ch32fun
 TARGET             := prox
 TARGET_MCU         := CH32X035
 TARGET_MCU_PACKAGE := CH32X035G8U6
-ADDITIONAL_C_FILES := prox_sense.c $(CH32FUN_DIR)/extralibs/fsusb.c
+ADDITIONAL_C_FILES := prox_sense.c
 EXTRA_CFLAGS       := -Wextra -Wno-unused-parameter
 CH32FUN            := $(CH32FUN_DIR)/ch32fun
 
@@ -39,6 +40,9 @@ deps:
 test:
 	$(MAKE) -C test
 
+tool:
+	$(MAKE) -C "$(CH32FUN_DIR)/minichlink"
+
 flash: build
 	python3 ../../tools/prox_flash.py $(TARGET).bin
 
@@ -46,4 +50,4 @@ clean:
 	rm -f $(TARGET).elf $(TARGET).bin $(TARGET)_ext.bin $(TARGET).hex $(TARGET).lst $(TARGET).map
 	$(MAKE) -C test clean
 
-.PHONY: all deps test flash clean
+.PHONY: all deps test tool flash clean

@@ -4,8 +4,9 @@ Firmware for the [proximity rollover switch](../../boards/proximity-rollover-swi
 CH32X035G8U6), in C on [ch32fun](https://github.com/cnlohr/ch32fun) (MIT), which `make deps`
 fetches at a fixed version.
 
-Status: **v0.1.0, not yet run on a board.** The detection logic is tested on a computer; the
-chip code has been checked against ch32fun's headers but not compiled with a RISC-V GCC or run.
+Status: **v0.2.0, not yet run on a board.** The detection logic is tested on a computer; the
+chip code compiles (Homebrew `riscv64-unknown-elf-gcc` 16.1, 6.9 KB of 62 KB flash) but has not
+run. v0.2.0 drops USB: the board has none now, and a WCH-LinkE does flashing and commands.
 
 ## What it does
 
@@ -25,9 +26,11 @@ chip code has been checked against ch32fun's headers but not compiled with a RIS
 - **LED:** on with a ball; a fast blink while calibrating; a slow blink with no oscillator.
 - **Watchdog:** about half a second.
 
-## Commands (USB serial)
+## Commands (through the programmer)
 
-The board shows up as a USB serial port named "vukery prox". One command per line:
+Commands and replies go through the WCH-LinkE on the SWD holes, by ch32fun's debug printf
+(`minichlink -T` is the terminal). Replies are queued and sent a few bytes at a time when the
+programmer takes them, so a slow terminal never holds up the sensing. One command per line:
 
 | Command | Does |
 |---|---|
@@ -35,7 +38,6 @@ The board shows up as a USB serial port named "vukery prox". One command per lin
 | `live` / `quiet` | ten lines a second of signal, peak, threshold, noise, ball, counters and the 12 V line, or stop |
 | `recal` | calibrate again (nothing over the coil) |
 | `thr <ppm>` | the lowest threshold, 20 to 60000, until the next restart |
-| `boot` | restart into the chip's USB bootloader, for flashing |
 
 `python3 tools/prox_flash.py --live` shows the live readings without a terminal program. Use them
 while mounting: roll a ball over the spot and see the peak against the threshold.
@@ -59,24 +61,26 @@ make -C firmware/prox deps     # once: fetches ch32fun
 make -C firmware/prox          # builds firmware/prox/prox.bin
 ```
 
-## Flash over USB-C
+## Flash through a WCH-LinkE
 
-Install pyserial and [wchisp](https://github.com/ch32-rs/wchisp) once
-(`python3 -m pip install pyserial`, and `cargo install wchisp` or a release binary on your PATH).
-The flash tool runs wchisp as a separate program.
+The programmer is a WCH-LinkE (about $5), in its default RISC-V mode. Build ch32fun's
+`minichlink` (MIT) once; it needs libusb (`brew install libusb` on a Mac). The flash tool runs it
+as a separate program.
 
 ```sh
-python3 tools/prox_flash.py             # restart the board into its bootloader, flash, check
+make -C firmware/prox tool              # once: builds minichlink
+python3 tools/prox_flash.py             # flash prox.bin, restart it, ask what it runs
 python3 tools/prox_flash.py --info      # ask a board what it runs
+python3 tools/prox_flash.py --power     # the same, powering the board from the programmer
 ```
 
-A new board has no firmware to restart it: unplug it, hold **BOOT**, plug it in, let go, then
-flash. After that it restarts into the bootloader on its own. One board at a time.
+Wiring, board to programmer: DIO to SWDIO, CLK to SWCLK, GND to GND. Power the board from its
+12 V, or with `--power` from the programmer's 3V3 (join 3V3 to 3V3 too), never both. Every board
+flashes the same way, new or not. One board at a time.
 
 ## Not yet
 
-- Settings saved on the board (the threshold set with `thr` is lost at restart).
-- Its own USB product ID: it uses the pid.codes test ID (1209:0001), which is for development only.
-- A serial number per board, so several can be plugged in at once.
+- Settings saved on the board (the threshold set with `thr` is lost at restart). Needed before boards
+  go into a game: a ball in the next lane may read above the 150 ppm floor (board review 7.9).
 - Timing the oscillator in hardware (a second timer capturing TIM2's update) instead of in the
   interrupt, if the readings show interrupt jitter.

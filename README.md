@@ -16,7 +16,7 @@ chain to each other over CAN. Every component board is the same size, so one bra
 | [Core power board](boards/core-power-board/) | 100 × 100 mm | 48 V coil and logic inputs, coil bank, coin-door interlock, 12 V shared out | rev A: checks clean, not ordered |
 | [Rails board](boards/rails-board/) | 100 × 100 mm | optional: 5 V LEDs, 6.3 V GI, 5 V servos from 12 V; 24 V from 48 V; fused 12 V out | rev A: checks clean, not ordered |
 | [Remote rail](boards/remote-rail/) | 75 × 50 mm | power hub elsewhere in the game: HIGH / MID / LOW in, 3 + outputs each and GND; the fuse picks each channel's source | rev A: checks clean, not ordered |
-| [Proximity rollover switch](boards/proximity-rollover-switch/) | 86 × 33 mm | senses the ball through ½" plywood; acts as a rollover switch; USB-C flashing | rev A: checks clean, not ordered |
+| [Proximity rollover switch](boards/proximity-rollover-switch/) | 86 × 33 mm | senses the ball through ½" plywood; acts as a rollover switch; flashed through a WCH-LinkE | rev A: checks clean, not ordered |
 | [Proximity rollover switch, through-hole](boards/proximity-rollover-switch-tht/) | 98 × 33 mm | the same, every part through-hole for building at home; programmed with a USB-serial adapter | rev A: checks clean, not ordered |
 
 All boards are through-hole for now, made to be hand-soldered, except the proximity rollover

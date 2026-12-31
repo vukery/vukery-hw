@@ -53,8 +53,9 @@ if THT:
          'the UPDI lead: adapter TX through 1 kΩ to UPDI, adapter RX straight to UPDI (firmware/prox-tht/README.md)'),
     ]
 else:
-    OFF_BOARD += [('USB-C data cable', 1, 'flashing and live readings (`python3 tools/prox_flash.py`); '
-                   'not a charge-only cable')]
+    OFF_BOARD += [('WCH-LinkE programmer and 4 jumper leads (female–male)', 1,
+                   'flashing, commands and live readings (`python3 tools/prox_flash.py`); one for every board. '
+                   'Hold the male ends in J5\'s holes, or solder a 4-pin 2.54 mm header in')]
 
 
 def expand(refs):
@@ -133,7 +134,7 @@ else:
            '| PCB, 2 layers, 1.6 mm, %s | %d | `boards/%s/out/%s-gerbers.zip` |' % (SIZE, N, BOARD, BOARD),
            '| Assembly, top side, all %d boards | %d | `out/%s-jlc-bom.csv` + `out/%s-jlc-cpl.csv` |' % (N, N, BOARD, BOARD), '',
            'JLC buys and fits these. Quantity is for %d boards; JLC adds its own attrition. Check part' % N,
-           'rotations in JLC\'s preview (U1, J3 and the SOT parts especially). Extended parts carry a setup fee each.', '',
+           'rotations in JLC\'s preview (U1, U2 and the SOT parts especially).', 'Order Economic assembly: extended parts carry a fee each; basic and preferred extended parts do not.', '',
            '| Qty | Part | LCSC | Refs | Note |', '|---|---|---|---|---|']
     for row in smt:
         md.append('| %d | %s | %s | %s | %s |' % (len(row['refs']) * N, row['Value'], jlc[row['refs'][0]], row['Refs'], row['Note']))

@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""Flash a proximity rollover switch over USB-C, then check what it runs. MIT.
+"""Flash a proximity rollover switch through a WCH-LinkE, then check what it runs. MIT.
 
-    python3 tools/prox_flash.py                 # flash firmware/prox/prox.bin to the board plugged in
-    python3 tools/prox_flash.py prox-0.1.0.bin  # flash a given image
+    python3 tools/prox_flash.py                 # flash firmware/prox/prox.bin
+    python3 tools/prox_flash.py prox-0.2.0.bin  # flash a given image
     python3 tools/prox_flash.py --info          # just ask the board what it runs
     python3 tools/prox_flash.py --live          # show its live readings (Ctrl-C to stop)
+    python3 tools/prox_flash.py --power ...     # also power the board from the programmer's 3.3 V
 
-Needs pyserial (python3 -m pip install pyserial) and wchisp, the WCH USB flashing program
-(https://github.com/ch32-rs/wchisp; `cargo install wchisp`, or a release binary on your PATH).
-This tool runs wchisp as a separate program; it contains none of its code.
+Wiring: the board's SWD holes to the WCH-LinkE: DIO to SWDIO, CLK to SWCLK, GND to GND. Then
+either 12 V on the board, or --power with the 3V3 hole to the programmer's 3V3 too (the board runs
+from the programmer; the 12 V reading shows 0). Never both: leave the 3V3 lead off on 12 V. One
+board at a time.
 
-A board with our firmware restarts into its USB bootloader when asked. A new board, or one whose
-firmware does not answer: unplug it, hold BOOT, plug it in, let go of BOOT, then run this.
-Plug in one board at a time.
+Needs minichlink, ch32fun's flashing program (MIT): `make -C firmware/prox deps tool` builds it
+(it needs libusb: `brew install libusb` on a Mac). This tool runs it as a separate program.
 """
 import argparse
+import os
 import pathlib
+import select
 import shutil
 import subprocess
 import sys
@@ -23,145 +26,104 @@ import time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEFAULT_BIN = ROOT / 'firmware' / 'prox' / 'prox.bin'
-
-# Our firmware's USB ID (usb_config.h) and product name; the chip's bootloader shows as WCH's ID.
-PROX_ID = (0x1209, 0x0001)
-PROX_PRODUCT = 'vukery prox'
+BUILT = ROOT / 'firmware' / 'prox' / 'ch32fun' / 'minichlink' / 'minichlink'
 
 
-def serial_mod():
+def minichlink():
+    if BUILT.exists():
+        return str(BUILT)
+    exe = shutil.which('minichlink')
+    if exe:
+        return exe
+    sys.exit('minichlink not found: build it with `make -C firmware/prox deps tool` (needs libusb).')
+
+
+def run(args):
+    cmd = [minichlink(), *args]
+    print('$', ' '.join(cmd))
+    return subprocess.call(cmd)
+
+
+def terminal(power, send, seconds=None, show=False):
+    """Open minichlink's terminal, send each line in `send`, and collect what comes back for
+    `seconds` (None: until Ctrl-C, printing as it arrives). Returns the lines."""
+    args = [minichlink()] + (['-3'] if power else []) + ['-T']
+    p = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    lines, buf = [], b''
     try:
-        import serial
-        import serial.tools.list_ports
-        return serial
-    except ImportError:
-        sys.exit('Needs pyserial: python3 -m pip install pyserial')
-
-
-def find_ports():
-    serial = serial_mod()
-    out = []
-    for p in serial.tools.list_ports.comports():
-        if (p.vid, p.pid) == PROX_ID and PROX_PRODUCT in (p.product or p.description or ''):
-            out.append(p.device)
-    return out
-
-
-def pick_port(want):
-    if want:
-        return want
-    ports = find_ports()
-    if len(ports) > 1:
-        sys.exit('More than one rollover switch plugged in (%s): pick one with --port.' % ', '.join(ports))
-    return ports[0] if ports else None
-
-
-def command(port, cmd, wait=1.0):
-    """Send one command line; return the lines that come back within `wait` seconds."""
-    serial = serial_mod()
-    with serial.Serial(port, 115200, timeout=0.1) as s:
-        s.reset_input_buffer()
-        s.write((cmd + '\n').encode())
-        lines, buf, end = [], b'', time.time() + wait
-        while time.time() < end:
-            buf += s.read(256)
+        time.sleep(0.5)                       # let it find the programmer and attach
+        try:
+            for ln in send:
+                p.stdin.write((ln + '\n').encode())
+                p.stdin.flush()
+        except OSError:                       # it has already quit: show why
+            print((p.stdout.read() or b'').decode(errors='replace').strip())
+            return lines
+        end = None if seconds is None else time.time() + seconds
+        while end is None or time.time() < end:
+            if p.poll() is not None:
+                buf += p.stdout.read() or b''
+                break
+            r, _, _ = select.select([p.stdout], [], [], 0.1)
+            if r:
+                buf += os.read(p.stdout.fileno(), 1024)
             while b'\n' in buf:
                 ln, buf = buf.split(b'\n', 1)
                 ln = ln.decode(errors='replace').strip()
                 if ln:
                     lines.append(ln)
-        return lines
+                    if show:
+                        print(ln)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        if p.poll() is None:
+            try:
+                p.stdin.write(b'quiet\n')
+                p.stdin.flush()
+                time.sleep(0.3)
+            except OSError:
+                pass
+            p.terminate()
+            try:
+                p.wait(2)
+            except subprocess.TimeoutExpired:
+                p.kill()
+    return lines
 
 
-def info(port):
-    for ln in command(port, 'info'):
-        if ln.startswith('vukery-prox'):
-            return ln
-    return None
-
-
-def wchisp(*args):
-    exe = shutil.which('wchisp')
-    if not exe:
-        sys.exit('wchisp not found. Install it (cargo install wchisp, or a release binary from\n'
-                 'https://github.com/ch32-rs/wchisp) and put it on your PATH.')
-    cmd = [exe, *args]
-    print('$', ' '.join(cmd))
-    return subprocess.call(cmd)
-
-
-def bootloader_present():
-    exe = shutil.which('wchisp')
-    if not exe:
-        return False
-    # `wchisp info` fails when no chip is in its bootloader.
-    r = subprocess.run([exe, 'info'], capture_output=True, text=True)
-    return r.returncode == 0
-
-
-def wait_for(pred, seconds):
-    end = time.time() + seconds
-    while time.time() < end:
-        v = pred()
-        if v:
-            return v
-        time.sleep(0.4)
+def info(power):
+    for ln in terminal(power, ['info'], seconds=2.0):
+        if 'vukery-prox' in ln:
+            return ln[ln.index('vukery-prox'):]
     return None
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('image', nargs='?', default=str(DEFAULT_BIN), help='firmware image (.bin or .hex)')
-    ap.add_argument('--port', help='serial port of the board (found by its USB ID if left out)')
+    ap.add_argument('image', nargs='?', default=str(DEFAULT_BIN), help='firmware image (.bin)')
     ap.add_argument('--info', action='store_true', help='only ask the board what it runs')
     ap.add_argument('--live', action='store_true', help='show live readings')
+    ap.add_argument('--power', action='store_true', help="power the board from the programmer's 3.3 V")
     a = ap.parse_args()
 
-    port = pick_port(a.port)
     if a.info:
-        if not port:
-            sys.exit('No rollover switch with our firmware found on USB.')
-        print(info(port) or 'The board did not answer.')
+        print(info(a.power) or 'The board did not answer (wiring? is our firmware on it?).')
         return
     if a.live:
-        if not port:
-            sys.exit('No rollover switch with our firmware found on USB.')
-        serial = serial_mod()
-        with serial.Serial(port, 115200, timeout=0.2) as s:
-            s.write(b'live\n')
-            try:
-                while True:
-                    ln = s.readline().decode(errors='replace').strip()
-                    if ln:
-                        print(ln)
-            except KeyboardInterrupt:
-                s.write(b'quiet\n')
+        print('Live readings; Ctrl-C to stop.')
+        terminal(a.power, ['live'], show=True)
         return
 
     image = pathlib.Path(a.image)
     if not image.exists():
         sys.exit('%s not found: build it with `make -C firmware/prox` or give an image.' % image)
-
-    if port:
-        print('Found', info(port) or 'a board that did not answer', 'on', port)
-        print('Restarting it into the bootloader...')
-        try:
-            command(port, 'boot', wait=0.3)
-        except Exception:
-            pass  # it went away mid-reply, as it should
-    if not wait_for(bootloader_present, 8):
-        sys.exit('No board in its bootloader. Unplug it, hold BOOT, plug it in, let go of BOOT, and run this again.')
-
-    if wchisp('flash', str(image)) != 0:
-        sys.exit('wchisp could not flash the board.')
-
-    print('Waiting for the board to come back...')
-    port = wait_for(lambda: pick_port(a.port), 10)
-    if not port:
-        sys.exit('Flashed, but the board did not come back on USB: unplug it and plug it in again, '
-                 'then check with --info.')
-    got = wait_for(lambda: info(port), 5)
-    print('Running:', got or 'no answer')
+    # write the image to flash, then restart the chip out of halt so it runs
+    if run((['-3'] if a.power else []) + ['-w', str(image), 'flash', '-b']) != 0:
+        sys.exit('minichlink could not flash the board: check the wiring and that the WCH-LinkE is '
+                 'in RISC-V mode, its default (see firmware/prox/README.md).')
+    time.sleep(0.5)
+    print('Running:', info(a.power) or 'no answer')
 
 
 if __name__ == '__main__':

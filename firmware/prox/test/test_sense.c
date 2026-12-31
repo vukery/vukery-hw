@@ -10,8 +10,8 @@ static int checks, failed;
 	printf(__VA_ARGS__); printf("\n"); } } while (0)
 
 #define RATE 2000          // samples a second
-// Ticks per sample with no ball: 24,000 on rev A (48 MHz clock, about 1.8 MHz oscillator, 900
-// cycles); 12,000 on the through-hole board (24 MHz clock). The tests run at both.
+// Ticks per sample with no ball: 24,000 on rev A (48 MHz clock, about 1.2 MHz oscillator, about
+// 600 cycles); 12,000 on the through-hole board (24 MHz clock). The tests run at both.
 static double T0 = 24000.0;
 static int AVG = 4; // samples summed: 4 on rev A, 8 on the through-hole board (the same 10 ppm step)
 
